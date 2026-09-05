@@ -1,0 +1,353 @@
+{
+  "scope": "Opt-in performance prototype; no production enumerator/checkpoint modified",
+  "complete": true,
+  "frozen_seed_file": "spectral_general_deletion_result.json",
+  "frozen_seed_sha256": "296bdcbe9678699d2599064d289c87aee9eb9909a013649af825ff5c3f72fff8",
+  "requested_ids": [
+    30,
+    1,
+    197,
+    1633,
+    219,
+    93
+  ],
+  "completed_comparison_count": 6,
+  "interrupted_id": null,
+  "interval_precision_bits": 128,
+  "fixed_denominator_bits": 96,
+  "integer_endpoint_policy": "fallback to original AA even at exact integer endpoints; discard only interval-certified strictly dominated rows",
+  "unmeasured_warmup_seconds": 0.14442441700521158,
+  "record": [
+    {
+      "source_id": 30,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 4,
+      "execution_order": [
+        "original_AA",
+        "certified_interval"
+      ],
+      "deck_size": 5,
+      "node_count": {
+        "2": 1,
+        "3": 5
+      },
+      "configuration_status": "infeasible",
+      "all_mathematical_fields_match_frozen_and_original": true,
+      "deck_and_target_sha256": "5c61d5fa9e70f0d96636e7706afde0f4f4b63493594285867adaa22a2f965346",
+      "seconds": {
+        "original_AA": 0.0030897910037310794,
+        "certified_interval": 0.004447583000001032
+      },
+      "speedup": 0.6947123873192165,
+      "interval_statistics": {
+        "setup_seconds": 0.003962667004088871,
+        "bound_queries": 1,
+        "fallback_integer_endpoint": 1,
+        "fallback_original_row_count": 4,
+        "fallback_evaluated_row_count": 2,
+        "fallback_dominated_row_count": 2,
+        "traversal_seconds": 0.00013249999756226316,
+        "configuration_seconds": 6.558399763889611e-05
+      }
+    },
+    {
+      "source_id": 1,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        40,
+        -20,
+        -92,
+        92,
+        104,
+        -160,
+        -50,
+        148,
+        -8,
+        -76,
+        20,
+        20,
+        -8,
+        -2,
+        1
+      ],
+      "distinct_eigenvalue_count": 5,
+      "execution_order": [
+        "certified_interval",
+        "original_AA"
+      ],
+      "deck_size": 1,
+      "node_count": {
+        "2": 1,
+        "3": 3,
+        "4": 1
+      },
+      "configuration_status": "infeasible",
+      "all_mathematical_fields_match_frozen_and_original": true,
+      "deck_and_target_sha256": "a25b111396bdfd664f9f73a5dfb3979007567c4e00e2155a381dc3d2986b3466",
+      "seconds": {
+        "certified_interval": 0.018069583995384164,
+        "original_AA": 0.0067445000022416934
+      },
+      "speedup": 0.37325153716679704,
+      "interval_statistics": {
+        "setup_seconds": 0.007376916000794154,
+        "bound_queries": 4,
+        "interval_certified": 1,
+        "fallback_ambiguous_rounding": 1,
+        "fallback_original_row_count": 15,
+        "fallback_evaluated_row_count": 7,
+        "fallback_dominated_row_count": 8,
+        "fallback_integer_endpoint": 2,
+        "traversal_seconds": 0.010295125000993721,
+        "configuration_seconds": 6.800000119255856e-05
+      }
+    },
+    {
+      "source_id": 197,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        26,
+        6,
+        -31,
+        -12,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 6,
+      "execution_order": [
+        "original_AA",
+        "certified_interval"
+      ],
+      "deck_size": 14,
+      "node_count": {
+        "2": 1,
+        "3": 16,
+        "4": 53,
+        "5": 14
+      },
+      "configuration_status": "infeasible",
+      "all_mathematical_fields_match_frozen_and_original": true,
+      "deck_and_target_sha256": "0067a9b1e7f4f095a86dfa6b9e2165627946dc1c2a36534f8aa88b3e296eb76e",
+      "seconds": {
+        "original_AA": 0.02375699999538483,
+        "certified_interval": 0.019421584001975134
+      },
+      "speedup": 1.2232266942268353,
+      "interval_statistics": {
+        "setup_seconds": 0.01221008400170831,
+        "bound_queries": 70,
+        "interval_certified": 17,
+        "fallback_integer_endpoint": 27,
+        "fallback_original_row_count": 318,
+        "fallback_evaluated_row_count": 113,
+        "fallback_dominated_row_count": 205,
+        "fallback_ambiguous_rounding": 26,
+        "traversal_seconds": 0.006279458997596521,
+        "configuration_seconds": 0.0006243749958230183
+      }
+    },
+    {
+      "source_id": 1633,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        35,
+        -20,
+        -39,
+        44,
+        -12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 6,
+      "execution_order": [
+        "certified_interval",
+        "original_AA"
+      ],
+      "deck_size": 31,
+      "node_count": {
+        "2": 1,
+        "3": 15,
+        "4": 51,
+        "5": 31
+      },
+      "configuration_status": "infeasible",
+      "all_mathematical_fields_match_frozen_and_original": true,
+      "deck_and_target_sha256": "ec0a74cae873907db62cc064e053253720cae3e409082b66731e8d59575157ab",
+      "seconds": {
+        "certified_interval": 0.024873041998944245,
+        "original_AA": 0.03141070799756562
+      },
+      "speedup": 1.2628414328612831,
+      "interval_statistics": {
+        "setup_seconds": 0.012113915996451396,
+        "bound_queries": 67,
+        "interval_certified": 42,
+        "fallback_ambiguous_rounding": 6,
+        "fallback_original_row_count": 150,
+        "fallback_evaluated_row_count": 52,
+        "fallback_dominated_row_count": 98,
+        "fallback_integer_endpoint": 19,
+        "traversal_seconds": 0.010225499994703569,
+        "configuration_seconds": 0.0022227500012377277
+      }
+    },
+    {
+      "source_id": 219,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -18,
+        -23,
+        28,
+        -8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 7,
+      "execution_order": [
+        "original_AA",
+        "certified_interval"
+      ],
+      "deck_size": 605,
+      "node_count": {
+        "2": 1,
+        "3": 32,
+        "4": 420,
+        "5": 1411,
+        "6": 605
+      },
+      "configuration_status": "rationally feasible",
+      "all_mathematical_fields_match_frozen_and_original": true,
+      "deck_and_target_sha256": "cf8203651670de57df1c8acede2cf6405b92d27053759c5182149e806b5cb78b",
+      "seconds": {
+        "original_AA": 0.5654744999992545,
+        "certified_interval": 0.2193745000040508
+      },
+      "speedup": 2.5776674134359867,
+      "interval_statistics": {
+        "setup_seconds": 0.018576457994640805,
+        "bound_queries": 1864,
+        "interval_certified": 840,
+        "fallback_ambiguous_rounding": 507,
+        "fallback_original_row_count": 7168,
+        "fallback_evaluated_row_count": 2132,
+        "fallback_dominated_row_count": 5036,
+        "fallback_integer_endpoint": 517,
+        "traversal_seconds": 0.11280720800277777,
+        "configuration_seconds": 0.0876324159980868
+      }
+    },
+    {
+      "source_id": 93,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -14,
+        -23,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 7,
+      "execution_order": [
+        "certified_interval",
+        "original_AA"
+      ],
+      "deck_size": 1784,
+      "node_count": {
+        "2": 1,
+        "3": 38,
+        "4": 474,
+        "5": 2131,
+        "6": 1784
+      },
+      "configuration_status": "rationally feasible",
+      "all_mathematical_fields_match_frozen_and_original": true,
+      "deck_and_target_sha256": "d94e4165c537c63ee94d8c3afd8fd6e3589c9f99d702319f459b74ad53ca6331",
+      "seconds": {
+        "certified_interval": 1.0412578749965178,
+        "original_AA": 1.5906489579938352
+      },
+      "speedup": 1.5276224998530308,
+      "interval_statistics": {
+        "setup_seconds": 0.018139207997592166,
+        "bound_queries": 2644,
+        "interval_certified": 715,
+        "fallback_ambiguous_rounding": 1190,
+        "fallback_original_row_count": 13503,
+        "fallback_evaluated_row_count": 3939,
+        "fallback_dominated_row_count": 9564,
+        "fallback_integer_endpoint": 739,
+        "traversal_seconds": 0.2104791669989936,
+        "configuration_seconds": 0.8122802500001853
+      }
+    }
+  ],
+  "summed_original_seconds": 2.221125456992013,
+  "summed_interval_seconds": 1.3274441679968731,
+  "summed_speedup": 1.6732345589673379,
+  "elapsed_seconds": 3.7030567080000765
+}

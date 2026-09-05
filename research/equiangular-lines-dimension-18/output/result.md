@@ -18,7 +18,7 @@
 
 7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书合计排除 16 个，剩 12 个，仅通过必要条件，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般必要谱条件的完整枚举。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\) 及两个 Euler 同余；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。上述必要条件已完整枚举，共 **1718 个形式多项式**；全部分块已结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验。覆盖证明与完整数据见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md)。这些多项式尚未证明可实现。完整列表上的 [`可恢复删除筛选`](../work/spectral_deletion_resume.md) 已完成 491 项，严格排除 143 项，348 项通过有理计数条件，1227 项待处理；后两类共 1575 项尚未被这轮删除筛选排除。
+8. **一般必要谱条件的完整枚举。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\) 及两个 Euler 同余；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。上述必要条件已完整枚举，共 **1718 个形式多项式**；全部分块已结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验。覆盖证明与完整数据见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md)。随后已自足证明更强的 [`同根模四条件`](../work/spectral_higher_congruence.md)，即 \(F\equiv(1+2t)h^2\pmod4\)，完整排除 504 项，留下 1214 项。完整列表上的 [`可恢复删除筛选`](../work/spectral_deletion_resume.md) 已完成 594 项、排除 195 项，与这 504 项没有交集。因此目前尚余 **1019 个未排除谱**：399 项通过有理计数条件，620 项尚待删除检查。其中冻结的前 348 项还全部具有 [`精确非负整数删除计数`](../work/spectral_integer_configuration.md)，故一次删除计数整性不能排除它们。所有存留多项式仍未证明可实现。
 
 ## 等价的剩余问题
 
@@ -36,6 +36,8 @@
 该归约还在候选的仿射格正交补中给出 59 个显式偶格向量，张成完整 18 维，其中至少一个的范数平方属于 \(\{2,4,6,8,10\}\)。满维数来自直接评价 \(q(12)\equiv2\pmod4\)，从而排除 Seidel 特征值 12，见 [`规范矩阵变换`](../work/spectral_matrix_transform.md)；它没有证明根子格满秩。若某个基点有 730 条边，则得到根向量，度数只能为 24、25、26，且度 24 的顶点相互不邻接。原先至多四个的上界已提高为**至多三个**：四顶点分支所给五类残量迫出固定谱因子，独立八次完整枚举经同余筛选后恰有三个谱，全部被精确删除证书排除。完整证明见 [`端点排除`](../work/local_graph_endpoint_spectrum.md)。
 
 恰有三个度 24 顶点时，可构造六个两两正交的根；全部其余顶点按投影分为五个正常类及异常点。根几何与完整的单点框架排除证明异常点只能有 **2 至 4 个**，按核心顶点置换仅剩 **13 种重数模式**，见 [`三顶点框架条件`](../work/local_graph_three_vertex_frame.md)。这些模式尚未全部排除；零至两个度 24 顶点的分支也未解决，且没有证明必有 730 边基点。
+
+规范向量生成格 \(A\) 在上述偶格 \(N\) 中的指数也已确定为奇数 \([N:A]=|q(12)|/2\)，其中原完整列表有 79 项的指数为 1。指定二阶判别陪集的最小平方范数为 \(5/2\)，至少有 118 个最短向量。证明及与整数关系格的判别式公式见 [`规范格指数`](../work/spectral-lattice-index.md)；这些条件暂未带来新增谱排除。
 
 进一步令 \(E\) 是 59 顶点负号图 switching 类中的唯一全偶度代表，\(Q\) 为上述 59 个规范向量的 Gram 矩阵。已证 \(\operatorname{rank}_{\mathbb F_2}E\le16\)，且对任意符号向量 \(\varepsilon\)，都有 \(\varepsilon^{\mathsf T}Q\varepsilon\ge6\) 及 \(\varepsilon^{\mathsf T}Q\varepsilon\equiv2\pmod4\)。证明与适用边界见 [`全局格条件`](../work/local_graph_global.md)；尚未将这些条件转化为覆盖全部谱的排除。
 

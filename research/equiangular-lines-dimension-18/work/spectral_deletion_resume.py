@@ -199,17 +199,25 @@ def main():
     previous_run = None
     previous_total_seconds = 0.0
     source_history = []
+    prior_run_checkpoint = None
     if manifest_path.exists():
         previous_raw = manifest_path.read_bytes()
         previous = json.loads(previous_raw)
         previous_run = previous.get("last_run")
         previous_total_seconds = previous.get("cumulative_extension_seconds", 0.0)
         source_history = deepcopy(previous.get("source_history", []))
-        if previous["source_sha256"] != args.source_sha256:
+        prior_run_checkpoint = deepcopy(previous.get("prior_run_checkpoint"))
+        source_changed = previous["source_sha256"] != args.source_sha256
+        if source_changed or not args.initialize_only:
             archive_directory = work / CHECKPOINT_DIRECTORY
             archive_directory.mkdir(exist_ok=True)
             stem = f"source-{previous['source_sha256'][:12]}-{previous['completed_unique_count']}"
             archive_path = archive_directory / (stem + ".json")
+            # A run that completes no new parent can still change its manifest.
+            # Preserve both states instead of overwriting a same-count archive.
+            if archive_path.exists() and archive_path.read_bytes() != previous_raw:
+                stem += "-" + hashlib.sha256(previous_raw).hexdigest()[:12]
+                archive_path = archive_directory / (stem + ".json")
             archive_bytes(archive_path, previous_raw)
             historical = {
                 "source_file": previous["source_file"],
@@ -228,10 +236,16 @@ def main():
                 audit = json.loads(audit_raw)
                 if audit.get("manifest_sha256") == historical["manifest_sha256"]:
                     audit_archive = archive_directory / (stem + "-audit.json")
+                    if audit_archive.exists() and audit_archive.read_bytes() != audit_raw:
+                        audit_digest = hashlib.sha256(audit_raw).hexdigest()[:12]
+                        audit_archive = archive_directory / (stem + "-audit-" + audit_digest + ".json")
                     archive_bytes(audit_archive, audit_raw)
                     historical["audit_archive"] = str(audit_archive.relative_to(work))
                     historical["audit_sha256"] = hashlib.sha256(audit_raw).hexdigest()
-            source_history.append(historical)
+            if source_changed:
+                source_history.append(historical)
+            if not args.initialize_only:
+                prior_run_checkpoint = historical
     order = prepare(source)
     by_key = {row["spectrum_key"]: row for row in order}
     assert len(order) == len(by_key)
@@ -428,6 +442,7 @@ def main():
             "endpoint_migration": endpoint_migration,
             "endpoint_skipped": endpoint_skipped,
             "source_history": source_history,
+            "prior_run_checkpoint": prior_run_checkpoint,
             "cumulative_extension_seconds": previous_total_seconds + (0 if args.initialize_only else elapsed),
             "previous_run": previous_run,
             "last_run": last_run,

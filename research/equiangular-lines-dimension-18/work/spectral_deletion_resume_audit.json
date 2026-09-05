@@ -3,7 +3,7 @@
   "scope": "Complete 1718-spectrum input: coefficient-key migration with prior 1698-input provenance, ordinary endpoint exclusions only, rebuilt manifest state, and every complete record's static evidence",
   "source_sha256": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
   "seed_sha256": "296bdcbe9678699d2599064d289c87aee9eb9909a013649af825ff5c3f72fff8",
-  "manifest_sha256": "dab08fabf65f3e706766e78e095647094a726fe6929c5ecd58f74d97d8f7b6de",
+  "manifest_sha256": "4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3",
   "source_snapshot_complete": true,
   "source_full_spectrum_coverage": true,
   "deletion_complete": false,
@@ -17,35 +17,47 @@
   "previous_audit_archive": "spectral_deletion_resume_checkpoint/source-f699044ff326-490-audit.json",
   "previous_audit_sha256": "50d65505e64a4985e9d28b688881d409c2747b0f05ae5cea51aa0e560b3bb7e8",
   "previous_complete_records_preserved_byte_for_byte": 490,
+  "prior_run_checkpoint": {
+    "source_file": "spectral_general_enum.json",
+    "source_sha256": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
+    "source_full_spectrum_coverage": true,
+    "input_candidate_count": 1718,
+    "completed_unique_count": 491,
+    "manifest_archive": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491.json",
+    "manifest_sha256": "dab08fabf65f3e706766e78e095647094a726fe6929c5ecd58f74d97d8f7b6de",
+    "audit_archive": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491-audit.json",
+    "audit_sha256": "abd0efc1d5812316ae8ad1b09ed5e3a19994d2b5b89f4ef8eeabb7a7e11015f5"
+  },
+  "pre_extension_complete_records_preserved_byte_for_byte": 491,
   "seed_migration_count": 235,
   "endpoint_source_sha256": "da7e867348e9a45f9d2c3d985ef0acb16b0f79639dccc985fc33ff247276b75b",
   "unconditional_endpoint_migration_count": 2,
   "conditional_endpoint_not_imported": [
     "9a798503ff8b8446c05700e8843e5934cc0b34c977d513add9b55847ba7a01d2"
   ],
-  "complete_record_count": 491,
-  "excluded_count": 143,
-  "rationally_feasible_count": 348,
-  "unprocessed_count": 1227,
+  "complete_record_count": 594,
+  "excluded_count": 195,
+  "rationally_feasible_count": 399,
+  "unprocessed_count": 1124,
   "configuration_status": {
-    "infeasible": 143,
-    "rationally feasible": 348
+    "infeasible": 195,
+    "rationally feasible": 399
   },
   "record_origin": {
     "imported_complete": 235,
-    "enumerated_complete": 255,
+    "enumerated_complete": 358,
     "imported_unconditional_complete": 1
   },
-  "interrupted_spectrum_key": null,
+  "interrupted_spectrum_key": "e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34",
   "retry_from_start_spectrum_key": [
-    "f38c728af3d49638bd764d3ee185c34536cb25da4580025eee3135f894257de5"
+    "e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34"
   ],
   "retry_from_start_source_id": [
-    243
+    500
   ],
   "ignored_record_outside_input": [],
   "ignored_temporary_file": [],
-  "elapsed_seconds": 0.809523124997213,
+  "elapsed_seconds": 0.945941791003861,
   "candidate": [
     {
       "spectrum_key": "e07f49d5b48ffcadbe0bbf47f516d3d8160b58c451ca726fccf957216cdc2d73",
@@ -1487,6 +1499,17 @@
       "origin_kind": "enumerated_complete",
       "status": "infeasible",
       "target_margin": "-22"
+    },
+    {
+      "spectrum_key": "a24cfc45ed5e3b828b1aa83c65f34112f2d830d1fae281794eb2ede8bf6a3e41",
+      "source_id": [
+        1715
+      ],
+      "record_sha256": "2f026cb6676061135d196a71d4fb9faa48076a0e321e6caaeb3730ef92232cc1",
+      "deck_size": 26,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-16"
     },
     {
       "spectrum_key": "817d920cc954272161d3905df51c327f1e0a7f9f7d304cae8739f4fe2a468054",
@@ -4822,6 +4845,61 @@
       "target_margin": "-176"
     },
     {
+      "spectrum_key": "592204f4b0a8d2a897687cab387758bc49d51725c67281e49c97c68ec1b4b2ae",
+      "source_id": [
+        1703
+      ],
+      "record_sha256": "bccfe9bbe518047b333d12adba41adc0330a2a33ce265fa5489bd869c0624a25",
+      "deck_size": 51,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-78"
+    },
+    {
+      "spectrum_key": "f2e6ff2f20eafe3d82ed739429ce4f8881ef34de035cd6718bfafbb32334b33b",
+      "source_id": [
+        1704
+      ],
+      "record_sha256": "c9292f472ea5433aa1cad12f7b0d99c0f8df4d1f2e773b266ce0416cbc6526a4",
+      "deck_size": 45,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-60"
+    },
+    {
+      "spectrum_key": "5bcdb7b02aae2a74d2cf357b884c5dcb650ef9b4fdcc4ad840de9e9b8520119a",
+      "source_id": [
+        1709
+      ],
+      "record_sha256": "38ad3c6294a266047693776f3185ffcf89474cbdcbc935b19929274a209ea96f",
+      "deck_size": 86,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-16"
+    },
+    {
+      "spectrum_key": "d048c4ca8cc16c4c903ced4d1a30ad390376973d17d32a73562187358814e71b",
+      "source_id": [
+        1710
+      ],
+      "record_sha256": "4668bc92887b692e01351a7f9ead42087ddef42b59def47e82edaabd435eee2a",
+      "deck_size": 4,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-145"
+    },
+    {
+      "spectrum_key": "212c955650c73047fea22cc35975141eba1a798e9bf8a1994f2f48cf927c0c38",
+      "source_id": [
+        1711
+      ],
+      "record_sha256": "cd3dece5a1fdd1b015091016dd3012e90c97d54ceb8fd8fc50c73f62d05b83cf",
+      "deck_size": 32,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-38"
+    },
+    {
       "spectrum_key": "803d7b4286271cc74f7b0dcc1e02a514b1f6d1a7c7cc846bfa5dfaf1f015bac1",
       "source_id": [
         130
@@ -5436,6 +5514,1073 @@
       "origin_kind": "enumerated_complete",
       "status": "rationally feasible",
       "witness_support": 6
+    },
+    {
+      "spectrum_key": "f38c728af3d49638bd764d3ee185c34536cb25da4580025eee3135f894257de5",
+      "source_id": [
+        243
+      ],
+      "record_sha256": "cc033fe335f5bb0ad361050b62f583700994224af3e02fe9d9932f47346f7ab0",
+      "deck_size": 655,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957",
+      "source_id": [
+        244
+      ],
+      "record_sha256": "b0dedc9e586f14a2c5df4ad9da05fd8044035ec1867e34b09db8dcb7fd507eec",
+      "deck_size": 2872,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 3
+    },
+    {
+      "spectrum_key": "58a4a31bc4e01f88cf7ab2f5e4731f5f55c1f937e477c6594a18a1890bca42df",
+      "source_id": [
+        245
+      ],
+      "record_sha256": "b86c99bfc8bac6b0af9b43f65b1a4a29bef40b463c7fdfbf6878a6c786a1ce1f",
+      "deck_size": 883,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "eb4bafb603e13c6fed1e71cfbee8f15120311268f1000e8c46dbe9dfc26b7afd",
+      "source_id": [
+        354
+      ],
+      "record_sha256": "c64f7e15bc557f42d91ecbea64c7d39b1f8ce608ce13973c2b69bc5b1cc0a1ff",
+      "deck_size": 149,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-28"
+    },
+    {
+      "spectrum_key": "915ea41287c526f9c927b24bfba0682a9be32edae1522fa6bbadabbba9a791e0",
+      "source_id": [
+        355
+      ],
+      "record_sha256": "44fb0dd7be426a5f3d94a2b5dd666151a1a8c9197afdfbe98c02bcdf8a91d179",
+      "deck_size": 109,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-10"
+    },
+    {
+      "spectrum_key": "98eb52e3f4fe9cb11a6f97df4fb43016861f0b245286fa644932575d0efaf2c5",
+      "source_id": [
+        356
+      ],
+      "record_sha256": "2bdc516ce438556190ba0b34f0bf4f43f3d1c2c05137586b6293c775e0070287",
+      "deck_size": 110,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "b9926ed8ab0bc688fab0484e13385b75c98320dbe3656b7c97e362a881cca645",
+      "source_id": [
+        357
+      ],
+      "record_sha256": "b4647de89ae9970571d4ceb1bef504ecad177bc22f7b9006c9169aee248fb8cd",
+      "deck_size": 66,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-28"
+    },
+    {
+      "spectrum_key": "6674b4260d826b8f4a74f1c011e0b79816fc94b965d6665ff1741dfb1ca287c2",
+      "source_id": [
+        358
+      ],
+      "record_sha256": "634bc2028fe47265a413155bc51b6e8a28db646cf4f5b9be2591bc50ff6c7d96",
+      "deck_size": 76,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-28"
+    },
+    {
+      "spectrum_key": "8f04006623bbd4415b7ff356c17e02be59702072e076e5820f93918060d2493e",
+      "source_id": [
+        359
+      ],
+      "record_sha256": "8a434f3f9d12cb68d87a72e8c7a8f1d505209e0c77e4e8e3633031810dabe2a2",
+      "deck_size": 23,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-141"
+    },
+    {
+      "spectrum_key": "edee37d64eac439d0c4918ec596e4f160c9f228a6c1e1b1c1252ded6a14e4795",
+      "source_id": [
+        365
+      ],
+      "record_sha256": "3df3c264ac208dbd302b461e97e7c5ec3fd3bf535f06207cf4436a9aad90469c",
+      "deck_size": 484,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "defe1a461bf9cc45ca47874463fc631f6ba7bd2d77c78f5e4d2e3490fbd9df39",
+      "source_id": [
+        366
+      ],
+      "record_sha256": "12b6a82c69583efbc1b8d2e66941acd52d87b97c0c6c3e504355e50acba90a5d",
+      "deck_size": 240,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "33e07fc425a195e387a01d1e7ef86c0697cb76f18579e9407e526936edc2750f",
+      "source_id": [
+        387
+      ],
+      "record_sha256": "d506b74a21ca7c654a5d65ff7d1b51ac85ca693e83aee6be3d70c8d9ef7c2c42",
+      "deck_size": 485,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-36"
+    },
+    {
+      "spectrum_key": "7ca035c72ef02cd01cf1cb320524b8fc5bb162c8b558ce81946e6d2476706c3b",
+      "source_id": [
+        388
+      ],
+      "record_sha256": "2660fd66ac5154d943efb63f136c412cfd0390865fa2b85ab981b1d4f7ee1b56",
+      "deck_size": 303,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "8b0e9e0900db20b87cbc38018555a9016c086cc1975fd42a17b4c045ed973cf4",
+      "source_id": [
+        389
+      ],
+      "record_sha256": "b9cc00976d9e07ac60cab3c4066c5998f98f58dc24afec538c461c0430e15a82",
+      "deck_size": 627,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "caa5c137c7a60fc64de3ff5d42f04c8edd9dc0a9f312c3b4b0dac7eeab795467",
+      "source_id": [
+        390
+      ],
+      "record_sha256": "704834c35f053234226e5bbb2fa5fba2a689dc40cec8e67651552d446b4005b6",
+      "deck_size": 323,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-36"
+    },
+    {
+      "spectrum_key": "813eddb8ce197ef116886a8f90e95cace81508430a214c06bc810f72b8c19bdc",
+      "source_id": [
+        391
+      ],
+      "record_sha256": "61df6a330e59717e569989283645ecabcce477f8124e116fbb6739b29e514e61",
+      "deck_size": 671,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-36"
+    },
+    {
+      "spectrum_key": "0a6309fa64d8ca7d51c8bf4a6f16a1437fc7b34f3b52092d3697460dfcc7d080",
+      "source_id": [
+        392
+      ],
+      "record_sha256": "92f2499b5c5fe20b62b7e6a38a6c1ce9d8daf718936330ff7065270ff6f69e09",
+      "deck_size": 228,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-269"
+    },
+    {
+      "spectrum_key": "57977a2678b7978368f0bf7832fecbb233ebd408e56f3d03d1cc575c1418bb82",
+      "source_id": [
+        393
+      ],
+      "record_sha256": "d86aea07bef11174cd0c1c6bc251c81abe579fa71b4b7c8bb51076ed9dfc5c51",
+      "deck_size": 573,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "20e1586ee222a8357a536a8e5bb254f56bc57a5f27e6d13efea54552135be145",
+      "source_id": [
+        394
+      ],
+      "record_sha256": "68c0c08f0d4b2a1b6e8b43e2267458a6b85d7b4f0ed40fe4d9a1954c1c08420e",
+      "deck_size": 359,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-2"
+    },
+    {
+      "spectrum_key": "f3f971ca7056a95d3ea28ed9f0649c8a50b7eb6fa3539e96b09a3296c361243d",
+      "source_id": [
+        395
+      ],
+      "record_sha256": "cc853d8cb014512a905c2307161bbb98ea7a0025989d7363cca10edefe528b02",
+      "deck_size": 603,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "beb7bc412e5639bdfbff114d5ac608bfeee84817494a0c420b430fdf20beaef4",
+      "source_id": [
+        396
+      ],
+      "record_sha256": "2c6e6a930a74a90c7677ee1a7e3ab0e4237685e983225fc45084a18b420a7dc8",
+      "deck_size": 482,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "6e09ceaaa1f5ef2cbf5593320080433cabcd855ccefec1a3b4e3a13c96ffdbe0",
+      "source_id": [
+        397
+      ],
+      "record_sha256": "ba091f0f1ca1dd2284ff4f3e94a3bce6cd9d07bdb1ddf1d3e18aabfe574af114",
+      "deck_size": 630,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "b57fb75b316418fbaf3f9d9a2d34f3303caddd5df854a14975626f58bd6bd04a",
+      "source_id": [
+        398
+      ],
+      "record_sha256": "e3396c9e514e38981891b8d8338e52d079f8971c400b1ab56c1bdd1cc2d66072",
+      "deck_size": 101,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-522"
+    },
+    {
+      "spectrum_key": "a69bf2ef4c1921615bc5b85e6f9536e220d68550d8044450295eae3c03c6d430",
+      "source_id": [
+        399
+      ],
+      "record_sha256": "c65e93eee36f7025090b0cce9d1b87831067215e28a8c016bf8ebfae1eac83ff",
+      "deck_size": 408,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-36"
+    },
+    {
+      "spectrum_key": "d63da6b7ed9c4fa9a1ab147b894e3745a6aa8fefcc01da52a745c6a22481be0a",
+      "source_id": [
+        400
+      ],
+      "record_sha256": "f71569f425f4d1c05a0ddd65205e152ed58ddedf346f7fa2fbae907ef1ea7bc3",
+      "deck_size": 543,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "bc931353c9214c2eca85d2709df6a9552ddd7f62dfd836e48c0e3bf95cff029f",
+      "source_id": [
+        402
+      ],
+      "record_sha256": "95ede1c359c320a9cfc4a1565b686c9dc957cd585556d921e18ee61808b8b244",
+      "deck_size": 444,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-957"
+    },
+    {
+      "spectrum_key": "e3183cdb7f4fc4278630587cbbdcb6138f9b5db7acf659642c41a0fba89c98e2",
+      "source_id": [
+        403
+      ],
+      "record_sha256": "dc879c4525a518632f49eee77aca676b6dbe91af63c365a6e3b0670038907978",
+      "deck_size": 512,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-36"
+    },
+    {
+      "spectrum_key": "7ce82b36d316281d676f462186832db3d316673769fc1690ef227760314e1730",
+      "source_id": [
+        404
+      ],
+      "record_sha256": "e6efef5362228059502776c700fca5c96a02b88f37c8686760f348fe69012483",
+      "deck_size": 219,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "6c3577d241e02807eeaab420d73f9fa4b829d6b9f2743abc4e8768d5087b2d56",
+      "source_id": [
+        405
+      ],
+      "record_sha256": "61a3085a494b6e5420fd28fa70e988a5f752dc02df188bad7360be93b2f55fd5",
+      "deck_size": 221,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-54"
+    },
+    {
+      "spectrum_key": "243789f3a51336904a359b27755bbc14664f1e4e922821fd25647a541a1ab3c3",
+      "source_id": [
+        406
+      ],
+      "record_sha256": "580bcc57acde2ba667023707ba9b50a2db8bbf376a37017120689da9bc5fccf6",
+      "deck_size": 545,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "9314473891e7134c0e4df6add47893ce3be159c44a618c8da167a7e1e862c360",
+      "source_id": [
+        407
+      ],
+      "record_sha256": "a04601e7d03c5fa0b9c3663fac0c49fb7a280cb9d487dad39360159cca1ffd23",
+      "deck_size": 580,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-14"
+    },
+    {
+      "spectrum_key": "744c6b15df5d2aeeb50cfac4ad3817e73e4987d5bd98a46ac4bc7fe523a09f06",
+      "source_id": [
+        408
+      ],
+      "record_sha256": "f70deeb755eeb3e9427aef29ae75a5451005a65f60a4cdb6a29a50b8fb255dc1",
+      "deck_size": 477,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "8d81d7cb04b06c0770bf34c770519407ab2d141aa3a04f43c14821b5156d18a8",
+      "source_id": [
+        409
+      ],
+      "record_sha256": "4d70fb0218e7cd83ef1708ba3aa3f1b92fc76f1d4298960cb80fa2a644e7d615",
+      "deck_size": 513,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-21"
+    },
+    {
+      "spectrum_key": "a5b3c8610d55354767e55554737aa2fd2d2f2da9b1200f97234f98f96e32cfa6",
+      "source_id": [
+        410
+      ],
+      "record_sha256": "8fef800e952cb39f8989d29374384dc88cb29d79c352768866e25abdb848a24e",
+      "deck_size": 566,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "868f8397f7bb20e4e2c9c10eb5ce8b1756da91da956c2a8d4d7c0950b1b568b1",
+      "source_id": [
+        411
+      ],
+      "record_sha256": "97e5262db4989e42b06aa8d3fcf3b819c789e947f3216ac860a4586aa4f073cb",
+      "deck_size": 313,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-2001"
+    },
+    {
+      "spectrum_key": "420c450a745bcef0e80943d93a5f3ff28838f79a3b364b403753d17020412756",
+      "source_id": [
+        412
+      ],
+      "record_sha256": "6ca749bb1a11bf256fffd2fbe6f1328ef04905968d0c50cacfbdba496fb03433",
+      "deck_size": 196,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-40"
+    },
+    {
+      "spectrum_key": "46dd108998fa12951470164aa933ae3bd96741fe03d571802bc63a0ac51c2369",
+      "source_id": [
+        413
+      ],
+      "record_sha256": "1850aed45d9ce83a6463f7693a51b7fbe49afdb4124a4c76dd13c9cc46d48c1a",
+      "deck_size": 339,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-1534"
+    },
+    {
+      "spectrum_key": "f13fbc3e1bb04c6efcf55f911bbfcb9b3a3c6657aab39b31eec92b7503416b23",
+      "source_id": [
+        414
+      ],
+      "record_sha256": "69bdbe1914af12cbb8727568011fdd7e2c33fd606f980a3ba0502bd3a20ede71",
+      "deck_size": 116,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-164"
+    },
+    {
+      "spectrum_key": "3d7756bc114cd67065d1ca244f6cd8c4aaf753c671d98b0408c42af5fe1c5992",
+      "source_id": [
+        415
+      ],
+      "record_sha256": "854c79a99b68edf6d23a34fde2e1b985db1a7b63c9d05469dceb96af20e11e8f",
+      "deck_size": 30,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-1890"
+    },
+    {
+      "spectrum_key": "a495ea5afe0de29ed3ffcc42a09189451b04bb411529f10ef980a25328f2ca8d",
+      "source_id": [
+        416
+      ],
+      "record_sha256": "ecd651baae3ec50e0880a14f937e6f467b0f8f5b7c26f2ef1adace91e858b608",
+      "deck_size": 206,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-54"
+    },
+    {
+      "spectrum_key": "f3527324e49d0b3f0ea280526ca1e1a36498329c19b0dd36692fc478f99a578a",
+      "source_id": [
+        417
+      ],
+      "record_sha256": "1d5826d2b8d56d964b5f108dd22f5e70785e75d1c3d04d1855e06556fc0ea177",
+      "deck_size": 287,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-108"
+    },
+    {
+      "spectrum_key": "0f038322036b807a542b885d0fd33a87bf81a15a9cf79ec5d93393ac410ded35",
+      "source_id": [
+        418
+      ],
+      "record_sha256": "c05ae5bf55d2067c0ba065386577a4ac4d479fe6b2b8566c8708c63ac23db753",
+      "deck_size": 306,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-748"
+    },
+    {
+      "spectrum_key": "f07e0218064f0a539d54e097854bf1a00e41f05a79e6c1a71fbbe7a8faff3b23",
+      "source_id": [
+        420
+      ],
+      "record_sha256": "57487ab67ebeefe593204e461e0b294f27c49c7fbceed4656887f59ee8ab8e0f",
+      "deck_size": 133,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-330"
+    },
+    {
+      "spectrum_key": "25b6e66386d364830830b2af73e2df0fa8295a6280cfab2bf699d6b65f289486",
+      "source_id": [
+        421
+      ],
+      "record_sha256": "64cdb77b13c8f995a6fbb1f98b718389a6ee3254177116240ca250836af6a533",
+      "deck_size": 267,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-43"
+    },
+    {
+      "spectrum_key": "feead14951643d6c7510ff3ff72aa218bb018031329eec57d3d4abb56c809cda",
+      "source_id": [
+        422
+      ],
+      "record_sha256": "a320407691e41a8568872190cd36ce006becda6b705690a17ccc533082311d5f",
+      "deck_size": 278,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-195"
+    },
+    {
+      "spectrum_key": "865c8ab1946fa457b806de0e9dd3ba254cb0f631f15faa3dccc037aa4f529462",
+      "source_id": [
+        423
+      ],
+      "record_sha256": "6941089d4e99d7dfc74694593f1b7e7087a746c88b303e5fb2c3a96877fb58c0",
+      "deck_size": 156,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-53"
+    },
+    {
+      "spectrum_key": "806d49ff01a6d0455cb278155d19abfe8b8c227b99ed71a1618ce69ed0043a28",
+      "source_id": [
+        424
+      ],
+      "record_sha256": "56956f7658b439784b7df84340fb36f848be7eda0363f7859caee590166ff033",
+      "deck_size": 181,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-180"
+    },
+    {
+      "spectrum_key": "9eae30a45a9a61733e2ed97adf9c734339401c6785e3bbd67136f20ed243045a",
+      "source_id": [
+        425
+      ],
+      "record_sha256": "c2f1584431cf3192f7cae6cb3e7cb7b188632e4ddb480bbf66d98ee764308d67",
+      "deck_size": 93,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-380"
+    },
+    {
+      "spectrum_key": "d9a11e4c47611c22778858165d45b123eabde7d93c19d14909946a40a4cd2af0",
+      "source_id": [
+        426
+      ],
+      "record_sha256": "8df09f4bcf065c701c9cf3c12d942371d909bf86e201dbc044b2219a75add986",
+      "deck_size": 41,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-2827"
+    },
+    {
+      "spectrum_key": "72e7b6e4c95d7c9471bac6e3483c2f2d1c9034995b6108e60ad7c04c45d2c345",
+      "source_id": [
+        437
+      ],
+      "record_sha256": "5203bd561f5c9eb24e1b0e138d4d4d4f291d5c521d5fbbf967a936a790afa91f",
+      "deck_size": 293,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "0e1060318b24c680fef68be4d22d505bd56153594a4eb195e017d2ca7aaa6f3c",
+      "source_id": [
+        438
+      ],
+      "record_sha256": "adda0ba95656b44cf15fe1b601b6efc6ecac3d4b2f53c4a9aea584e569cc1483",
+      "deck_size": 600,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "882affae2f7b75491f515c987153e5565a30390e34c5070cdee29c0c6b5d188d",
+      "source_id": [
+        439
+      ],
+      "record_sha256": "36df7e85d0f9ebb3f61e565a99091367f209d27aff19af509a5446e6b3924124",
+      "deck_size": 1275,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "c432a2c0c5b4e2c22eb2132dc1c7b88ae4204d67d5a76453ca8755408ad235b4",
+      "source_id": [
+        440
+      ],
+      "record_sha256": "c202e7742ffefffd694d5f110f9c647228586619f2bd6728841cbbc4dda59ad6",
+      "deck_size": 1624,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "af62cbc2802e8d3cf49e35b6d3262376701582714d844a129dd0f2b6c7988a03",
+      "source_id": [
+        441
+      ],
+      "record_sha256": "a46bf138b6160f524e5dc48b22c96a598be885216648f923359ce961163bbe05",
+      "deck_size": 292,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "0989062d53cb0e8001c4dd9fdf13415f18405ca6cf5971902db4763da2f9358a",
+      "source_id": [
+        442
+      ],
+      "record_sha256": "7af50ff63db57365bb1205cc2b0cd6fe7e6a6c4d680ddbecff8024a0737cce15",
+      "deck_size": 1148,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "8571700dd2752cc3b7dea5f5c025068402ab9ad484110e0f10d61441c0e06586",
+      "source_id": [
+        443
+      ],
+      "record_sha256": "caa1cbc16fe45da0c3682d5f124c1be171e29615d08fb9c975276d5b8adfaa4c",
+      "deck_size": 960,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "ed49a914d04621c407d60995c5a52d5cd29c5ccf71b418ca30dc6a8e9f5aa883",
+      "source_id": [
+        444
+      ],
+      "record_sha256": "7431a9af15c6677f01663521cf967def1c35cda4d2345b68f88bdea82ee0ab8c",
+      "deck_size": 1204,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "fa6ab0a6dbb4bd18d6d165548224f5e5efbb05447cbcd3367109c585238f0627",
+      "source_id": [
+        445
+      ],
+      "record_sha256": "a8e946032805a53a96be5c5328f15e60dc09442b7190f99ede4b71a21998fb62",
+      "deck_size": 410,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "1a0d6b636e9d8de633061a81a1a18bda1586786c895e49c201f6ef77a527a514",
+      "source_id": [
+        446
+      ],
+      "record_sha256": "f87575f8862f756561f42962be7c09f5ad419ddf5c8e586fda96d197b0197d66",
+      "deck_size": 1077,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "2004d946e325f0bd7313186125194929f0784476a02bcfd8f976c84c8b5a4ecb",
+      "source_id": [
+        447
+      ],
+      "record_sha256": "b31d5e8495df41893eb9d829a47b96f9fc1b7c884f61ccaece7477054bee8e21",
+      "deck_size": 693,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "cca928beb1a7ad73ab77384b4969ae5ddddee73955085b951d864a4e21386650",
+      "source_id": [
+        448
+      ],
+      "record_sha256": "72f7973041f4a5716dfdf7132e0aa52b468a476c3435be96035c0ad278c0f4bc",
+      "deck_size": 595,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "4aafb2a8a3db65c536e7d7578e8a33016cb22ed518a01e132c33006a83e96ebf",
+      "source_id": [
+        449
+      ],
+      "record_sha256": "1f4b89bd2cc0ccc0e67f9219b16a3cd90e7319e0ea3f2143345539cb2a820987",
+      "deck_size": 842,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "fdc7018cff3baa9a1221260d9db6ddf8e0acac6feed973f02994a4c59afbb7dc",
+      "source_id": [
+        450
+      ],
+      "record_sha256": "67acf91be07a0f3940edd2f49a3ebac17f01636deaf52e0a39ab2f5e14973810",
+      "deck_size": 974,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "eacb647060dbd84f4c4465b58899c026e7f51652322483212940765b91d8388d",
+      "source_id": [
+        451
+      ],
+      "record_sha256": "c101237072a6751c5d56136138184114bfb0d5ac6dcf4d1b584a562c9189b40b",
+      "deck_size": 984,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "5f8fe4f808d2b4c5094275d6a65ad65ac317f84abd3fb82608b584bd23fe334b",
+      "source_id": [
+        452
+      ],
+      "record_sha256": "8d84b7554db30ddf1bcd3edc1482d9c5cff71ab560e18cf37986ea71e1186ce5",
+      "deck_size": 848,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "e45be598579bce77174161938af83f91484a9339e221e6244782fb50087a3ed9",
+      "source_id": [
+        453
+      ],
+      "record_sha256": "4ddc03222eba415dfaa9b231833375101ddfee4526f41e749c25a80134b9b827",
+      "deck_size": 505,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "2cc49c854da0ec85753d312a4ac1461f89553123a982cd525ea96fe08105de36",
+      "source_id": [
+        454
+      ],
+      "record_sha256": "d6d8a18b1981dbdc84deb325fc0d3353b5d4400198eb1e6197eed6c44320dc51",
+      "deck_size": 140,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "fd66bc384345ecf0cd6680bbff2780fede36a5b8c84fe8bd713d2fb4bbb684b0",
+      "source_id": [
+        457
+      ],
+      "record_sha256": "39e9964af508a2d4baa84091c9fa110c528da2ec2981f25d6dcc4e7107d8880d",
+      "deck_size": 75,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "8a815ef3846af8b3035fb8b9dbaf83ab283eb84c9b3149c4ac18fa4460f138d0",
+      "source_id": [
+        458
+      ],
+      "record_sha256": "fa4cf4f736a1ee08235c61e07ddbf5c7987521df0bec18f6dc89933ddf36c74f",
+      "deck_size": 74,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-99"
+    },
+    {
+      "spectrum_key": "bb25a91edd27907398b5428f425f816b8ccdb8a2ec7690ff5c0f9d7d026e585d",
+      "source_id": [
+        471
+      ],
+      "record_sha256": "aac87ad79cc56502ffcd2c509a0e305a4ccb755d406680d88c7f19822b83f628",
+      "deck_size": 337,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "300dd769ec6d336ca782462c6a2b2441e5150efced3232dfd50c4ac5e34eeb6e",
+      "source_id": [
+        472
+      ],
+      "record_sha256": "594e7795809a9c61f7ac6ad4309035fd2bc4fe71bcce8aef2252b2917f4f7de1",
+      "deck_size": 167,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-445"
+    },
+    {
+      "spectrum_key": "6d674ef58547c81a343d8ff677be1e14d7ee117974c2abb0a821fb0968022e3a",
+      "source_id": [
+        473
+      ],
+      "record_sha256": "7034402fc1ca7962a7d0a378263be2f2ed75d7fbd779cd891d72a957674e6b70",
+      "deck_size": 247,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-802"
+    },
+    {
+      "spectrum_key": "38ad963449433ffa73298033d388b5ee5e2ee6255d4b3994e948ce1d8cb9c5f3",
+      "source_id": [
+        474
+      ],
+      "record_sha256": "50ecdad8f0b712b8a705a5dd68870bfacff16258f3728ba952f0fefe642a12bc",
+      "deck_size": 205,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "8fa01579a79042bd408b7ce1559c5703d5837bbdc19406985a16081ffb6f3244",
+      "source_id": [
+        475
+      ],
+      "record_sha256": "ae3dd6da7d3bf70cf12a8211b2d529a1d3c17395f276f64514283a62a9e132eb",
+      "deck_size": 235,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-129"
+    },
+    {
+      "spectrum_key": "4d99a1cc210b719ec5226d9020f1c70de60f9b1c2429128de34a76b4cc2649d7",
+      "source_id": [
+        476
+      ],
+      "record_sha256": "bc79a5627856b3cdcf4e21246588e5a87dae0672d265824fb4e56ad49022fd25",
+      "deck_size": 244,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-2126"
+    },
+    {
+      "spectrum_key": "3659c4d47c9b489f40ed80411d985b88dd11debb182c18495c320a48279ef395",
+      "source_id": [
+        477
+      ],
+      "record_sha256": "f93eb348044ce064569a52d786e3c00bf44d646c2ba668c086e1cb17b50698e6",
+      "deck_size": 625,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "0243077fef91db6ae1376d587688d95789ae51fd8193458edb51ce78fa6a903d",
+      "source_id": [
+        478
+      ],
+      "record_sha256": "66e919ffff48783a461046b2b9125ed64bf01b7e2345f3bb39b99d0f67c8ef18",
+      "deck_size": 567,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-199"
+    },
+    {
+      "spectrum_key": "290aa05e088a3f3eecb4765b34f35a5ceeed5eecbd3d75f001f2481837d35de9",
+      "source_id": [
+        479
+      ],
+      "record_sha256": "1a2942b25956cbbf53309d2f6106a7ccca9c3b708fbee051b8b0f7241f8c1e9a",
+      "deck_size": 494,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-9"
+    },
+    {
+      "spectrum_key": "efd06ceb8cdc6cc3fce9b15c1964ae6b019905a39f7bfa8462f8d09e33e1e53c",
+      "source_id": [
+        480
+      ],
+      "record_sha256": "fe9e4a668b239e06fd3c5e6d5d0889e446dd6a281bf1a08b12c93c8e5a62916b",
+      "deck_size": 334,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-216"
+    },
+    {
+      "spectrum_key": "b87bdb06ce8adae4f13c2ef267d48cd66d14366ede72b76ea63af638a9dd734e",
+      "source_id": [
+        481
+      ],
+      "record_sha256": "c5be490b62fb891f5b1e276415c4fbfefc7721a69bb52ed2996c190d143cdb75",
+      "deck_size": 208,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-9"
+    },
+    {
+      "spectrum_key": "80c84b1757fa8004a842730e6852a05cce1f0a5166ca59823b3ce6201ab20795",
+      "source_id": [
+        482
+      ],
+      "record_sha256": "e1d9d31c067ac4f26093b43eceacd62a7d1465dca96395fc20b0474cfe9b0fc7",
+      "deck_size": 758,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "e2eae8646fdb4ec9f5ab50408c4c4e631810072fcb2a2961f945a4415ea6e642",
+      "source_id": [
+        483
+      ],
+      "record_sha256": "88e0d5f0d8f6c31269367af21ff59379ce348487d69fe2348e7348cbfb815001",
+      "deck_size": 991,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-1711"
+    },
+    {
+      "spectrum_key": "c394929d7e846285617a4fc1b83b0d0149d9c5db2fc5811d7148088c0eee7d4b",
+      "source_id": [
+        484
+      ],
+      "record_sha256": "e291285f7a2c682c912c1413f56991ce7616e0c73c9072f83236bcd66463772c",
+      "deck_size": 1171,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-7111"
+    },
+    {
+      "spectrum_key": "758ba46a8bfdd03a78eb6a5d87ee04939d139702fa2daa1349e0e5d2b3e67ff6",
+      "source_id": [
+        485
+      ],
+      "record_sha256": "de999914fb563e59d8bdc8697ac78658133b77fb53756580a65a6748cf894acb",
+      "deck_size": 685,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "e48bad8aa6bb2af21ac4fe53ada62740cd21c8a88c637c90cfe3cb463844a33c",
+      "source_id": [
+        486
+      ],
+      "record_sha256": "804f487dfaf63be321939d65d075cb99cbb1e42d058932f7e1b992556c1da7e1",
+      "deck_size": 1641,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "28c80b2d46bf5d7fb1c92d8754f5a3e54f351a6b7bb11d1e6af9aa7a1d1f569e",
+      "source_id": [
+        488
+      ],
+      "record_sha256": "7655b0690723aac4673ee4008e19667238df2f1834abb1bcf0832923b19986bb",
+      "deck_size": 527,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-9"
+    },
+    {
+      "spectrum_key": "d3717b4f9df5924828c5915bd37e9074c190b27c9eea1147d3425dae92208416",
+      "source_id": [
+        489
+      ],
+      "record_sha256": "13039b4de355e4a8825ffe932f6596c9b1d5195c2ff952eb7326603cb4bb6777",
+      "deck_size": 23,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-2075"
+    },
+    {
+      "spectrum_key": "4ef2ecb28561e83be663404fcdc023abd75bd6e5d665dafc8fe03189498c1ffd",
+      "source_id": [
+        490
+      ],
+      "record_sha256": "62ec6923f3550cbd11fee6d4f284ee823de80e190c8a5886cf760632c3b71cd4",
+      "deck_size": 966,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "d8f2ac581133b07d88faa1e3637c2a2fbe8011ee521946355adabc229dd6f20c",
+      "source_id": [
+        491
+      ],
+      "record_sha256": "a97e4bbb28e99e2f2e27e8f50a45909876db75cd8a1ac9559f08b6f14e7d5d0b",
+      "deck_size": 378,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "69c059d4a0130474f11cc7c1b2b6860b62ee8cbd94d2e62cef9e2d95057a3f35",
+      "source_id": [
+        492
+      ],
+      "record_sha256": "dfe2f44a11b85c6ae8b5c80c73b8866cf9c1f08755103d89875b20e67107feda",
+      "deck_size": 1659,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "6b963327556972e7aff492af6ea5c554a0ca6f90a56210dd2638989b780c9557",
+      "source_id": [
+        493
+      ],
+      "record_sha256": "4bcbdcfd0d2c36d4474844707eaa4ba4f6eb779fc685ed5afe4fbbefaad3143c",
+      "deck_size": 1677,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "e4cbb1ddee6546e3f56817857527314c8b6a8477a36e0af38abc562310222776",
+      "source_id": [
+        494
+      ],
+      "record_sha256": "9f3da4dc4c50e1f14710c807c653444d4edb9049a8ae4135bb215e00ef2013ee",
+      "deck_size": 1360,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 5
+    },
+    {
+      "spectrum_key": "e57c1ec139905222a690f6a643523bc69a4cc22fe3d7c26791a233c02f2867fc",
+      "source_id": [
+        495
+      ],
+      "record_sha256": "b12dd7601cb1272059e02c3834ce7292dea47d931f0497c25ab58110e856ea8b",
+      "deck_size": 1363,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "5e520f837dfdba4355b548d929adb7f6f463c63424479c4c069c13c9db2df92e",
+      "source_id": [
+        496
+      ],
+      "record_sha256": "7428c258b49df5c47c07279d09285851397c218ff7c8579cbe02758097489c6b",
+      "deck_size": 1233,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "8a8ab6e419a235c3944ea7811bde53cf0905b79421a55ef2cb922728b718265f",
+      "source_id": [
+        497
+      ],
+      "record_sha256": "6d55b7e98c3c6aba5767bdeb81682897f36e1bc14e672f75de5d6d208803e1f4",
+      "deck_size": 853,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "30595b84d7ee29bf7cdbaa44693dc83e39f36d8f4173c3c71e6aedfa7ba90b06",
+      "source_id": [
+        498
+      ],
+      "record_sha256": "f11a0f668b895ad537defdfb06500aacd5077d411eea98992a8d133994b8c147",
+      "deck_size": 1476,
+      "origin_kind": "enumerated_complete",
+      "status": "rationally feasible",
+      "witness_support": 6
+    },
+    {
+      "spectrum_key": "6b238b52fff89d8e33140f63e894d16c2e02e06b402142498e90a2941a761faa",
+      "source_id": [
+        499
+      ],
+      "record_sha256": "8c88ccc2aa6f6339aaad263a178a886cf9259375884819f788ce853b745edec7",
+      "deck_size": 1519,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "target_margin": "-109"
     },
     {
       "spectrum_key": "691a218811f16f27009f69eb80df54ce3603fdadfeab0d5d0baf4d77bd3b6959",

@@ -6,9 +6,10 @@ Run after the writer stops:
         research/equiangular-lines-dimension-18/work/spectral_deletion_resume_audit.py \
         --seconds 10
 
-An independent shared lock prevents auditing a moving manifest.  The manifest
-fingerprint is measured afresh on each run, so the same auditor works after
-later extensions.  The fixed input and seed fingerprints are enforced.
+An independent shared lock prevents auditing a moving manifest.  The current
+manifest fingerprint is measured afresh; the input, seed, and pre-extension
+checkpoint fingerprints are fixed for this batch.  A later batch must update
+the pre-extension baseline explicitly.
 No deletion search or linear program is run.  Saved deck completeness relies
 on the separately reviewed generator; this checks provenance, recovery state,
 normalization, every saved dual certificate, and every primal witness.
@@ -36,6 +37,8 @@ ENDPOINT_NAME = "local_graph_endpoint_deletion.json"
 ENDPOINT_SHA256 = "da7e867348e9a45f9d2c3d985ef0acb16b0f79639dccc985fc33ff247276b75b"
 PREVIOUS_MANIFEST_SHA256 = "7c4361fb1fbf2396fb89ae8bd23e03eb4dfd8c6227aa69076d1a0078cb8f4ae0"
 PREVIOUS_AUDIT_SHA256 = "50d65505e64a4985e9d28b688881d409c2747b0f05ae5cea51aa0e560b3bb7e8"
+PRE_EXTENSION_MANIFEST_SHA256 = "dab08fabf65f3e706766e78e095647094a726fe6929c5ecd58f74d97d8f7b6de"
+PRE_EXTENSION_AUDIT_SHA256 = "abd0efc1d5812316ae8ad1b09ed5e3a19994d2b5b89f4ef8eeabb7a7e11015f5"
 
 
 def digest(raw):
@@ -121,6 +124,26 @@ def main():
     preserved_records = {row["spectrum_key"]: row["record_sha256"]
                          for row in previous_audit["candidate"]}
     assert len(previous_audit["candidate"]) == len(preserved_records) == 490
+    prior_run = manifest["prior_run_checkpoint"]
+    assert prior_run["source_file"] == SOURCE_NAME and prior_run["source_sha256"] == SOURCE_SHA256
+    assert prior_run["source_full_spectrum_coverage"] is True
+    assert prior_run["input_candidate_count"] == 1718 and prior_run["completed_unique_count"] == 491
+    assert prior_run["manifest_archive"] == "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491.json"
+    prior_manifest_raw = (work / prior_run["manifest_archive"]).read_bytes()
+    prior_audit_raw = (work / prior_run["audit_archive"]).read_bytes()
+    assert digest(prior_manifest_raw) == prior_run["manifest_sha256"] == PRE_EXTENSION_MANIFEST_SHA256
+    assert digest(prior_audit_raw) == prior_run["audit_sha256"] == PRE_EXTENSION_AUDIT_SHA256
+    prior_manifest = json.loads(prior_manifest_raw)
+    prior_audit = json.loads(prior_audit_raw)
+    assert prior_manifest["source_sha256"] == prior_audit["source_sha256"] == SOURCE_SHA256
+    assert prior_audit["manifest_sha256"] == PRE_EXTENSION_MANIFEST_SHA256
+    assert prior_manifest["completed_unique_count"] == prior_audit["complete_record_count"] == 491
+    assert len(prior_manifest["excluded_source_id"]) == 143
+    assert len(prior_manifest["rationally_feasible_source_id"]) == 348
+    assert manifest["source_history"] == prior_manifest["source_history"]
+    pre_extension_records = {row["spectrum_key"]: row["record_sha256"]
+                             for row in prior_audit["candidate"]}
+    assert len(prior_audit["candidate"]) == len(pre_extension_records) == 491
     origin_input = {}
     for name, fingerprint, data in (
         (SOURCE_NAME, SOURCE_SHA256, source),
@@ -240,6 +263,8 @@ def main():
         raw = path.read_bytes()
         if key in preserved_records:
             assert digest(raw) == preserved_records[key], (key, "Historical complete record changed")
+        if key in pre_extension_records:
+            assert digest(raw) == pre_extension_records[key], (key, "Pre-extension complete record changed")
         record = json.loads(raw)
         assert record["complete"] is True
         assert record["spectrum_key"] == key == coefficient_key(record["F_coefficient"])
@@ -323,6 +348,7 @@ def main():
     assert set(seed_by_key) <= completed_keys
     assert set(unconditional) <= completed_keys
     assert set(preserved_records) <= completed_keys
+    assert set(pre_extension_records) <= completed_keys
     # The C7 endpoint's conditional 54-deletion obstruction must not replace
     # its unchanged ordinary, rationally feasible seed record.
     assert all(manifest_by_key[key]["configuration_status"] == "rationally feasible"
@@ -362,6 +388,7 @@ def main():
                for indices in last["new_complete_source_id"])
     assert manifest["cumulative_extension_seconds"] >= 0 and last["elapsed_seconds"] >= 0
     assert manifest["cumulative_extension_seconds"] >= previous_manifest["cumulative_extension_seconds"]
+    assert manifest["cumulative_extension_seconds"] >= prior_manifest["cumulative_extension_seconds"]
     extra_files = sorted(path.name for path in record_directory.glob("*.json") if path.stem not in details)
     temporary_files = sorted(path.name for path in record_directory.glob("*.tmp"))
     budget_check()
@@ -384,6 +411,8 @@ def main():
         "previous_audit_archive": historical["audit_archive"],
         "previous_audit_sha256": PREVIOUS_AUDIT_SHA256,
         "previous_complete_records_preserved_byte_for_byte": len(preserved_records),
+        "prior_run_checkpoint": prior_run,
+        "pre_extension_complete_records_preserved_byte_for_byte": len(pre_extension_records),
         "seed_migration_count": 235,
         "endpoint_source_sha256": ENDPOINT_SHA256,
         "unconditional_endpoint_migration_count": 2,
