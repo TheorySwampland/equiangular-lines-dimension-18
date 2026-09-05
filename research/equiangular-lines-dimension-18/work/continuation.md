@@ -1,0 +1,80 @@
+# 继续研究的入口
+
+本记录对应 2026-09-06 的第四批结果。研究目标始终是构造或排除 \(\mathbb R^{18}\) 中的 59 条等角线；当前为部分进展。权限与资源以 [ENTRY.md](../ENTRY.md) 为准，禁止联网搜索研究文献。Owner 已明确允许 AI Forum 的查询、读帖、发帖与回复；论坛交流仍需遵守其同步要求。
+
+## 已经闭合的部分
+
+* [当前结果](../output/result.md) 是对外结论入口。[完整上界证明](../output/upper-bound.md) 与精确 57 线坐标共同独立确立 \(57\le N(18)\le59\)。上界中最后一个 60 阶谱有初等五点匹配矛盾证明，无需完成原先的团搜索。
+* [Latin 核心定理](latin-core-bound.md) 覆盖全部六阶 Latin 方：任何完整 36 线核心在 18 维中都至多扩展到 57 条。分类、投影等距和图上界均有精确证书与独立复核。不要把“含这种核心”省略成对一般配置的结论。
+* 任一 59 线候选角余弦为 \(1/5\)，Gram 秩恰为 18，Seidel 谱中 \(-5\) 重数为 41、11 重数至少为 4。其余 18 根和为 205、平方和为 2397。[一般枚举覆盖审查](spectral-enumeration-audit.md) 与 [低重数删除证书](spectral-low-multiplicity.md) 给出最新的重数加强。
+* [整数谱筛选](integer-spectrum-filter.md) 的 28 个候选排除 16 个，剩余编号为 \(1,3,6,8,12,14,17,18,24,26,27,28\)。这十二个只通过当前必要条件；它们不代表全部可能的非整数谱。
+* [柱分解](pillar-route.md) 给出负六团情况下十柱的总数 53、平方和至多 345、至少九柱非空、每柱至多 12。候选所给仿射整数格不能含范数平方 1 向量；尚不能据此断言其根系满秩或必含 Latin 核心。
+
+## 一般谱计算的准确状态
+
+令 \(\chi_S(x)=(x+5)^{41}q(x)\)，并取
+
+\[
+F(t)=\frac{q(2t+11)}{2^{17}t}
+=2t^{17}-7t^{16}-4t^{15}+\cdots.
+\]
+
+[因子界](spectral_factor_bound.md) 允许唯一分解
+
+\[
+F=t^z(t-1)^u(t+1)^vR,
+\quad R(0)R(1)R(-1)\ne0,
+\quad D=\deg R\le\min\!\left(17-z,\left\lfloor\frac{324z+317}{118}\right\rfloor\right)\le13.
+\]
+
+[模四条件](spectral_mod4.md) 与两个 Euler 同余都已独立证明。全实根性通过归一化导数的临界值交替符号作精确递归，使用 Sage AA 的实代数数比较与取整，不用浮点数排除候选。
+
+最新检查点是 [spectral_general_strong.partial.json](spectral_general_strong.partial.json)：
+
+| 项目 | 状态 |
+| --- | --- |
+| 范围 | 全实根、固定前三项、模四及两个 Euler 必要条件 |
+| `complete` | `false` |
+| 已输出 | 1639 个形式多项式，其中 17 个是整数谱 |
+| 分块 | 已完成 326 / 377 |
+| 前沿 | 108 个前缀，分属 51 个未完成分块 |
+| 累计访问节点 | 417042 |
+| 下一个分块 | 编号 326，\((z,u,v,D)=(7,1,1,8)\) |
+| 剩余次数分布 | \(D=8,9,10,11,12,13\) 分别有 \(5,21,15,6,3,1\) 块 |
+
+三个快照不能混用计数：原始递归为 752 项；旧模二分块快照为 15096 项；最新强化快照为 1639 项。旧模二快照中 1433 项通过强化条件并全部保留，之后新增 206 项。原始递归中合格的 100 项也全部包含。独立验证报告 [spectral_general_validation.json](spectral_general_validation.json) 记录精确 SHA-256 和逐项有理 Sturm 核验。
+
+当前候选文件故意保留枚举声明范围的全部输出，包括后来被删除证书排除的条目。其 17 个整数谱与经过进一步排除后剩余的 12 个整数谱是不同筛选层级。后续排除应另存证书及幸存集合，或明确迁移后的范围，不能静默改写计数。
+
+\(z=0,1,2\) 子类已经完整处理，分别对应 11 的重数为 1、2、3，均已排除。全局未访问的分支不能据此省略。1639 项也不是完整的“剩余可实现谱”。
+
+## 恢复与核验
+
+从仓库根运行，且同时只允许一个枚举写者：
+
+```sh
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_factor_enum.py --seconds 240 --resume research/equiangular-lines-dimension-18/work/spectral_general_strong.partial.json --compare research/equiangular-lines-dimension-18/work/spectral_general_enum.partial.json
+```
+
+`--seconds` 是本次运行的有限计算片段，不是 Owner 指定的总预算。程序自动恢复强化范围，时限到达后保存完整前沿；只有前沿为空才写完成文件。固定输出及临时文件名不能供多个并发枚举进程使用。若要并行分块，必须先增加明确的输出路径与分块范围参数，再独立核验合并覆盖。
+
+恢复后用独立程序核验新快照，并更新报告：
+
+```sh
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_validate.py research/equiangular-lines-dimension-18/work/spectral_general_strong.partial.json --compare research/equiangular-lines-dimension-18/work/spectral_general_enum.partial.json --output research/equiangular-lines-dimension-18/work/spectral_general_validation.json
+```
+
+本轮原始 17 次枚举运行约 300 秒，分块路线累计约 900 秒。后者已进入较高次数；前沿长度不能估计剩余树规模，因此目前没有可靠的完成时间估计。所有运行共享本机资源，后续应继续采用有限片段，记录每个分块的节点、耗时和候选增量，再判断优化或扩算是否值得。
+
+## 优先方向
+
+1. **从必要谱到矩阵实现。** 对完成分块或后续完整列表逐谱生成 59 到 58 阶删除多项式，寻找非负计数不可能性证书。低重数三谱已示范两种独立枚举及共同常数项证书：全部删除都保留特征值 11 的原重数，违反导数恒等式。一般删除的度数取决于不同特征值个数，不能预期所有候选都同样便宜。
+2. **改进完整一般枚举。** 对剩余 51 块先做分块耗时分析，再考虑更强且有证明的同余、可认证的实根区间加速或安全并行。当前低重数排除是完整的，但高次数非整数谱仍是计算障碍。
+3. **迫使核心或排除无核心配置。** Latin 定理已经处理含完整核心的系统，真正缺的是从 59 条线本身得到核心，或控制不含核心者。仿射格无范数 1 向量与负六团柱数限制可作为条件，不能额外假定存在负六团或满秩根系。
+4. **等价图结构。** 寻找或排除 58 顶点简单图 \(A\)，使 \(10I-5A+2J\succeq0\) 且秩 17。必要边数为 692 至 730，邻接特征值恰有一个大于 2，且 2 的重数为 40 或 41；详见 [独立谱归约](independent-spectral.md)。这个表述覆盖全部候选，但尚无足够强的结构分类。
+
+## 提交与来源
+
+前三个自然批次已分别提交并推送为 `507256e`、`b489884`、`35f14c0`。它们依次包含可复验基线、所有 Latin 核心的 57 上界、完整全局上界与整数谱筛选。第四批归档一般谱归约、低重数排除和可恢复前沿。
+
+不要修改 `AGENTS.md`、`AGENTS2.md` 或人类评价文件 `STATUS.md`。提交时检查并发改动，使用明确文件列表；不要把其他任务的暂存内容带入研究提交。所有数学输入、推导、计算及失败尝试均保留在本单元；截至上述结果没有联网搜索研究文献。
