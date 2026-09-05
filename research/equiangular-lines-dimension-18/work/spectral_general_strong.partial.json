@@ -6,16 +6,17 @@
   "arithmetic": "Sage AA exact algebraic real roots and exact integer bounds",
   "node_count": {
     "1": 4,
-    "2": 323,
-    "3": 5258,
-    "4": 30497,
-    "5": 171394,
-    "6": 140205,
-    "7": 64885,
-    "8": 4476
+    "2": 348,
+    "3": 6314,
+    "4": 44166,
+    "5": 324016,
+    "6": 315115,
+    "7": 287566,
+    "8": 25094,
+    "9": 4850
   },
-  "polynomial_count": 1639,
-  "elapsed_seconds": 900.0171395430025,
+  "polynomial_count": 1698,
+  "elapsed_seconds": 1620.0204113750042,
   "case_count": 377,
   "case": [
     {
@@ -4201,11 +4202,47 @@
     "323": 17220,
     "324": 28117,
     "325": 4484,
-    "326": 17292
+    "326": 20177,
+    "327": 43684,
+    "328": 18943,
+    "329": 60373,
+    "330": 48107,
+    "331": 21,
+    "332": 300,
+    "333": 1637,
+    "334": 4925,
+    "335": 7687,
+    "336": 6666,
+    "337": 215,
+    "338": 1537,
+    "339": 8898,
+    "340": 13463,
+    "341": 24609,
+    "342": 1212,
+    "343": 6678,
+    "344": 19311,
+    "345": 30851,
+    "346": 8891,
+    "347": 24611,
+    "348": 91372,
+    "349": 26037,
+    "350": 76782,
+    "351": 60736
   },
   "block_tracking_started_at_elapsed": 300.01538808400073,
   "discarded_polynomials_on_strengthening": 13663,
-  "modular_pruned_nodes": 54075,
+  "modular_pruned_nodes": 100788,
+  "moment_pruned_nodes": {
+    "hankel": 76957,
+    "localized": 2372
+  },
+  "moment_tracking_started_at_elapsed": 900.0171395430025,
+  "moment_pruning": "exact integer Newton sums, Hankel PSD, and root-interval-localized PSD",
+  "pattern_pruned_nodes": 211305,
+  "pattern_tracking_started_at_elapsed": 1140.0175272090055,
+  "pattern_pruning": "complete mod-4 and Euler residual patterns filtered by two integer-evaluation bounds; enabled only in strong scope",
+  "evaluation_pattern_count": 1589,
+  "evaluation_pattern_tracking_started_at_elapsed": 1380.0178445840065,
   "polynomial": [
     {
       "coefficient": [
@@ -60769,6 +60806,2198 @@
         7,
         -1
       ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        36,
+        -18,
+        -52,
+        42,
+        25,
+        -24,
+        -4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1)^2 * t^7 * (t^2 - t - 1)^2 * (t^4 + 1/2*t^3 - 4*t^2 - 2*t + 2)",
+      "zero_multiplicity": 7,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        15,
+        24,
+        -19,
+        -20,
+        4,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        38,
+        -24,
+        -57,
+        72,
+        7,
+        -48,
+        25,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1)^2 * t^7 * (t^2 + 1/2*t - 2) * (t^3 - t^2 - 2*t + 1)^2",
+      "zero_multiplicity": 7,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        17,
+        22,
+        -30,
+        -10,
+        17,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        39,
+        -28,
+        -53,
+        76,
+        -6,
+        -34,
+        17,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1)^2 * t^7 * (t^8 - 3/2*t^7 - 6*t^6 + 9*t^5 + 10*t^4 - 31/2*t^3 - 3*t^2 + 13/2*t - 1)",
+      "zero_multiplicity": 7,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        18,
+        20,
+        -31,
+        -6,
+        13,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        40,
+        -34,
+        -36,
+        50,
+        9,
+        -24,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1)^2 * t^7 * (t^2 - t - 1)^2 * (t^4 + 1/2*t^3 - 4*t^2 + 2)",
+      "zero_multiplicity": 7,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        19,
+        16,
+        -23,
+        -12,
+        8,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        2,
+        -44,
+        -8,
+        25,
+        12,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1) * t^8 * (t^2 - t - 1)^2 * (t^4 - 5/2*t^3 - 3/2*t^2 + 9/2*t + 1/2)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 1,
+      "residual_coefficient": [
+        2,
+        -9,
+        5,
+        24,
+        -22,
+        -22,
+        14,
+        11,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -4,
+        -41,
+        12,
+        15,
+        -8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1) * t^8 * (t^2 - 5/2*t + 1/2) * (t^3 - t^2 - 2*t + 1)^2",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 1,
+      "residual_coefficient": [
+        2,
+        -9,
+        5,
+        25,
+        -29,
+        -12,
+        24,
+        -9,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -6,
+        -48,
+        10,
+        29,
+        0,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * (t + 1) * t^8 * (t^2 - t - 1)^2 * (t^3 - 1/2*t^2 - 5/2*t + 1)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 1,
+      "residual_coefficient": [
+        2,
+        -9,
+        5,
+        27,
+        -33,
+        -15,
+        25,
+        4,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -12,
+        -29,
+        18,
+        6,
+        -6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^2 + 3/2*t - 1/2) * (t^3 - 2*t^2 - t + 1)^2",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        22,
+        10,
+        -19,
+        -1,
+        5,
+        -1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -10,
+        -40,
+        14,
+        21,
+        -4,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^2 - t - 1)^2 * (t^4 - 1/2*t^3 - 9/2*t^2 + 2)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        23,
+        13,
+        -27,
+        -13,
+        8,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -40,
+        28,
+        9,
+        -8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^2 - t - 1) * (t^6 - 3/2*t^5 - 5*t^4 + 11/2*t^3 + 11/2*t^2 - 4*t + 1/2)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        24,
+        10,
+        -30,
+        -2,
+        7,
+        -1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -36,
+        16,
+        17,
+        -4,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^2 - t - 1)^2 * (t^4 - 1/2*t^3 - 9/2*t^2 + 1/2*t + 3/2)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        24,
+        10,
+        -26,
+        -10,
+        7,
+        3
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -16,
+        -41,
+        32,
+        7,
+        -8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^3 - t^2 - 2*t + 1) * (t^5 - 3/2*t^4 - 4*t^3 + 9/2*t^2 + 5/2*t - 1/2)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        25,
+        9,
+        -32,
+        0,
+        7,
+        -1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -12,
+        -53,
+        36,
+        23,
+        -24,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^2 - 1/2*t - 5/2) * (t^3 - t^2 - 2*t + 1)^2",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        25,
+        13,
+        -40,
+        -4,
+        19,
+        -5
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        35,
+        -20,
+        -37,
+        34,
+        2,
+        -6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1) * t^8 * (t^3 - 3*t + 1) * (t^5 - 5/2*t^4 - 3/2*t^3 + 9/2*t^2 + t - 1/2)",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 1,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -5,
+        -9,
+        26,
+        6,
+        -31,
+        3,
+        5,
+        -1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        26,
+        2,
+        -27,
+        -4,
+        8,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 13*t^5 + t^4 - 27/2*t^3 - 2*t^2 + 4*t + 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        26,
+        2,
+        -27,
+        -4,
+        8,
+        2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        27,
+        0,
+        -31,
+        -4,
+        12,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - t - 1)^2 * (t^4 - 3/2*t^3 - 4*t^2 + 2*t + 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        27,
+        0,
+        -31,
+        -4,
+        12,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        28,
+        -2,
+        -32,
+        6,
+        9,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 14*t^5 - t^4 - 16*t^3 + 3*t^2 + 9/2*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        28,
+        -2,
+        -32,
+        6,
+        9,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -10,
+        -26,
+        12,
+        5,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 29/2*t^5 - 5*t^4 - 13*t^3 + 6*t^2 + 5/2*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -10,
+        -26,
+        12,
+        5,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -6,
+        -34,
+        14,
+        9,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^3 - t^2 - 2*t + 1) * (t^5 - 5/2*t^4 - 5/2*t^3 + 6*t^2 + 1/2*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -6,
+        -34,
+        14,
+        9,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -6,
+        -30,
+        8,
+        9,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 9/2*t^4 + 6*t^3 - 3*t^2 - 2*t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -6,
+        -30,
+        8,
+        9,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -6,
+        -30,
+        12,
+        5,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 29/2*t^5 - 3*t^4 - 15*t^3 + 6*t^2 + 5/2*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -6,
+        -30,
+        12,
+        5,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -4,
+        -36,
+        10,
+        12,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - 2) * (t^3 - 2*t^2 - 2*t + 2) * (t^3 - 3/2*t^2 - t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -4,
+        -36,
+        10,
+        12,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -4,
+        -32,
+        4,
+        8,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^3 - 3/2*t^2 - t + 1/2) * (t^5 - 2*t^4 - 4*t^3 + 6*t^2 + 4*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -4,
+        -32,
+        4,
+        8,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -2,
+        -38,
+        6,
+        13,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - 3/2*t - 2) * (t^3 - t^2 - 2*t + 1)^2",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -2,
+        -38,
+        6,
+        13,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -35,
+        16,
+        9,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 15*t^5 - 4*t^4 - 35/2*t^3 + 8*t^2 + 9/2*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -35,
+        16,
+        9,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -31,
+        10,
+        9,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 5*t^4 + 6*t^3 - 7/2*t^2 - 2*t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -31,
+        10,
+        9,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -31,
+        12,
+        5,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 5*t^4 + 6*t^3 - 7/2*t^2 - t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -31,
+        12,
+        5,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -31,
+        12,
+        9,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 + 1/2*t - 2) * (t^3 - 2*t^2 - t + 1)^2",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -8,
+        -31,
+        12,
+        9,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -6,
+        -35,
+        10,
+        8,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 15*t^5 - 3*t^4 - 35/2*t^3 + 5*t^2 + 4*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -6,
+        -35,
+        10,
+        8,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -4,
+        -39,
+        8,
+        13,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 5*t^4 + 8*t^3 - 7/2*t^2 - 3*t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        30,
+        -4,
+        -39,
+        8,
+        13,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -12,
+        -31,
+        16,
+        8,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - t - 1) * (t^6 - 5/2*t^5 - 7/2*t^4 + 19/2*t^3 - 6*t + 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -12,
+        -31,
+        16,
+        8,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -12,
+        -31,
+        18,
+        4,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 31/2*t^5 - 6*t^4 - 31/2*t^3 + 9*t^2 + 2*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -12,
+        -31,
+        18,
+        4,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -10,
+        -33,
+        14,
+        9,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 31/2*t^5 - 5*t^4 - 33/2*t^3 + 7*t^2 + 9/2*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -10,
+        -33,
+        14,
+        9,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -10,
+        -33,
+        16,
+        5,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 11/2*t^4 + 6*t^3 - 9/2*t^2 - t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -10,
+        -33,
+        16,
+        5,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -8,
+        -39,
+        16,
+        12,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - t - 1) * (t^6 - 5/2*t^5 - 7/2*t^4 + 19/2*t^3 + 2*t^2 - 8*t + 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -8,
+        -39,
+        16,
+        12,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -8,
+        -35,
+        4,
+        16,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - t - 1)^2 * (t^4 - 3/2*t^3 - 4*t^2 + 4*t + 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -8,
+        -35,
+        4,
+        16,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -4,
+        -43,
+        0,
+        24,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^2 - t - 1)^2 * (t^3 + 1/2*t^2 - 3*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        -4,
+        -43,
+        0,
+        24,
+        8
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -16,
+        -24,
+        14,
+        4,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 16*t^5 - 8*t^4 - 12*t^3 + 7*t^2 + 2*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -16,
+        -24,
+        14,
+        4,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -14,
+        -28,
+        14,
+        5,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 6*t^4 + 5*t^3 - 4*t^2 - t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -14,
+        -28,
+        14,
+        5,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -12,
+        -36,
+        20,
+        8,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 16*t^5 - 6*t^4 - 18*t^3 + 10*t^2 + 4*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -12,
+        -36,
+        20,
+        8,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -12,
+        -36,
+        22,
+        4,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 16*t^5 - 6*t^4 - 18*t^3 + 11*t^2 + 2*t - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -12,
+        -36,
+        22,
+        4,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -10,
+        -36,
+        6,
+        17,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^2 - t - 1)^2 * (t^4 - 3/2*t^3 - 4*t^2 + 9/2*t + 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -10,
+        -36,
+        6,
+        17,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -18,
+        -26,
+        20,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 13/2*t^4 + 4*t^3 - 5*t^2 + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -18,
+        -26,
+        20,
+        1,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -38,
+        26,
+        5,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^3 - t^2 - 2*t + 1) * (t^5 - 5/2*t^4 - 5/2*t^3 + 8*t^2 - 3/2*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -38,
+        26,
+        5,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -38,
+        28,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 13/2*t^4 + 6*t^3 - 7*t^2 + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -38,
+        28,
+        1,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -34,
+        16,
+        9,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 13/2*t^4 + 6*t^3 - 5*t^2 - 2*t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        33,
+        -14,
+        -34,
+        16,
+        9,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -20,
+        -27,
+        20,
+        5,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^3 - 2*t^2 - t + 1) * (t^5 - 3/2*t^4 - 4*t^3 + 13/2*t^2 + 1/2*t - 2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -20,
+        -27,
+        20,
+        5,
+        -4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -20,
+        -27,
+        22,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 7*t^4 + 4*t^3 - 11/2*t^2 + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -20,
+        -27,
+        22,
+        1,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -16,
+        -39,
+        28,
+        5,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 2) * t^9 * (t^7 - 3/2*t^6 - 5*t^5 + 7*t^4 + 6*t^3 - 15/2*t^2 - t + 1/2)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        34,
+        -16,
+        -39,
+        28,
+        5,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        35,
+        -24,
+        -23,
+        22,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * t^9 * (t^8 - 7/2*t^7 - 2*t^6 + 35/2*t^5 - 12*t^4 - 23/2*t^3 + 11*t^2 - 1)",
+      "zero_multiplicity": 9,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        35,
+        -24,
+        -23,
+        22,
+        0,
+        -2
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        0,
+        -64,
+        0,
+        70,
+        12,
+        -40,
+        -16,
+        8,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1/2) * (t - 1)^2 * (t + 1)^2 * t^4 * (t^2 - t - 1)^4",
+      "zero_multiplicity": 4,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 2,
+      "residual_coefficient": [
+        2,
+        -7,
+        0,
+        18,
+        -2,
+        -21,
+        -4,
+        10,
+        6,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        40,
+        -28,
+        -64,
+        88,
+        14,
+        -68,
+        16,
+        20,
+        -8,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1/2) * (t - 1)^4 * t^4 * (t^2 - t - 1)^2 * (t^2 + t - 1)^2",
+      "zero_multiplicity": 4,
+      "plus_one_multiplicity": 4,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        1,
+        -12,
+        -6,
+        22,
+        11,
+        -12,
+        -6,
+        2,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        31,
+        2,
+        -59,
+        -8,
+        57,
+        22,
+        -21,
+        -16,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 3/2) * (t + 1)^2 * t^6 * (t^2 - t - 1)^4",
+      "zero_multiplicity": 6,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 2,
+      "residual_coefficient": [
+        2,
+        -11,
+        16,
+        10,
+        -34,
+        -1,
+        28,
+        2,
+        -10,
+        -3
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        32,
+        -8,
+        -48,
+        22,
+        28,
+        -12,
+        -8,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1/2) * (t - 1)^2 * t^6 * (t^4 - t^3 - 3*t^2 + t + 1)^2",
+      "zero_multiplicity": 6,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        11,
+        26,
+        -7,
+        -18,
+        -1,
+        4,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        35,
+        -14,
+        -55,
+        36,
+        33,
+        -22,
+        -9,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1)^2 * t^6 * (t^2 + t - 1) * (t^2 - t - 1)^2 * (t^3 - 1/2*t^2 - 5/2*t - 1/2)",
+      "zero_multiplicity": 6,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        14,
+        26,
+        -17,
+        -24,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        36,
+        -14,
+        -64,
+        42,
+        49,
+        -32,
+        -20,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1/2) * (t - 1)^2 * t^6 * (t^2 - t - 1)^2 * (t^2 - 2)^2",
+      "zero_multiplicity": 6,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        15,
+        28,
+        -23,
+        -32,
+        8,
+        16,
+        4
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        39,
+        -30,
+        -39,
+        44,
+        17,
+        -22,
+        -5,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 1)^2 * t^6 * (t^2 - t - 1)^3 * (t^3 + 3/2*t^2 - 3/2*t - 1/2)",
+      "zero_multiplicity": 6,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        18,
+        18,
+        -21,
+        -16,
+        6,
+        6,
+        1
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        39,
+        -26,
+        -59,
+        76,
+        9,
+        -46,
+        11,
+        8,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t - 3/2) * (t - 1)^2 * t^6 * (t^2 - t - 1)^2 * (t^2 + t - 1)^2",
+      "zero_multiplicity": 6,
+      "plus_one_multiplicity": 2,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -3,
+        -12,
+        18,
+        22,
+        -33,
+        -12,
+        18,
+        2,
+        -3
+      ]
+    },
+    {
+      "coefficient": [
+        2,
+        -7,
+        -4,
+        28,
+        2,
+        -38,
+        -6,
+        17,
+        8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "factor": "(2) * (t + 1/2) * t^8 * (t^4 - 2*t^3 - 2*t^2 + 3*t + 1)^2",
+      "zero_multiplicity": 8,
+      "plus_one_multiplicity": 0,
+      "minus_one_multiplicity": 0,
+      "residual_coefficient": [
+        2,
+        -7,
+        -4,
+        28,
+        2,
+        -38,
+        -6,
+        17,
+        8,
+        1
+      ]
     }
   ],
   "frontier": [
@@ -60977,793 +63206,733 @@
       [
         2,
         -7,
-        -4
+        -4,
+        62
       ]
     ],
     [
-      350,
-      [
-        2,
-        -5,
-        -9
-      ]
-    ],
-    [
-      349,
-      [
-        2,
-        -9,
-        5
-      ]
-    ],
-    [
-      348,
-      [
-        2,
-        -3,
-        -12
-      ]
-    ],
-    [
-      347,
+      351,
       [
         2,
         -7,
-        -2
-      ]
-    ],
-    [
-      346,
-      [
-        2,
-        -11,
-        16
-      ]
-    ],
-    [
-      345,
-      [
-        2,
-        -1,
-        -13
-      ]
-    ],
-    [
-      344,
-      [
-        2,
-        -5,
-        -7
-      ]
-    ],
-    [
-      343,
-      [
-        2,
-        -9,
-        7
-      ]
-    ],
-    [
-      342,
-      [
-        2,
-        -13,
-        29
-      ]
-    ],
-    [
-      341,
-      [
-        2,
-        1,
-        -12
-      ]
-    ],
-    [
-      340,
-      [
-        2,
-        -3,
-        -10
-      ]
-    ],
-    [
-      339,
-      [
-        2,
-        -7,
-        0
-      ]
-    ],
-    [
-      338,
-      [
-        2,
-        -11,
-        18
-      ]
-    ],
-    [
-      337,
-      [
-        2,
-        -15,
-        44
-      ]
-    ],
-    [
-      336,
-      [
-        2,
-        3,
-        -9
-      ]
-    ],
-    [
-      335,
-      [
-        2,
-        -1,
-        -11
-      ]
-    ],
-    [
-      334,
-      [
-        2,
-        -5,
-        -5
-      ]
-    ],
-    [
-      333,
-      [
-        2,
-        -9,
-        9
-      ]
-    ],
-    [
-      332,
-      [
-        2,
-        -13,
-        31
-      ]
-    ],
-    [
-      331,
-      [
-        2,
-        -17,
+        -4,
         61
       ]
     ],
     [
-      330,
+      351,
       [
         2,
         -7,
-        -4
+        -4,
+        60
       ]
     ],
     [
-      329,
-      [
-        2,
-        -5,
-        -9
-      ]
-    ],
-    [
-      328,
-      [
-        2,
-        -9,
-        5
-      ]
-    ],
-    [
-      327,
-      [
-        2,
-        -3,
-        -12
-      ]
-    ],
-    [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
+        59
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        58
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        57
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        56
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        55
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        54
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        53
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        52
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        51
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        50
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        49
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
         48
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         47
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         46
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         45
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         44
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         43
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         42
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         41
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         40
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         39
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         38
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         37
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         36
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         35
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         34
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         33
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         32
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         31
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         30
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
+        29,
+        50
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        48
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        46
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        44
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        42
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        40
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        38
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        36
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        34
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        32
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        30
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        28
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        26
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        24
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        22
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        20
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        18
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        16
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        14
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        12
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        10
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        8
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        6
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        4
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
         29,
         2
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         0
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -2
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -4
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -6
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -8
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -10
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -12
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -14
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -16
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -18
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -20
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
+        29,
+        -22,
+        7
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
+        29,
+        -22,
+        6
+      ]
+    ],
+    [
+      351,
+      [
+        2,
+        -7,
+        -4,
         29,
         -22,
         5
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -22,
         4
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -22,
         3
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -22,
         2
       ]
     ],
     [
-      326,
+      351,
       [
         2,
         -7,
-        -2,
+        -4,
         29,
         -22,
         1
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        0
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -1
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -2
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -3
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -4
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -5
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -6
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -7
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -8
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -9
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -10
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -11
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -12
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -13
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -14
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -15
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -16
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -17,
-        28
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -17,
-        26
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -17,
-        24
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -17,
-        22
-      ]
-    ],
-    [
-      326,
-      [
-        2,
-        -7,
-        -2,
-        29,
-        -22,
-        -17,
-        20,
-        -2
       ]
     ]
   ]

@@ -10,7 +10,7 @@
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
 * 59 线的 28 个整数谱候选经父矩阵同余及删除证书筛选后剩 12 个；非整数谱仍需处理。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 4。一般谱枚举已完成 377 个分块中的 326 个，保留 1639 个通过当前同余条件的形式候选及全部未访问前沿；这些候选尚未证明可实现。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般谱枚举和删除筛选尚未完成，已保存未访问前沿；形式候选尚未证明可实现。
 
 ## 入口
 
@@ -28,6 +28,9 @@
 | [`work/residual-lattice.md`](work/residual-lattice.md) | 残量覆盖与四个图的独立复核 |
 | [`work/integer-spectrum-filter.md`](work/integer-spectrum-filter.md) | 59 线整数谱由 28 个减至 12 个的精确筛选 |
 | [`work/spectral-low-multiplicity.md`](work/spectral-low-multiplicity.md) | 三个非整数低重数谱的完整删除与不可能性证书 |
+| [`work/spectral_parity_factor_bound.md`](work/spectral_parity_factor_bound.md) | 奇偶因子界、四重 11 子类的完整覆盖及重数至少为 5 |
+| [`work/spectral_second_factor_bound.md`](work/spectral_second_factor_bound.md) | 第二辅助不等式将一般剩余因子次数降至 11 |
+| [`work/spectral-general-deletion.md`](work/spectral-general-deletion.md) | 对固定早期快照的有界删除筛选及精确证书 |
 | [`work/spectral-general-enumeration.md`](work/spectral-general-enumeration.md) | 一般谱的精确枚举范围、部分检查点与复验命令 |
 | [`work/continuation.md`](work/continuation.md) | 继续研究时的已证结论、剩余障碍及恢复入口 |
 | [`work/pillar-route.md`](work/pillar-route.md) | 负团柱数限制及仿射格无范数 1 向量 |
@@ -41,5 +44,7 @@
 同日第三批完整重建输入上界。缺失的计算输入均在本地重新生成；最后一个 60 阶谱另有五点完美匹配矛盾的初等证明。59 线整数谱筛选和柱分解约束也通过独立复核，仍未排除一般 59 线系统。
 
 同日第四批建立一般非整数谱的因子次数界和模四条件，独立审查精确枚举的覆盖及断点恢复，并完成特征值 11 重数至多 3 的全部排除。全局枚举仍为部分结果；检查点保存了剩余 51 个分块，后续无需重跑已经结束的分支。
+
+同日第五批把特征值 11 的必要重数提高至至少 5，把剩余因子的次数上界从 13 降至 11，并加入经独立审查的矩条件、完整模四补全和整数评价筛选。固定早期快照中的 235 个谱另经精确删除筛选，排除 74 个；完整一般谱搜索及矩阵实现性仍未闭合。最新计算状态与恢复方法见继续研究入口。
 
 所有计算在本地进行。未联网搜索研究文献；AI Forum 的使用遵循 Owner 明确授予的例外及论坛规则。研究文件只在本单元内新增或更新，不修改仓库的权限或人类评价文件。

@@ -12,6 +12,9 @@ from pathlib import Path
 import time
 
 from sage.all import AA, QQ, PolynomialRing, binomial
+from spectral_evaluation_pattern import filter_patterns
+from spectral_moment_bound import moment_test
+from spectral_modular_pattern import build_patterns, prefix_sets
 
 
 SCOPE = (
@@ -155,6 +158,11 @@ def main():
     strengthened = args.strengthen
     discarded_on_migration = 0
     modular_pruned = 0
+    moment_pruned = Counter()
+    moment_tracking_started = 0.0
+    pattern_pruned = 0
+    pattern_tracking_started = 0.0
+    evaluation_pattern_tracking_started = 0.0
     if args.resume:
         saved = json.loads(args.resume.read_text())
         assert saved["scope"] in (SCOPE, STRONG_SCOPE) and saved["strategy"] == STRATEGY and not saved["complete"]
@@ -168,7 +176,20 @@ def main():
         block_tracking_started = saved.get("block_tracking_started_at_elapsed", previous_seconds)
         discarded_on_migration = saved.get("discarded_polynomials_on_strengthening", 0)
         modular_pruned = saved.get("modular_pruned_nodes", 0)
+        moment_pruned.update(saved.get("moment_pruned_nodes", {}))
+        moment_tracking_started = saved.get("moment_tracking_started_at_elapsed", previous_seconds)
+        pattern_pruned = saved.get("pattern_pruned_nodes", 0)
+        pattern_tracking_started = saved.get("pattern_tracking_started_at_elapsed", previous_seconds)
+        evaluation_pattern_tracking_started = saved.get(
+            "evaluation_pattern_tracking_started_at_elapsed", previous_seconds
+        )
     if strengthened:
+        modular_patterns = build_patterns(cases)
+        modular_patterns = filter_patterns(cases, modular_patterns)
+        allowed_modular_prefixes = [
+            prefix_sets(patterns, case["degree"])
+            for patterns, case in zip(modular_patterns, cases)
+        ]
         retained = [
             entry for entry in completed
             if modular_prefix(dict(enumerate(entry["coefficient"])))
@@ -200,6 +221,14 @@ def main():
             "block_tracking_started_at_elapsed": block_tracking_started,
             "discarded_polynomials_on_strengthening": discarded_on_migration,
             "modular_pruned_nodes": modular_pruned,
+            "moment_pruned_nodes": dict(moment_pruned),
+            "moment_tracking_started_at_elapsed": moment_tracking_started,
+            "moment_pruning": "exact integer Newton sums, Hankel PSD, and root-interval-localized PSD",
+            "pattern_pruned_nodes": pattern_pruned,
+            "pattern_tracking_started_at_elapsed": pattern_tracking_started,
+            "pattern_pruning": "complete mod-4 and Euler residual patterns filtered by two integer-evaluation bounds; enabled only in strong scope",
+            "evaluation_pattern_count": sum(map(len, modular_patterns)) if strengthened else 0,
+            "evaluation_pattern_tracking_started_at_elapsed": evaluation_pattern_tracking_started,
             "polynomial": completed,
         }
         if not complete:
@@ -220,6 +249,10 @@ def main():
             counts[degree] += 1
             block_nodes[case_index] += 1
             if strengthened:
+                residue = tuple(value % 4 for value in coefficients)
+                if residue not in allowed_modular_prefixes[case_index][degree]:
+                    pattern_pruned += 1
+                    continue
                 multiplier = multiplier_coefficients[case_index]
                 width = 18 if degree == order else len(coefficients)
                 known = {
@@ -234,6 +267,10 @@ def main():
                 if not modular_prefix(known):
                     modular_pruned += 1
                     continue
+            hankel, localized = moment_test(coefficients, order)
+            if not (hankel and localized):
+                moment_pruned["hankel" if not hankel else "localized"] += 1
+                continue
             if degree == 1:
                 current = ring(list(reversed(coefficients)))
                 critical = [-QQ(coefficients[1]) / 2]

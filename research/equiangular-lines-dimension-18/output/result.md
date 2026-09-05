@@ -6,7 +6,7 @@
 
 1. **精确下界。** [`lower_certificate.json`](../work/lower_certificate.json) 的 57 行整数矩阵 \(W\) 满足 \(\operatorname{rank}W=18\)，且 \(WW^{\mathsf T}/72\) 的对角元为 5、非对角元为 \(\pm1\)。所以这些行确实给出 57 条等角线，独立确立 \(N(18)\ge57\)。构造及证明见 [`lower-audit.md`](../work/lower-audit.md)。
 
-2. **59 线的必要条件。** 任一 59 线候选的角余弦为 \(1/5\)，对应 Seidel 矩阵 \(S\) 满足 \(S+5I\succeq0\)、秩 18，且 \(-5\) 的重数恰为 41、11 的重数至少为 4。其余 18 个特征值的和为 205、平方和为 2397。基本归约见 [`independent-spectral.md`](../work/independent-spectral.md)；重数加强由一般因子界、完整低重数枚举及 [`删除证书`](../work/spectral-low-multiplicity.md) 共同给出，允许非整数特征值。
+2. **59 线的必要条件。** 任一 59 线候选的角余弦为 \(1/5\)，对应 Seidel 矩阵 \(S\) 满足 \(S+5I\succeq0\)、秩 18，且 \(-5\) 的重数恰为 41、11 的重数至少为 5。其余 18 个特征值的和为 205、平方和为 2397。基本归约见 [`independent-spectral.md`](../work/independent-spectral.md)。重数加强允许非整数特征值：先以 [`低重数删除证书`](../work/spectral-low-multiplicity.md) 排除重数至多 3，再用 [`奇偶因子界`](../work/spectral_parity_factor_bound.md) 完整归约四重 11 子类，并由 [`九项删除列表`](../work/spectral-general-deletion.md) 排除其唯一候选。
 
 3. **样本极大性。** 对这份 57 线样本的两套独立精确枚举一致：固定首符号后的 \(2^{17}\) 个基底内积剖面中，只有 18 个与全部旧线兼容，投影长度平方全部为 4，没有长度平方为 5 的投影。因此不能在其原 18 维中添加一条线。完整说明与输出见 [`extension-audit.md`](../work/extension-audit.md)。
 
@@ -18,7 +18,7 @@
 
 7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书合计排除 16 个，剩 12 个，仅通过必要条件，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般谱的有限归约。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\)；去除 \(0,\pm1\) 后的因子次数至多 13。精确搜索完成了 377 个分块中的 326 个，当前 1639 个形式候选全部通过独立有理 Sturm 和同余核验。尚余 51 个分块，故这不是全体候选列表；列表也尚未合并全部删除排除。证明、检查点及范围见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md)。
+8. **一般谱的有限归约。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\)；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。最新精确搜索输出全部通过独立有理 Sturm 和同余核验，但仍保留未处理前沿，不能作为全体候选列表。固定早期快照中的 235 个谱另经删除筛选，严格排除 74 个，其他谱尚不能判定可实现。证明、检查点及范围见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md) 与 [`spectral-general-deletion.md`](../work/spectral-general-deletion.md)。
 
 ## 等价的剩余问题
 
