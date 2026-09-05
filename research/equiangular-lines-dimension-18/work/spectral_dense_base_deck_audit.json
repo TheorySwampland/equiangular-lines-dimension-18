@@ -1,0 +1,1033 @@
+{
+  "complete": true,
+  "scope": "All four complete deletion decks for the independently enumerated a3 <= 6 subclass; no global spectral enumeration claim",
+  "method": "Explicit normalized parents, support-at-most-three spectral-measure coefficient boxes, original-root interlacing, and direct Farkas verification",
+  "enumeration_sha256": "5bcc4e4dc589de3e2832d6c38114c6038d0e2d0ecae0c06f9460623c9e1fc440",
+  "deletion_result_sha256": "296bdcbe9678699d2599064d289c87aee9eb9909a013649af825ff5c3f72fff8",
+  "audit_script_sha256": "c49ac756b52bc7b49952f5466c02d8257fb6960bd642c00d3223a41eb5a461f6",
+  "independent_helper_sha256": "130b1a9f6f066f31c63b3a3759817a58c21f27d7772ccc6ca77bad957a4ee65f",
+  "expected_source_id": [
+    28,
+    30,
+    121,
+    122
+  ],
+  "unprocessed_source_id": [],
+  "normalization": {
+    "parent": "P(t)=2^-59 p(2t+11)=(t+8)^41*t*F(t)/2",
+    "parent_degree": 59,
+    "parent_trace": 0,
+    "parent_trace_square": 3422,
+    "child_degree": 58,
+    "child_trace": 0,
+    "child_trace_square": 3306,
+    "spectral_measure_moment": [
+      1,
+      "-11/2",
+      "179/4"
+    ]
+  },
+  "elapsed_seconds": 0.38154545800352935,
+  "seconds_budget": 20.0,
+  "candidate_count": 4,
+  "deck_count": 88,
+  "node_count": 173,
+  "candidate": [
+    {
+      "source_id": 28,
+      "a3": 5,
+      "complete_deck_independently_reenumerated": true,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 5,
+      "forced_degree": 54,
+      "squarefree": [
+        1,
+        "9/2",
+        -30,
+        "-27/2",
+        20,
+        0
+      ],
+      "initial": [
+        1,
+        -1,
+        -10
+      ],
+      "target": [
+        59,
+        -59,
+        -590,
+        -116,
+        300
+      ],
+      "deck_size": 42,
+      "deck": [
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          5
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          5
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          3,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          3,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          3,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          4,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          4,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          5,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          5,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          6,
+          0
+        ]
+      ],
+      "vertex_count": 4,
+      "coefficient_box": [
+        [
+          -4,
+          6
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "box_volume": 66,
+      "node_count": 78,
+      "before_euler_count": 42,
+      "rejected_euler": {},
+      "certificate": [
+        8,
+        0,
+        0,
+        -1,
+        -2
+      ],
+      "certificate_value_on_sorted_deck": [
+        10,
+        8,
+        6,
+        4,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1,
+        10,
+        8,
+        6,
+        4,
+        2,
+        0,
+        9,
+        7,
+        5,
+        3,
+        1,
+        8,
+        6,
+        4,
+        2,
+        0,
+        7,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2,
+        0,
+        5,
+        3,
+        1,
+        4,
+        2,
+        3,
+        1,
+        2
+      ],
+      "target_margin": -12,
+      "status": "independently verified infeasible"
+    },
+    {
+      "source_id": 30,
+      "a3": 0,
+      "complete_deck_independently_reenumerated": true,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 4,
+      "forced_degree": 55,
+      "squarefree": [
+        1,
+        "9/2",
+        -30,
+        -16,
+        0
+      ],
+      "initial": [
+        1,
+        -1,
+        -10
+      ],
+      "target": [
+        59,
+        -59,
+        -590,
+        -256
+      ],
+      "deck_size": 5,
+      "deck": [
+        [
+          1,
+          -1,
+          -10,
+          -4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0
+        ]
+      ],
+      "vertex_count": 2,
+      "coefficient_box": [
+        [
+          -4,
+          0
+        ]
+      ],
+      "box_volume": 5,
+      "node_count": 6,
+      "before_euler_count": 5,
+      "rejected_euler": {},
+      "certificate": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "certificate_value_on_sorted_deck": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_margin": -20,
+      "status": "independently verified infeasible"
+    },
+    {
+      "source_id": 121,
+      "a3": 1,
+      "complete_deck_independently_reenumerated": true,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 5,
+      "forced_degree": 54,
+      "squarefree": [
+        1,
+        "9/2",
+        -30,
+        "-31/2",
+        4,
+        0
+      ],
+      "initial": [
+        1,
+        -1,
+        -10
+      ],
+      "target": [
+        59,
+        -59,
+        -590,
+        -228,
+        60
+      ],
+      "deck_size": 8,
+      "deck": [
+        [
+          1,
+          -1,
+          -10,
+          -5,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          0
+        ]
+      ],
+      "vertex_count": 3,
+      "coefficient_box": [
+        [
+          -5,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "box_volume": 14,
+      "node_count": 22,
+      "before_euler_count": 8,
+      "rejected_euler": {},
+      "certificate": [
+        1,
+        0,
+        0,
+        -1,
+        -5
+      ],
+      "certificate_value_on_sorted_deck": [
+        6,
+        5,
+        0,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "target_margin": -13,
+      "status": "independently verified infeasible"
+    },
+    {
+      "source_id": 122,
+      "a3": 4,
+      "complete_deck_independently_reenumerated": true,
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 5,
+      "forced_degree": 54,
+      "squarefree": [
+        1,
+        "9/2",
+        -30,
+        -14,
+        16,
+        0
+      ],
+      "initial": [
+        1,
+        -1,
+        -10
+      ],
+      "target": [
+        59,
+        -59,
+        -590,
+        -144,
+        240
+      ],
+      "deck_size": 33,
+      "deck": [
+        [
+          1,
+          -1,
+          -10,
+          -5,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -4,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -3,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -2,
+          4
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          -1,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          0,
+          3
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          1,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          2,
+          2
+        ],
+        [
+          1,
+          -1,
+          -10,
+          3,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          3,
+          1
+        ],
+        [
+          1,
+          -1,
+          -10,
+          4,
+          0
+        ],
+        [
+          1,
+          -1,
+          -10,
+          5,
+          0
+        ]
+      ],
+      "vertex_count": 4,
+      "coefficient_box": [
+        [
+          -5,
+          5
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "box_volume": 55,
+      "node_count": 67,
+      "before_euler_count": 33,
+      "rejected_euler": {},
+      "certificate": [
+        4,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "certificate_value_on_sorted_deck": [
+        2,
+        4,
+        3,
+        2,
+        1,
+        4,
+        3,
+        2,
+        1,
+        0,
+        4,
+        3,
+        2,
+        1,
+        0,
+        4,
+        3,
+        2,
+        1,
+        4,
+        3,
+        2,
+        1,
+        4,
+        3,
+        2,
+        4,
+        3,
+        2,
+        4,
+        3,
+        4,
+        4
+      ],
+      "target_margin": -4,
+      "status": "independently verified infeasible"
+    }
+  ]
+}

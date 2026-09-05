@@ -1,0 +1,1186 @@
+{
+  "complete": true,
+  "scope": "Independent audit of the conditional 730-edge, four-degree-24 endpoint only",
+  "production_artifact_sha256": {
+    "local_graph_endpoint_spectrum.json": "056a1fde54343c2f577983014b590a4706ec19413a6f10666631768397ed686a",
+    "local_graph_endpoint_deletion.json": "da7e867348e9a45f9d2c3d985ef0acb16b0f79639dccc985fc33ff247276b75b"
+  },
+  "spectrum": {
+    "method": "Independent exhaustive coefficient boxes and exact rational Sturm chains; no author imports",
+    "coefficient_bound": "|c_k| <= binomial(8,k), from sum(alpha_i^2)=8 by Cauchy-Schwarz and Maclaurin",
+    "complete": true,
+    "artifact_sha256": "056a1fde54343c2f577983014b590a4706ec19413a6f10666631768397ed686a",
+    "accepted_node_count": {
+      "2": 1,
+      "3": 7,
+      "4": 25,
+      "5": 26,
+      "6": 13,
+      "7": 12,
+      "8": 12
+    },
+    "trial_count": {
+      "3": 113,
+      "4": 987,
+      "5": 2825,
+      "6": 1482,
+      "7": 221,
+      "8": 36
+    },
+    "total_trial_count": 5664,
+    "P_count": 12,
+    "all_saved_P_and_F_coefficients_match": true,
+    "polynomial": [
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "P_factor": "(t - 1) * t^5 * (t^2 - 3*t + 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          24,
+          5,
+          -23,
+          -2,
+          6,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "P_factor": "(t - 1)^2 * t^4 * (t^2 - 2*t - 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          26,
+          4,
+          -32,
+          -4,
+          14,
+          2,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "P_factor": "(t - 2)^2 * t^6",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          26,
+          6,
+          -31,
+          -12,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          1,
+          -3,
+          1,
+          0,
+          0,
+          0
+        ],
+        "P_factor": "(t - 1)^2 * t^3 * (t^3 - 2*t^2 - t + 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          28,
+          1,
+          -40,
+          3,
+          24,
+          -3,
+          -5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          1,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "P_factor": "(t - 2) * (t - 1) * t^4 * (t^2 - t - 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          28,
+          3,
+          -41,
+          -6,
+          22,
+          5,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          2,
+          -5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "P_factor": "(t - 2) * (t + 1) * (t - 1)^3 * t^3",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          30,
+          -2,
+          -48,
+          10,
+          34,
+          -8,
+          -9,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          2,
+          -4,
+          0,
+          1,
+          0,
+          0
+        ],
+        "P_factor": "(t - 1)^2 * t^2 * (t^2 - t - 1)^2",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          30,
+          0,
+          -51,
+          2,
+          41,
+          2,
+          -14,
+          -2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          3,
+          -8,
+          5,
+          -1,
+          0,
+          0
+        ],
+        "P_factor": "t^2 * (t - 1)^3 * (t^3 - t^2 - 2*t + 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          32,
+          -7,
+          -53,
+          25,
+          37,
+          -23,
+          -8,
+          7,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          3,
+          -7,
+          2,
+          2,
+          -1,
+          0
+        ],
+        "P_factor": "t * (t + 1) * (t - 1)^4 * (t^2 - t - 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          32,
+          -5,
+          -58,
+          20,
+          52,
+          -20,
+          -23,
+          8,
+          4,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          4,
+          -11,
+          8,
+          -2,
+          0,
+          0
+        ],
+        "P_factor": "t^2 * (t - 1)^4 * (t^2 - 2)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          34,
+          -12,
+          -58,
+          40,
+          40,
+          -38,
+          -7,
+          12,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          4,
+          -10,
+          4,
+          4,
+          -4,
+          1
+        ],
+        "P_factor": "(t + 1)^2 * (t - 1)^6",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          34,
+          -10,
+          -65,
+          40,
+          60,
+          -50,
+          -25,
+          28,
+          2,
+          -6,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "P_coefficient": [
+          1,
+          -4,
+          4,
+          5,
+          -15,
+          14,
+          -6,
+          1,
+          0
+        ],
+        "P_factor": "t * (t - 1)^5 * (t^2 + t - 1)",
+        "F_coefficient": [
+          2,
+          -7,
+          -4,
+          36,
+          -19,
+          -58,
+          60,
+          28,
+          -56,
+          9,
+          16,
+          -8,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "elapsed_seconds": 0.11839229199540569
+  },
+  "mod4": {
+    "scope": "Independent full mod-4 norm-and-Euler patterns and endpoint leaf filtering",
+    "artifact_sha256": "056a1fde54343c2f577983014b590a4706ec19413a6f10666631768397ed686a",
+    "artifact_declares_complete": true,
+    "independent_fixed_top_norm_pattern_count": 32768,
+    "independent_stage_count": {
+      "fixed_top_mod4_norm": 32768,
+      "Euler_first_pass": 32768,
+      "Euler_second_pass": 16384
+    },
+    "independent_mod4_Euler_pattern_count": 16384,
+    "leaf_count": 12,
+    "mod2_square_survivor_count": 6,
+    "mod4_norm_survivor_count": 3,
+    "mod4_Euler_survivor_count": 3,
+    "survivor_index_zero_based": [
+      2,
+      6,
+      10
+    ],
+    "all_F_products_match": true,
+    "all_saved_filter_flags_match": true,
+    "row_check": [
+      {
+        "index_zero_based": 0,
+        "mod2_square": false,
+        "mod4_norm": false,
+        "Euler_first": false,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [
+          9,
+          13
+        ],
+        "even_power_norm_violation": [
+          10,
+          14
+        ]
+      },
+      {
+        "index_zero_based": 1,
+        "mod2_square": true,
+        "mod4_norm": false,
+        "Euler_first": false,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [],
+        "even_power_norm_violation": [
+          8,
+          10,
+          12,
+          14
+        ]
+      },
+      {
+        "index_zero_based": 2,
+        "mod2_square": true,
+        "mod4_norm": true,
+        "Euler_first": true,
+        "Euler_second": true,
+        "all_pass": true,
+        "odd_power_parity_violation": [],
+        "even_power_norm_violation": []
+      },
+      {
+        "index_zero_based": 3,
+        "mod2_square": false,
+        "mod4_norm": false,
+        "Euler_first": true,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [
+          7,
+          9,
+          11,
+          13
+        ],
+        "even_power_norm_violation": [
+          8,
+          12
+        ]
+      },
+      {
+        "index_zero_based": 4,
+        "mod2_square": false,
+        "mod4_norm": false,
+        "Euler_first": false,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [
+          9,
+          13
+        ],
+        "even_power_norm_violation": [
+          8,
+          10,
+          12,
+          14
+        ]
+      },
+      {
+        "index_zero_based": 5,
+        "mod2_square": true,
+        "mod4_norm": false,
+        "Euler_first": false,
+        "Euler_second": true,
+        "all_pass": false,
+        "odd_power_parity_violation": [],
+        "even_power_norm_violation": [
+          8,
+          10,
+          12,
+          14
+        ]
+      },
+      {
+        "index_zero_based": 6,
+        "mod2_square": true,
+        "mod4_norm": true,
+        "Euler_first": true,
+        "Euler_second": true,
+        "all_pass": true,
+        "odd_power_parity_violation": [],
+        "even_power_norm_violation": []
+      },
+      {
+        "index_zero_based": 7,
+        "mod2_square": false,
+        "mod4_norm": false,
+        "Euler_first": false,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [
+          7,
+          9,
+          11,
+          13
+        ],
+        "even_power_norm_violation": [
+          6,
+          8,
+          12,
+          14
+        ]
+      },
+      {
+        "index_zero_based": 8,
+        "mod2_square": false,
+        "mod4_norm": false,
+        "Euler_first": true,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [
+          5,
+          13
+        ],
+        "even_power_norm_violation": []
+      },
+      {
+        "index_zero_based": 9,
+        "mod2_square": true,
+        "mod4_norm": false,
+        "Euler_first": false,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [],
+        "even_power_norm_violation": [
+          6,
+          14
+        ]
+      },
+      {
+        "index_zero_based": 10,
+        "mod2_square": true,
+        "mod4_norm": true,
+        "Euler_first": true,
+        "Euler_second": true,
+        "all_pass": true,
+        "odd_power_parity_violation": [],
+        "even_power_norm_violation": []
+      },
+      {
+        "index_zero_based": 11,
+        "mod2_square": false,
+        "mod4_norm": false,
+        "Euler_first": true,
+        "Euler_second": false,
+        "all_pass": false,
+        "odd_power_parity_violation": [
+          5,
+          13
+        ],
+        "even_power_norm_violation": []
+      }
+    ],
+    "limitation": "This check does not establish leaf enumeration completeness or Seidel realization"
+  },
+  "core_and_deletion": {
+    "core_matrix": [
+      [
+        15,
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        15,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        15,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        15,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        19
+      ]
+    ],
+    "core_characteristic_polynomial": "(x - 14)^3 * (x^2 - 37*x + 338)",
+    "normalized_core_deletion": [
+      "(t + 1)^3 * (t^2 - 5)",
+      "(t + 1)^2 * (t^3 + t^2 - 5*t + 1)",
+      "(t + 1)^2 * (t^3 + t^2 - 5*t + 1)",
+      "(t + 1)^2 * (t^3 + t^2 - 5*t + 1)",
+      "(t + 1)^2 * (t^3 + t^2 - 5*t + 1)"
+    ],
+    "candidate": [
+      {
+        "source_id": 197,
+        "deck_size": 14,
+        "core_deletion_and_target_match": true,
+        "independent_deck_reconstruction": true,
+        "coefficient_box_bound": [
+          51,
+          45,
+          15
+        ],
+        "independent_deck": [
+          [
+            1,
+            -1,
+            -7,
+            5,
+            10,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            6,
+            8,
+            -1
+          ],
+          [
+            1,
+            -1,
+            -7,
+            6,
+            8,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            6,
+            9,
+            -2
+          ],
+          [
+            1,
+            -1,
+            -7,
+            7,
+            6,
+            -1
+          ],
+          [
+            1,
+            -1,
+            -7,
+            7,
+            6,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            8,
+            3,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            8,
+            4,
+            -1
+          ],
+          [
+            1,
+            -1,
+            -7,
+            8,
+            4,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            9,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            9,
+            2,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            10,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            10,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -7,
+            11,
+            -2,
+            0
+          ]
+        ],
+        "certificate": [
+          {
+            "target": "target",
+            "certificate": [
+              -37,
+              0,
+              0,
+              5,
+              9,
+              37
+            ],
+            "evaluation": [
+              78,
+              28,
+              65,
+              0,
+              15,
+              52,
+              30,
+              2,
+              39,
+              17,
+              26,
+              4,
+              13,
+              0
+            ],
+            "margin": -62
+          },
+          {
+            "target": "remaining_54_target",
+            "certificate": [
+              -37,
+              0,
+              0,
+              5,
+              9,
+              37
+            ],
+            "evaluation": [
+              78,
+              28,
+              65,
+              0,
+              15,
+              52,
+              30,
+              2,
+              39,
+              17,
+              26,
+              4,
+              13,
+              0
+            ],
+            "margin": -140
+          }
+        ]
+      },
+      {
+        "source_id": 705,
+        "deck_size": 44,
+        "core_deletion_and_target_match": true,
+        "independent_deck_reconstruction": false,
+        "certificate": [
+          {
+            "target": "target",
+            "certificate": [
+              -70,
+              0,
+              0,
+              7,
+              4,
+              1,
+              -2,
+              -20
+            ],
+            "evaluation": [
+              21,
+              8,
+              10,
+              13,
+              15,
+              18,
+              0,
+              0,
+              4,
+              2,
+              5,
+              6,
+              4,
+              9,
+              7,
+              10,
+              9,
+              12,
+              15,
+              0,
+              1,
+              2,
+              0,
+              3,
+              1,
+              6,
+              4,
+              7,
+              3,
+              6,
+              4,
+              9,
+              12,
+              9,
+              0,
+              3,
+              4,
+              3,
+              6,
+              9,
+              6,
+              3,
+              6,
+              3
+            ],
+            "margin": -33
+          },
+          {
+            "target": "remaining_54_target",
+            "certificate": [
+              -396,
+              0,
+              0,
+              38,
+              19,
+              -8,
+              -70,
+              -396
+            ],
+            "evaluation": [
+              431,
+              167,
+              202,
+              264,
+              299,
+              361,
+              0,
+              0,
+              105,
+              35,
+              97,
+              140,
+              70,
+              202,
+              132,
+              194,
+              167,
+              229,
+              291,
+              43,
+              35,
+              27,
+              8,
+              70,
+              0,
+              132,
+              62,
+              124,
+              35,
+              97,
+              27,
+              159,
+              221,
+              124,
+              0,
+              62,
+              54,
+              27,
+              89,
+              151,
+              54,
+              19,
+              81,
+              11
+            ],
+            "margin": -539
+          }
+        ]
+      },
+      {
+        "source_id": 7,
+        "deck_size": 16,
+        "core_deletion_and_target_match": true,
+        "independent_deck_reconstruction": true,
+        "coefficient_box_bound": [
+          37,
+          28,
+          8
+        ],
+        "independent_deck": [
+          [
+            1,
+            0,
+            -6,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            1,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            1,
+            5,
+            -1
+          ],
+          [
+            1,
+            0,
+            -6,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            2,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            3,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            4,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            4,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -6,
+            6,
+            -1,
+            0
+          ]
+        ],
+        "certificate": [
+          {
+            "target": "remaining_54_target",
+            "certificate": [
+              -10,
+              0,
+              0,
+              5,
+              3,
+              10
+            ],
+            "evaluation": [
+              5,
+              1,
+              4,
+              7,
+              0,
+              0,
+              3,
+              6,
+              9,
+              5,
+              8,
+              11,
+              10,
+              13,
+              15,
+              17
+            ],
+            "margin": -30
+          }
+        ]
+      }
+    ],
+    "scope": "The 705 frozen deck is checked coefficientwise but is not independently re-enumerated by this script; its independent analytic exclusion was reviewed separately."
+  },
+  "retained_spectrum_and_deletion_candidate_sets_match": true,
+  "manual_proof_review": {
+    "status": "Previously independently reviewed and passed; not a machine proof claim",
+    "claim": [
+      "Frame deficit inequality and original degrees force all five class sums to vanish.",
+      "The integral twelve-degree factor has root square sum 8; AM-GM forces at least four zero roots.",
+      "The 705 even-lattice integer spectral projection gives an independent analytic exclusion."
+    ]
+  },
+  "elapsed_seconds": 1.8174944170023082
+}
