@@ -10,14 +10,41 @@
 
 主枚举的数学范围与完整性说明见 [spectral-general-enumeration.md](spectral-general-enumeration.md)。这些条件对 59 阶候选 Seidel 谱是必要的，1718 个多项式并不自动对应矩阵。
 
-检查点格式 2 明确分开两个状态：
+检查点格式 3 分开来源覆盖、同余筛选与删除列表完整性：
 
 * `source_full_spectrum_coverage=true`：输入的必要谱枚举已完成。
-* `deletion_complete=false`：1718 个输入谱的删除检查尚未全部完成。
+* `deletion_complete=false`：原始 1718 项尚未全部拥有完整删除列表；同余跳过不会把该字段设为真。
+* `congruence_excluded_unique_count=504`：逐项检查必要条件 $F(t)\equiv(1+2t)h(t)^2\pmod4$ 后，无需删除枚举即可排除的谱。
+* `admissible_unique_count=1214`、`admissible_full_spectrum_coverage=true`：通过同余条件的范围仍包含所有可能实现的 Seidel 谱。
+* `admissible_deletion_complete=false`、`remaining_to_enumerate=620`：上述 1214 项中尚有 620 项没有完整删除列表。
 
-当前已完成 594 项，其中 195 项有严格删除配置排除证书，399 项通过有理配置条件；另有 1124 项未处理。故完整必要谱列表中还有 1523 项未被本删除筛选排除。不能把输入完整性解释成删除筛选完整性，也不能把有理配置存留解释成矩阵存在。
+当前已完成 594 项，其中 195 项有严格删除配置排除证书，399 项通过有理配置条件。旧 `unprocessed_source_id` 仍列出全部 1124 项无删除记录的谱；新 `admissible_pending_source_id` 只列出需要继续枚举的 620 项。每个候选分别保存 `complete`、`congruence_admissible` 和 `pending_enumeration`，最后一个字段恰为前者为假且同余通过。
 
-此前从旧输入迁移到完整输入时，只执行 `--initialize-only`，得到 491 项完整记录。本轮在提交 `1fb5dac` 冻结的状态上，再执行一次单写者 300 秒扩展，新增完成 103 项、排除 52 项，没有重新枚举原 491 项。
+504 项同余排除均未拥有旧删除记录，与原 195 项删除排除不交。因此合计严格排除 699 项，剩余 1019 项由 399 项有理配置存留与 620 项未枚举组成。不能把输入完整性解释成删除筛选完整性，也不能把有理配置存留解释成矩阵存在。
+
+此前从旧输入迁移到完整输入时，只执行 `--initialize-only`，得到 491 项完整记录；随后在提交 `1fb5dac` 冻结的状态上执行一次单写者 300 秒扩展，新增完成 103 项、排除 52 项，没有重新枚举原 491 项。本次格式 3 迁移只执行初始化，原始 1718 项来源和全部 594 份完整记录的字节及来源元数据保持不变，没有新增删除枚举。
+
+## 同余筛选与枚举引擎
+
+同根模四条件及证明见 [spectral_higher_congruence.md](spectral_higher_congruence.md)。驱动对完整源的每个系数向量调用已独立审查的 `spectral_higher_congruence.obstruction`，并与冻结的 [逐谱证据](spectral_higher_congruence.json) 比较全部 504 个失败证书及 1214 项通过清单；不是按旧位置列表直接删去候选。每个失败项仍保留在完整检查点中，附其单系数矛盾证书，且不会创建虚假的删除记录。
+
+默认 `--engine interval` 使用 [认证区间枚举器](spectral_deletion_interval.py)。区间只能加速已认证的整数界；未决边界仍回退到精确代数数计算，完整列表、顺序和节点数与原方法一致。配置求解默认使用 `--configuration verified`：数值求解器仅提出候选，随后以原始全部系数精确重建和验收，失败时回退原精确算法。证明和独立审查见 [快速配置原型](spectral_configuration_fast.md)；驱动最后仍通过原有 `validate_record` 的全系数精确核验才保存。
+
+`--configuration exact` 保留原 `phase_one`；直接调用区间模块时，其新增可选参数 `configuration_solver` 也默认绑定原 `phase_one`，故原型基准的默认行为保持不变。`--engine aa` 始终使用原枚举器和原精确配置求解，记录的有效配置引擎为 `exact`。
+
+`--engine verify` 顺序执行区间及原 AA 方法，两者都必须完整，除配置证据外的整个结果必须相等。两份配置分别通过驱动独立的 `Fraction` 全坐标等式或全列不等式核验，且数学状态必须一致；允许不同合法有理见证、分离证书和方法说明。两次计算共享同一限时，复验中断不会把只完成一侧的结果记为完成。仅新记录在 `origin.enumeration_engine` 与 `origin.configuration_engine` 保存实际引擎，旧记录不补写元数据。
+
+接入前，从上一轮新增的 97 个 $e=8$ 完整谱中选择列表最大的三项，按冻结记录进行完整比较：
+
+| 来源编号 | 列表大小 | 原 AA 秒数 | 认证区间秒数 |
+| ---: | ---: | ---: | ---: |
+| 244 | 2872 | 9.376 | 4.759 |
+| 493 | 1677 | 5.791 | 1.530 |
+| 492 | 1659 | 7.619 | 2.586 |
+
+合计由 22.785 秒降为 8.875 秒，约 2.57 倍。包括 Sage 导入和预热的总限时比较耗时 36.066 秒，低于 60 秒；逐项比较包括完整列表及顺序、节点计数、目标向量和整个配置证据。原方法、区间方法及冻结记录全部一致，受保护输入和实现哈希均复验未变。脚本及逐项报告见 [spectral_deletion_interval_e8.py](spectral_deletion_interval_e8.py) 与 [spectral_deletion_interval_e8.json](spectral_deletion_interval_e8.json)。
+
+配置回调接入后，另对编号 244 执行一次完整生产 `verify/verified` 调用。区间加快速配置耗时 1.295 秒，原 AA 加精确配置耗时 9.466 秒；整个测试含导入、完整比较和证据核验共 14.924 秒。2872 项列表及顺序、节点数、目标和所有非配置字段均匹配冻结记录，两份不同的有理见证分别通过驱动独立的 `Fraction` 验证；两份完整结果及生产返回值也全部通过 `validate_record`。快速路径为 `primal`，没有增加新谱或改写旧记录。测试锁定并复验了来源、归档、四份快速原型文件、被测实现及全部 594 条记录的哈希，脚本和完整结果见 [spectral_deletion_configuration_integration.py](spectral_deletion_configuration_integration.py) 与 [spectral_deletion_configuration_integration.json](spectral_deletion_configuration_integration.json)。
 
 ## 系数身份与迁移
 
@@ -52,7 +79,7 @@ da7e867348e9a45f9d2c3d985ef0acb16b0f79639dccc985fc33ff247276b75b
 这里必须区分普通父谱的 `configuration` 与指定五个核心删除后才适用的 `remaining_54_configuration`。驱动只选普通 `configuration.status == "infeasible"` 的记录，并逐坐标验证它的普通 59 项导数目标。
 
 * 编号 197 的普通 14 项列表已经包含在旧 490 项中，直接去重，不覆盖原记录。
-* 编号 705 的普通 44 项列表尚未导入。其证书为 $(-70,0,0,7,4,1,-2,-20)$，对所有 44 个删除向量的内积非负，对普通导数目标的内积为 $-33$，因此给出无条件的谱排除。
+* 编号 705 的普通 44 项列表在迁移前尚未导入。其证书为 $(-70,0,0,7,4,1,-2,-20)$，对所有 44 个删除向量的内积非负，对普通导数目标的内积为 $-33$，因此给出无条件的谱排除。
 * 编号 7，即 C7 对应谱，其普通配置仍为有理可行。其余 54 项配置的负证书依赖指定核心，不能作为全局谱排除；原有普通有理见证保持不变。
 
 新导入的 705 记录只包含普通删除列表、目标、配置证据及来源字段，不带入任何指定核心或剩余 54 项条件数据。其系数键为：
@@ -65,21 +92,21 @@ da7e867348e9a45f9d2c3d985ef0acb16b0f79639dccc985fc33ff247276b75b
 
 ## 当前检查状态
 
-| 不同特征值数 | 完整源中的候选数 | 删除检查完成 | 严格排除 | 有理配置存留 | 未处理 |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 4 | 1 | 1 | 1 | 0 | 0 |
-| 5 | 28 | 28 | 9 | 19 | 0 |
-| 6 | 103 | 103 | 33 | 70 | 0 |
-| 7 | 308 | 308 | 90 | 218 | 0 |
-| 8 | 485 | 154 | 62 | 92 | 331 |
-| 9 | 561 | 0 | 0 | 0 | 561 |
-| 10 | 217 | 0 | 0 | 0 | 217 |
-| 11 | 15 | 0 | 0 | 0 | 15 |
-| 合计 | 1718 | 594 | 195 | 399 | 1124 |
+| 不同特征值数 | 完整源候选 | 删除完成 | 删除排除 | 有理配置存留 | 同余排除 | 仍需枚举 |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4 | 1 | 1 | 1 | 0 | 0 | 0 |
+| 5 | 28 | 28 | 9 | 19 | 0 | 0 |
+| 6 | 103 | 103 | 33 | 70 | 0 | 0 |
+| 7 | 308 | 308 | 90 | 218 | 0 | 0 |
+| 8 | 485 | 154 | 62 | 92 | 134 | 197 |
+| 9 | 561 | 0 | 0 | 0 | 231 | 330 |
+| 10 | 217 | 0 | 0 | 0 | 131 | 86 |
+| 11 | 15 | 0 | 0 | 0 | 8 | 7 |
+| 合计 | 1718 | 594 | 195 | 399 | 504 | 620 |
 
-完整源新增 20 个谱中的 1 个不同特征值数为 6 的谱和 5 个不同特征值数为 7 的谱，本轮全部排除。因此，目前完整 1718 项输入中不同特征值数不超过 7 的全部 440 项均已完成删除检查；其中 133 项排除，307 项有理配置存留。
+完整源新增 20 个谱中的 1 个不同特征值数为 6 的谱和 5 个不同特征值数为 7 的谱，在上一轮扩展中全部排除。因此，目前完整 1718 项输入中不同特征值数不超过 7 的全部 440 项均已完成删除检查；其中 133 项排除，307 项有理配置存留。
 
-当前共保存 243701 个删除多项式。上轮未完成的编号 243 已完成，本轮截止于编号 500，后者标记 `retry_from_start`，系数键为：
+当前共保存 243701 个删除多项式。此前未完成的编号 243 已完成，上一轮扩展截止于编号 500，后者标记 `retry_from_start`，系数键为：
 
 ~~~text
 e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
@@ -87,9 +114,9 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 编号 500 没有完整记录，也没有从其部分搜索得出排除。下一轮同源续算将从该项重新开始。重算标记作为独立状态集合继承，不会因为只初始化而丢失。
 
-## 本轮耗时与瓶颈
+## 上一轮扩展的耗时与瓶颈
 
-本轮于 2026-09-05 23:14:45 UTC 开始，扩展墙钟约 300.0008 秒。新增 103 个完整列表含 55822 个删除多项式；52 项被排除，51 项通过有理配置条件。
+上一轮于 2026-09-05 23:14:45 UTC 开始，扩展墙钟约 300.0008 秒。新增 103 个完整列表含 55822 个删除多项式；52 项被排除，51 项通过有理配置条件。
 
 | 不同特征值数 | 新完成 | 新排除 | 新删除多项式 | 完整数学调用耗时 |
 | ---: | ---: | ---: | ---: | ---: |
@@ -100,7 +127,7 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 这里的数学调用耗时来自每条新记录的 `enumeration_seconds`，包含完整交错枚举及精确有理配置求解，不包含后续写入或截止时尚未完成的调用。$e=8$ 的 97 个完整调用中位耗时约 2.715 秒，最大约 9.570 秒；最大完整列表含 2872 项，对应编号 244。
 
-当前计算时间集中于 $e=8$：其删除商次数为 7，固定前三个系数后仍有五个自由整数系数。该组尚余 331 项，$e=9,10,11$ 的 793 项尚未开始处理。本轮没有细分交错枚举与配置求解各自的耗时，因而这些统计定位的是谱组瓶颈，尚不能单独归因于其中某个算法阶段。
+当时计算时间集中于 $e=8$：其删除商次数为 7，固定前三个系数后仍有五个自由整数系数。该组有 331 项无完整记录，$e=9,10,11$ 的 793 项尚未开始删除枚举；应用新同余条件后，分别只需继续枚举 197 项和 423 项。旧统计没有细分交错枚举与配置求解各自的耗时，因而定位的是谱组瓶颈。
 
 ## 持久化与恢复
 
@@ -108,7 +135,7 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 [spectral_deletion_resume.json](spectral_deletion_resume.json) 是当前检查点，保存完整源指纹、各类迁移、全部完成与未处理状态、重算标记及记录路径。记录文件与检查点均先写临时文件、刷盘，再原子替换；进程锁阻止两个写入者同时扩展。
 
-每轮非初始化扩展开始前，驱动把当时的检查点及与之匹配的审计逐字归档，并通过 `prior_run_checkpoint` 引用。若同一来源和完成数量对应不同检查点，归档文件名追加检查点指纹；若同一检查点被重新审计而审计字节改变，审计归档另加审计指纹后缀，既有归档均不覆盖。
+每轮非初始化扩展开始前，驱动把当时的检查点及与之匹配的审计逐字归档，并通过 `prior_run_checkpoint` 引用。检查点格式改变时，即使只初始化也归档原始字节，并另用 `schema_migration_checkpoint` 引用本次格式迁移基线。若同一来源和完成数量对应不同检查点，归档文件名追加检查点指纹；若同一检查点被重新审计而审计字节改变，审计归档另加审计指纹后缀，既有归档均不覆盖。
 
 恢复时，驱动按输入系数键扫描对应记录文件，重新核对规范化、强制因子、导数目标、前两阶矩、列表整性与唯一性，并逐坐标验证配置证据，再跳过完整项。恢复不依赖检查点已经记下最后一次写入；孤立的 `.tmp` 文件也不作为结果读取。
 
@@ -125,12 +152,17 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 旧 1698 项源文件及全部 490 个记录保持不变。历史审计保存了每个记录的字节指纹，支持独立检查迁移没有篡改旧证据。
 
-本轮又把提交 `1fb5dac` 中的 491 项状态归档，`prior_run_checkpoint` 指向：
+上一轮扩展前把提交 `1fb5dac` 中的 491 项状态归档，当前 `prior_run_checkpoint` 仍指向：
 
 * [491 项扩展前检查点](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491.json)，SHA-256 为 `dab08fabf65f3e706766e78e095647094a726fe6929c5ecd58f74d97d8f7b6de`。
 * [491 项扩展前审计](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491-audit.json)，SHA-256 为 `abd0efc1d5812316ae8ad1b09ed5e3a19994d2b5b89f4ef8eeabb7a7e11015f5`。
 
 扩展后全部旧 491 份记录的字节指纹仍与这一冻结审计一致。
+
+格式 3 迁移前的 594 项状态也已逐字归档，`schema_migration_checkpoint` 固定引用：
+
+* [594 项格式 2 检查点](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json)，SHA-256 为 `4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3`。
+* [594 项格式 2 审计](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2-audit.json)，SHA-256 为 `c754a6eca743517a3d9eb8fd63e4e908971f9ea064897caa6ff6c95e3bd7f79d`。
 
 ## 独立审计
 
@@ -138,9 +170,15 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 审计重新计算父多项式、强制因子、平方自由部分、初始矩和导数目标，并逐坐标验证全部普通证书和有理见证；对端点导入显式拒绝指定核心条件字段。源谱覆盖与删除检查完成的状态分别核对。
 
-本次扩展后的独立静态审计耗时约 0.946 秒，全部通过：1718 项来源、594 个完整记录中的 195 份排除证书和 399 份有理见证、1124 项未处理清单及编号 500 的重算状态均一致。历史归档指纹和旧 491 份记录的字节指纹全部保持不变，C7 的普通有理可行状态未被条件性结果覆盖。
+上一轮扩展后的独立静态审计耗时约 0.946 秒，全部通过：1718 项来源、594 个完整记录中的 195 份排除证书和 399 份有理见证、1124 项未处理清单及编号 500 的重算状态均一致。历史归档指纹和旧 491 份记录的字节指纹全部保持不变，C7 的普通有理可行状态未被条件性结果覆盖。
 
-审计器对本轮扩展前的 491 项冻结基线明确固定了指纹。下一批扩展使用新的冻结基线时，需要相应更新这一预扩展指纹；来源验证与逐项数学证据核验本身不依赖完成数量。
+格式 3 审计另固定上述 594 项迁移基线，并逐字节验证所有旧记录。它通过独立 Sage 多项式乘法检查 $(1-2t)F-h^2$ 的全部 19 个系数，不导入生产同余函数；同时重建 504 项同余排除、1214 项适用谱和 620 项仍需枚举状态。旧 490、491 项锚点保持固定，后续 `prior_run_checkpoint` 则按归档及匹配审计的哈希链核验，不再要求每轮手改 491 项基线。
+
+本次只初始化的格式迁移于 2026-09-05 23:44:37 UTC 首次生成新状态，新增完成数为零。迁移后的独立审计耗时约 1.094 秒，全部通过；594 份旧记录逐字节不变，同余分类、两个完整性标志、1124 项无记录清单、620 项适用待枚举清单及编号 500 的重试状态均一致。驱动集成与中断收尾修复也经过独立代码审查。
+
+快速配置接入经过两路增量代码审查后，于 2026-09-05 23:55:35 UTC 再执行一次只初始化，显式记录 `enumeration_engine=interval` 和 `configuration_engine=verified`；新增完成数仍为零。随后独立静态审计约 1.095 秒，全部通过。旧 594 条记录和原始 1718 项来源继续保持原字节。
+
+每轮扩展之前应先保存与当前检查点匹配的静态审计。审计器要求 `prior_run_checkpoint` 同时绑定检查点与匹配审计，以支持“上一轮已有记录逐字节保留”的结论；连续扩展而不审计中间状态不会满足这一归档核验。
 
 审计不重新枚举删除列表、不重新求解线性规划。列表穷尽性仍依赖已经审查的通用交错生成器。最新审计结果及每条记录指纹见 [spectral_deletion_resume_audit.json](spectral_deletion_resume_audit.json)。
 
@@ -149,13 +187,13 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 只迁移来源并恢复检查点：
 
 ~~~sh
-UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --initialize-only
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --initialize-only --engine interval --configuration verified
 ~~~
 
-执行一次最多 300 秒的扩展；重复命令会跳过全部完整记录：
+执行一次最多 300 秒的扩展；重复命令会跳过全部完整记录及同余排除项。本次迁移尚未执行此命令：
 
 ~~~sh
-UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --seconds 300
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --seconds 300 --engine interval --configuration verified
 ~~~
 
 写入进程退出后执行独立静态审计：

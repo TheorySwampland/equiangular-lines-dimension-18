@@ -1,6 +1,6 @@
 # 删除列表的认证区间加速原型
 
-状态：六个冻结完整父谱的比较通过；当前仅为独立、可选择使用的原型，没有接入生产写入者。记录日期：2026-09-06。
+状态：六个冻结完整父谱的原型比较通过。随后三个较大 $e=8$ 列表的独立比较也通过，生产驱动的接入及格式 3 迁移见 [spectral_deletion_resume.md](spectral_deletion_resume.md)。记录日期：2026-09-06。
 
 [`spectral_deletion_interval.py`](spectral_deletion_interval.py) 提供 `enumerate_children_interval(parent, started, seconds)`。它保留原 [`sixty_deck_second.py`](sixty_deck_second.py) 的输出格式、初始矩检验、深度优先顺序、节点计数、完成判断、导数目标和精确配置求解器。没有修改原枚举器、已提交记录、生产检查点或锁文件。
 
@@ -62,10 +62,16 @@ b_i^+<\max_j b_j^-,
 
 完整计时、统计、定义系数和列表指纹见 [`spectral_deletion_interval.json`](spectral_deletion_interval.json)。认证区间与回退支配证明、具体实现均已由独立子代理只读复核。审查中发现并修复了基准收尾的一处问题：若枚举器在全局定时器触发前先按期限返回未完成，基准现在将其视为正常超时，保留已有完整比较记录；不会把未完成列表纳入等价检查或速度合计。
 
+## 配置回调
+
+生产接入另增加关键字参数 `configuration_solver=phase_one`。默认仍使用原精确求解器，既有独立基准无需修改；此参数不参与根界、搜索、节点计数或列表构造。只有完整且非空的删除列表才交给回调，空列表和未完成列表保留原行为。
+
+生产驱动在 `--configuration verified` 下传入已审查的 `fast_phase_one`，并在保存前通过驱动自己的全部原始系数检查。该快速函数用数值计算提出候选，只有精确有理重建及全系数验收通过才返回证据，否则回退原 `phase_one`。`--configuration exact` 使用原配置方法；`--engine aa` 也始终保留原配置方法。双引擎复验要求列表、目标等结果完全相等，并分别精确核验两份配置及其状态，允许不同合法证书。
+
 ## 复现与接入边界
 
 ```sh
 UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage-interval SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_interval.py --seconds 60
 ```
 
-该命令只写新的原型报告，不取得生产 writer 锁，也不读取或修改正在变化的删除检查点。当前没有改动生产 import。是否接入应在代码审查及当前写入者退出后由主路线决定；本原型不新增数学删除条件，只加速已经使用的相同条件。
+该命令只写独立原型报告，不取得生产 writer 锁，也不读取或修改正在变化的删除检查点。生产接入通过 `spectral_deletion_resume.py --engine interval` 使用同一函数；`aa` 与 `verify` 提供原方法和双方法复验入口。本区间模块不新增数学删除条件，只加速已经使用的相同条件；生产驱动的同余筛选属于另外已证明的必要条件。

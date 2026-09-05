@@ -1,0 +1,161 @@
+{
+  "scope": "One source244 production engine=verify/configuration=verified call; one full interval+verified configuration search and one full original AA+exact configuration search",
+  "complete": true,
+  "status": "single production verify call passed",
+  "failure": null,
+  "budget_seconds": 60,
+  "elapsed_seconds": 14.924029957997845,
+  "sage_import_seconds": 3.9165150830012863,
+  "integration_seconds": 10.768395833001705,
+  "interrupted_method": null,
+  "source_id": 244,
+  "spectrum_key": "485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957",
+  "frozen_record_file": "spectral_deletion_resume_record/485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957.json",
+  "frozen_record_sha256": "b0dedc9e586f14a2c5df4ad9da05fd8044035ec1867e34b09db8dcb7fd507eec",
+  "archive_file": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json",
+  "archive_sha256": "4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3",
+  "default_interval_configuration_callback_preserved": true,
+  "compared_frozen_non_configuration_fields": [
+    "complete",
+    "squarefree",
+    "initial",
+    "node_count",
+    "deck_size",
+    "deck",
+    "target"
+  ],
+  "all_non_configuration_fields_match": true,
+  "configuration_statuses_match": true,
+  "certificates_allowed_to_differ": true,
+  "driver_internal_fraction_validation": [
+    {
+      "configuration_sha256": "ecf4d2f3d9b30f673ddf44f4a77e3580fc94430cddac4945766806c2476b9ef8",
+      "status": "rationally feasible",
+      "coefficient_count": 8,
+      "deck_size": 2872
+    },
+    {
+      "configuration_sha256": "8af4c725e32052a423f0089ec575b42941e5a71648f08a6dc4711dc7edd87756",
+      "status": "rationally feasible",
+      "coefficient_count": 8,
+      "deck_size": 2872
+    }
+  ],
+  "production_validate_record_passed": [
+    "interval_verified",
+    "original_AA_exact",
+    "production_returned"
+  ],
+  "completed_enumerator_call_count": 2,
+  "result": [
+    {
+      "method": "interval_verified",
+      "seconds": 1.2949718340023537,
+      "deck_size": 2872,
+      "node_count": {
+        "2": 1,
+        "3": 41,
+        "4": 669,
+        "5": 4879,
+        "6": 8853,
+        "7": 2872
+      },
+      "non_configuration_sha256": "79cd492f96ad69902edde3cc20766296c0df4488966a748348c527fe7ce2a42d",
+      "full_result_sha256": "71716535fa5c036ce3f1e359b747ad17bc847a78f65b558e904f06dc28654882",
+      "configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            1,
+            "3/2"
+          ],
+          [
+            63,
+            "109/12"
+          ],
+          [
+            97,
+            "11/2"
+          ],
+          [
+            392,
+            "467/12"
+          ],
+          [
+            943,
+            "17/12"
+          ],
+          [
+            1617,
+            "31/12"
+          ]
+        ],
+        "method": "GLPK structural basis followed by exact QQ solve and all-coordinate verification",
+        "fast_path": "primal"
+      }
+    },
+    {
+      "method": "original_AA_exact",
+      "seconds": 9.465899834001902,
+      "deck_size": 2872,
+      "node_count": {
+        "2": 1,
+        "3": 41,
+        "4": 669,
+        "5": 4879,
+        "6": 8853,
+        "7": 2872
+      },
+      "non_configuration_sha256": "79cd492f96ad69902edde3cc20766296c0df4488966a748348c527fe7ce2a42d",
+      "full_result_sha256": "f9aedf8eb3ff736194b64f140bb242ad88e94b03fad769ea1046b38d0b114b75",
+      "configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            215,
+            2
+          ],
+          [
+            365,
+            15
+          ],
+          [
+            378,
+            42
+          ]
+        ],
+        "iteration": 221
+      }
+    }
+  ],
+  "protected_file_sha256": {
+    "spectral_general_enum.json": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
+    "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json": "4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3",
+    "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2-audit.json": "c754a6eca743517a3d9eb8fd63e4e908971f9ea064897caa6ff6c95e3bd7f79d",
+    "spectral_deletion_resume_record/485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957.json": "b0dedc9e586f14a2c5df4ad9da05fd8044035ec1867e34b09db8dcb7fd507eec",
+    "spectral_configuration_fast.py": "1755192aa517d196d4d420843e0dd8b70227e54c0c8dc6575312e94816d8aa9d",
+    "spectral_configuration_fast.json": "a8d2c9b7e26d8c104194d4ac07883361a2cb959c187ee029a04825644462d3d3",
+    "spectral_configuration_fast.md": "0bc5995538cb8627a6a35f15cf19bd2e17a4c28ae35e8d3477c6e867dee47008",
+    "spectral_configuration_fast_audit.md": "44cfa64744135ceb850caa6c029015074d40b5bddcfa0c01f481e1e45cdd87d8",
+    "spectral_deletion_resume.py": "356d60701962aaab1abd74d179613937e1afe2281cc9e5865119967f3f0f8a62",
+    "spectral_deletion_interval.py": "e47ea518c7292d25ba074ae7da2d39f4eb0e35431bab5a37270fa9ee8cd738aa",
+    "sixty_deck_second.py": "614e9564e44f936430f08f9e7f271c28c8787700d2a82a60839d2b4707710f33",
+    "upper_spectrum.py": "b8575a3cdfb3ca2dd29057fe928b4c78cfd12265f7c648f57d42c8214dae03c4",
+    "spectral_higher_congruence.py": "6c3dc0dd6c9e334bf08d0c38545f2a6406e82f97f3a18dfd62b156dfd3e15fad",
+    "spectral_deletion_resume.json": "7acdb74b536bb7d01d828d308c79f3ed1edb16a3dfd2a0f48157eadb7a31a79a"
+  },
+  "protected_files_unchanged": true,
+  "record_store_file_count": 594,
+  "record_store_aggregate_sha256": "a90178f18349a8932107d404c66f706678783f938d3a4ca18484a15c86374121",
+  "entire_record_store_unchanged": true,
+  "environment": {
+    "DOT_SAGE": "/private/tmp/equiangular-sage-configuration.1gyCGs",
+    "SAGE_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}

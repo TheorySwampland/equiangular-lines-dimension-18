@@ -1,0 +1,250 @@
+{
+  "scope": "Independent bounded comparison of the three largest newly completed e=8 frozen decks; no production writer run",
+  "complete": true,
+  "status": "all three complete comparisons passed",
+  "failure": null,
+  "budget_seconds": 60,
+  "elapsed_seconds": 36.06614254199667,
+  "sage_import_seconds": 4.132226292000269,
+  "warmup_seconds": 0.22363645899895346,
+  "manifest_file": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json",
+  "manifest_sha256": "4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3",
+  "last_run_e8_pool_count": 97,
+  "selection": "Three largest deck sizes among the 97 e=8 records completed in the locked manifest's last run",
+  "requested_source_id": [
+    244,
+    493,
+    492
+  ],
+  "expected_deck_size": [
+    2872,
+    1677,
+    1659
+  ],
+  "completed_comparison_count": 3,
+  "interrupted_source_id": null,
+  "interrupted_method": null,
+  "compared_frozen_fields": [
+    "complete",
+    "squarefree",
+    "initial",
+    "node_count",
+    "deck_size",
+    "deck",
+    "target",
+    "configuration"
+  ],
+  "full_old_new_result_comparison": true,
+  "interval_precision_bits": 128,
+  "fixed_denominator_bits": 96,
+  "environment": {
+    "DOT_SAGE": "/private/tmp/equiangular-sage-e8.HTmb0u",
+    "SAGE_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "protected_file_sha256": {
+    "sixty_deck_second.py": "614e9564e44f936430f08f9e7f271c28c8787700d2a82a60839d2b4707710f33",
+    "spectral_deletion_interval.py": "76e10ac49ea4cdf12192bff857165f2071484cb70f355f8acc1cb4b50ba137a2",
+    "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json": "4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3",
+    "spectral_deletion_resume_record/e07f49d5b48ffcadbe0bbf47f516d3d8160b58c451ca726fccf957216cdc2d73.json": "9dffd2743a2719bc84d38b6e18fac36cdcb14e55596ed06132a8602cfe636269",
+    "spectral_deletion_resume_record/485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957.json": "b0dedc9e586f14a2c5df4ad9da05fd8044035ec1867e34b09db8dcb7fd507eec",
+    "spectral_deletion_resume_record/6b963327556972e7aff492af6ea5c554a0ca6f90a56210dd2638989b780c9557.json": "4bcbdcfd0d2c36d4474844707eaa4ba4f6eb779fc685ed5afe4fbbefaad3143c",
+    "spectral_deletion_resume_record/69c059d4a0130474f11cc7c1b2b6860b62ee8cbd94d2e62cef9e2d95057a3f35.json": "dfe2f44a11b85c6ae8b5c80c73b8866cf9c1f08755103d89875b20e67107feda"
+  },
+  "protected_files_unchanged": true,
+  "record": [
+    {
+      "source_id": 244,
+      "spectrum_key": "485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957",
+      "record_file": "spectral_deletion_resume_record/485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957.json",
+      "record_sha256": "b0dedc9e586f14a2c5df4ad9da05fd8044035ec1867e34b09db8dcb7fd507eec",
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        26,
+        -6,
+        -19,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 8,
+      "deck_size": 2872,
+      "node_count": {
+        "2": 1,
+        "3": 41,
+        "4": 669,
+        "5": 4879,
+        "6": 8853,
+        "7": 2872
+      },
+      "configuration_status": "rationally feasible",
+      "execution_order": [
+        "original_AA",
+        "certified_interval"
+      ],
+      "all_frozen_mathematical_fields_match": true,
+      "original_and_interval_full_results_match": true,
+      "full_result_sha256": "f9aedf8eb3ff736194b64f140bb242ad88e94b03fad769ea1046b38d0b114b75",
+      "seconds": {
+        "original_AA": 9.37584258300194,
+        "certified_interval": 4.758933458004321
+      },
+      "speedup": 1.970156268361386,
+      "interval_statistics": {
+        "bound_queries": 14443,
+        "fallback_root_order": 0,
+        "fallback_integer_endpoint": 2825,
+        "interval_certified": 8366,
+        "fallback_ambiguous_rounding": 3252,
+        "fallback_original_row_count": 48616,
+        "fallback_evaluated_row_count": 12762,
+        "fallback_dominated_row_count": 35854,
+        "setup_seconds": 0.030381582997506484,
+        "traversal_seconds": 0.9403608749998966,
+        "configuration_seconds": 3.787787583998579
+      }
+    },
+    {
+      "source_id": 493,
+      "spectrum_key": "6b963327556972e7aff492af6ea5c554a0ca6f90a56210dd2638989b780c9557",
+      "record_file": "spectral_deletion_resume_record/6b963327556972e7aff492af6ea5c554a0ca6f90a56210dd2638989b780c9557.json",
+      "record_sha256": "4bcbdcfd0d2c36d4474844707eaa4ba4f6eb779fc685ed5afe4fbbefaad3143c",
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -8,
+        -28,
+        12,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 8,
+      "deck_size": 1677,
+      "node_count": {
+        "2": 1,
+        "3": 39,
+        "4": 640,
+        "5": 4519,
+        "6": 8346,
+        "7": 1677
+      },
+      "configuration_status": "rationally feasible",
+      "execution_order": [
+        "certified_interval",
+        "original_AA"
+      ],
+      "all_frozen_mathematical_fields_match": true,
+      "original_and_interval_full_results_match": true,
+      "full_result_sha256": "ae4c0da738d74bcdb806a256e538007446e2f89d96d0b1a28c8cbb21fd745d95",
+      "seconds": {
+        "certified_interval": 1.5300633750011912,
+        "original_AA": 5.7905256250014645
+      },
+      "speedup": 3.7845005112921917,
+      "interval_statistics": {
+        "bound_queries": 13545,
+        "fallback_root_order": 0,
+        "fallback_integer_endpoint": 3397,
+        "interval_certified": 8985,
+        "fallback_ambiguous_rounding": 1163,
+        "fallback_original_row_count": 36480,
+        "fallback_evaluated_row_count": 9120,
+        "fallback_dominated_row_count": 27360,
+        "setup_seconds": 0.03978920800000196,
+        "traversal_seconds": 0.6630755000005593,
+        "configuration_seconds": 0.8267854579971754
+      }
+    },
+    {
+      "source_id": 492,
+      "spectrum_key": "69c059d4a0130474f11cc7c1b2b6860b62ee8cbd94d2e62cef9e2d95057a3f35",
+      "record_file": "spectral_deletion_resume_record/69c059d4a0130474f11cc7c1b2b6860b62ee8cbd94d2e62cef9e2d95057a3f35.json",
+      "record_sha256": "dfe2f44a11b85c6ae8b5c80c73b8866cf9c1f08755103d89875b20e67107feda",
+      "F_coefficient": [
+        2,
+        -7,
+        -4,
+        29,
+        -12,
+        -20,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_eigenvalue_count": 8,
+      "deck_size": 1659,
+      "node_count": {
+        "2": 1,
+        "3": 39,
+        "4": 651,
+        "5": 4501,
+        "6": 7085,
+        "7": 1659
+      },
+      "configuration_status": "rationally feasible",
+      "execution_order": [
+        "original_AA",
+        "certified_interval"
+      ],
+      "all_frozen_mathematical_fields_match": true,
+      "original_and_interval_full_results_match": true,
+      "full_result_sha256": "32bef838a20bb2ab96d793ac8f3af4f8aaf46921b4f4fcc6172cf75635315680",
+      "seconds": {
+        "original_AA": 7.618802666002011,
+        "certified_interval": 2.5863055839945446
+      },
+      "speedup": 2.9458246207065693,
+      "interval_statistics": {
+        "bound_queries": 12277,
+        "fallback_root_order": 0,
+        "fallback_integer_endpoint": 2824,
+        "interval_certified": 8346,
+        "fallback_ambiguous_rounding": 1107,
+        "fallback_original_row_count": 31448,
+        "fallback_evaluated_row_count": 7898,
+        "fallback_dominated_row_count": 23550,
+        "setup_seconds": 0.026364125005784445,
+        "traversal_seconds": 0.752304624998942,
+        "configuration_seconds": 1.8072379160003038
+      }
+    }
+  ],
+  "summed_original_seconds": 22.785170874005416,
+  "summed_interval_seconds": 8.875302417000057,
+  "summed_speedup": 2.567255717434701
+}

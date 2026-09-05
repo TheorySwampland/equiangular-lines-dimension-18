@@ -122,11 +122,13 @@ class FixedIntervalLevel:
 
 
 def enumerate_children_interval(parent, started, seconds, *, precision=128, scale_bits=96,
-                                statistics=None):
+                                statistics=None, configuration_solver=phase_one):
     """Opt-in equivalent of sixty_deck_second.enumerate_children.
 
-The output schema, traversal order, node accounting, initial test, target, and
-configuration solver are unchanged. Optional statistics are written separately.
+The output schema, traversal order, node accounting, initial test, and target
+are unchanged. The optional configuration callback defaults to the original
+exact solver; the production driver verifies its evidence independently.
+Optional statistics are written separately.
 """
     assert precision >= scale_bits + 16 and scale_bits >= 32
     statistics = statistics if statistics is not None else Counter()
@@ -203,7 +205,7 @@ configuration solver are unchanged. Optional statistics are written separately.
               "target": serialize_vector(target)}
     configuration_started = time.monotonic()
     if complete:
-        result["configuration"] = (phase_one(deck, target) if deck
+        result["configuration"] = (configuration_solver(deck, target) if deck
                                    else {"status": "empty deck"})
     statistics["configuration_seconds"] = time.monotonic() - configuration_started
     return result

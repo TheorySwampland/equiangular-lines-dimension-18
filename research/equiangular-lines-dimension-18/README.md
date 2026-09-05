@@ -38,6 +38,9 @@
 | [`work/spectral_deletion_resume.md`](work/spectral_deletion_resume.md) | 完整源上的可恢复删除筛选、195 份排除证书及来源迁移审计 |
 | [`work/spectral_higher_congruence.md`](work/spectral_higher_congruence.md) | 同根模四定理与 504 个新增谱排除 |
 | [`work/spectral_integer_configuration.md`](work/spectral_integer_configuration.md) | 348 个非负整数删除配置的精确见证 |
+| [`work/spectral_configuration_fast.md`](work/spectral_configuration_fast.md) | 浮点提议、精确验收及自动回退的配置求解器 |
+| [`work/spectral_degree_moment.md`](work/spectral_degree_moment.md) | 完整度计数与最大基点平方和筛选，暂无新增父谱排除 |
+| [`work/spectral_mod8.md`](work/spectral_mod8.md) | Euler 模八恢复恒等式及形式提升的局限 |
 | [`work/spectral-lattice-index.md`](work/spectral-lattice-index.md) | 规范格的奇指数、判别式关系与指定陪集条件 |
 | [`work/continuation.md`](work/continuation.md) | 继续研究时的已证结论、剩余障碍及恢复入口 |
 | [`work/pillar-route.md`](work/pillar-route.md) | 负团柱数限制及仿射格无范数 1 向量 |
@@ -76,5 +79,7 @@
 同日第十批将模四条件加强为同一个平方根，完整筛除另外 504 个谱；删除扩展累计完成 594 项、排除 195 项，两组排除互不重叠。另保存 348 份非负整数删除配置、规范格奇指数公式及认证区间删除原型。存在性仍未判断，剩余 1019 项包括 399 项有理存留和 620 项尚待删除检查。
 
 同日第十一批完整核验 280 个两顶点局部格，给出九项新联合禁型及度类计数界；三个最低度顶点分支另排除四种完整异常集合，剩余九种模式。四点四圈模式的有限矩检查仍有存留，三点路径只完成部分检查；它们均没有被误记为不存在性证明。
+
+同日第十二批将同根同余跳过、认证区间枚举及精确验收的快速配置求解接入删除续算。旧 594 份记录逐字保留，尚需删除检查为 620 项；跳过的 504 项单独标为同余排除。完整度计数及最大基点平方和检查没有新增父谱排除；Euler 模八恢复条件也没有新增排除，二者的证明、证书与适用边界均已归档。
 
 所有计算在本地进行。未联网搜索研究文献；AI Forum 的使用遵循 Owner 明确授予的例外及论坛规则。研究文件只在本单元内新增或更新，不修改仓库的权限或人类评价文件。

@@ -1,0 +1,494 @@
+{
+  "scope": "Isolated exact-certificate benchmark on selected frozen complete deletion decks; no driver integration or new spectrum processing",
+  "manifest": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json",
+  "manifest_sha256": "4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3",
+  "audit_sha256": "c754a6eca743517a3d9eb8fd63e4e908971f9ea064897caa6ff6c95e3bd7f79d",
+  "selection": "Largest decks of each status, source-id tie break",
+  "requested_per_status": 4,
+  "selected_count": 8,
+  "completed_comparison_count": 8,
+  "benchmark_complete": true,
+  "deadline_interrupted": false,
+  "budget_seconds": 30.0,
+  "elapsed_seconds": 11.325711457997386,
+  "baseline_total_seconds": 10.758298417007609,
+  "accelerated_total_seconds": 0.547021666992805,
+  "measured_speed_ratio": 19.667042580141736,
+  "fast_path_count": {
+    "primal": 4,
+    "dual": 4
+  },
+  "all_completed_statuses_match": true,
+  "all_completed_certificates_exactly_verified": true,
+  "record": [
+    {
+      "spectrum_key": "485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957",
+      "source_id": [
+        244
+      ],
+      "record_file": "spectral_deletion_resume_record/485be83c2483904dfb952059cb2df3d3bdb69096fa16e4d99f70d8d0a6fb6957.json",
+      "record_sha256": "b0dedc9e586f14a2c5df4ad9da05fd8044035ec1867e34b09db8dcb7fd507eec",
+      "deck_size": 2872,
+      "coefficient_count": 8,
+      "status": "rationally feasible",
+      "fast_path": "primal",
+      "baseline_seconds": 3.6993297079970944,
+      "accelerated_seconds": 0.20397379199857824,
+      "baseline_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            215,
+            2
+          ],
+          [
+            365,
+            15
+          ],
+          [
+            378,
+            42
+          ]
+        ],
+        "iteration": 221
+      },
+      "accelerated_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            1,
+            "3/2"
+          ],
+          [
+            63,
+            "109/12"
+          ],
+          [
+            97,
+            "11/2"
+          ],
+          [
+            392,
+            "467/12"
+          ],
+          [
+            943,
+            "17/12"
+          ],
+          [
+            1617,
+            "31/12"
+          ]
+        ],
+        "method": "GLPK structural basis followed by exact QQ solve and all-coordinate verification",
+        "fast_path": "primal"
+      }
+    },
+    {
+      "spectrum_key": "1fe7e4ce3f2568fe5a301e66da904beb402511475e072c26f2dea0fc696a0c36",
+      "source_id": [
+        216
+      ],
+      "record_file": "spectral_deletion_resume_record/1fe7e4ce3f2568fe5a301e66da904beb402511475e072c26f2dea0fc696a0c36.json",
+      "record_sha256": "46d084c98fba6a17001d95e40c5e6e90f5a31cab2c80c7bc863e0d011cbde897",
+      "deck_size": 2350,
+      "coefficient_count": 8,
+      "status": "rationally feasible",
+      "fast_path": "primal",
+      "baseline_seconds": 1.137776000003214,
+      "accelerated_seconds": 0.04910295800073072,
+      "baseline_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            98,
+            "1/2"
+          ],
+          [
+            100,
+            1
+          ],
+          [
+            147,
+            10
+          ],
+          [
+            163,
+            "63/2"
+          ],
+          [
+            167,
+            8
+          ],
+          [
+            171,
+            8
+          ]
+        ],
+        "iteration": 80
+      },
+      "accelerated_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            2,
+            "532/71"
+          ],
+          [
+            18,
+            "153/71"
+          ],
+          [
+            163,
+            "2371/71"
+          ],
+          [
+            296,
+            "404/71"
+          ],
+          [
+            375,
+            "194/71"
+          ],
+          [
+            509,
+            "535/71"
+          ]
+        ],
+        "method": "GLPK structural basis followed by exact QQ solve and all-coordinate verification",
+        "fast_path": "primal"
+      }
+    },
+    {
+      "spectrum_key": "52f43ac0ca2893c803abcb1f0c2af0f57c276f9d657a551be05e3096733b41b6",
+      "source_id": [
+        214
+      ],
+      "record_file": "spectral_deletion_resume_record/52f43ac0ca2893c803abcb1f0c2af0f57c276f9d657a551be05e3096733b41b6.json",
+      "record_sha256": "a94d77e3d008ff2e227184d455f1dea0ba77422e5308f53a498635663e7e18fa",
+      "deck_size": 2218,
+      "coefficient_count": 8,
+      "status": "rationally feasible",
+      "fast_path": "primal",
+      "baseline_seconds": 3.5512198750002426,
+      "accelerated_seconds": 0.04764649999560788,
+      "baseline_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            67,
+            12
+          ],
+          [
+            262,
+            20
+          ],
+          [
+            264,
+            1
+          ],
+          [
+            287,
+            13
+          ],
+          [
+            297,
+            2
+          ],
+          [
+            300,
+            11
+          ]
+        ],
+        "iteration": 269
+      },
+      "accelerated_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            67,
+            "30716/699"
+          ],
+          [
+            347,
+            12
+          ],
+          [
+            1242,
+            "320/699"
+          ],
+          [
+            1591,
+            "713/699"
+          ],
+          [
+            1857,
+            "152/699"
+          ],
+          [
+            2216,
+            "952/699"
+          ]
+        ],
+        "method": "GLPK structural basis followed by exact QQ solve and all-coordinate verification",
+        "fast_path": "primal"
+      }
+    },
+    {
+      "spectrum_key": "a6d7420336b067d5008f8e12ea5a78dd47ac975086802a8db33c81547534fea8",
+      "source_id": [
+        208
+      ],
+      "record_file": "spectral_deletion_resume_record/a6d7420336b067d5008f8e12ea5a78dd47ac975086802a8db33c81547534fea8.json",
+      "record_sha256": "e5c123eaf76f262e399480fef28a7db3022f0198eefc86a72e5fcabd549a0e6b",
+      "deck_size": 2024,
+      "coefficient_count": 8,
+      "status": "rationally feasible",
+      "fast_path": "primal",
+      "baseline_seconds": 1.203371709001658,
+      "accelerated_seconds": 0.04275654200318968,
+      "baseline_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            85,
+            31
+          ],
+          [
+            267,
+            6
+          ],
+          [
+            274,
+            15
+          ],
+          [
+            275,
+            5
+          ],
+          [
+            279,
+            1
+          ],
+          [
+            281,
+            1
+          ]
+        ],
+        "iteration": 101
+      },
+      "accelerated_configuration": {
+        "status": "rationally feasible",
+        "witness": [
+          [
+            61,
+            "620/553"
+          ],
+          [
+            85,
+            44
+          ],
+          [
+            98,
+            "1854/553"
+          ],
+          [
+            396,
+            "3833/553"
+          ],
+          [
+            978,
+            "14/79"
+          ],
+          [
+            1139,
+            "270/79"
+          ]
+        ],
+        "method": "GLPK structural basis followed by exact QQ solve and all-coordinate verification",
+        "fast_path": "primal"
+      }
+    },
+    {
+      "spectrum_key": "6b238b52fff89d8e33140f63e894d16c2e02e06b402142498e90a2941a761faa",
+      "source_id": [
+        499
+      ],
+      "record_file": "spectral_deletion_resume_record/6b238b52fff89d8e33140f63e894d16c2e02e06b402142498e90a2941a761faa.json",
+      "record_sha256": "8c88ccc2aa6f6339aaad263a178a886cf9259375884819f788ce853b745edec7",
+      "deck_size": 1519,
+      "coefficient_count": 8,
+      "status": "infeasible",
+      "fast_path": "dual",
+      "baseline_seconds": 0.4758925830028602,
+      "accelerated_seconds": 0.0642786669995985,
+      "baseline_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          -287,
+          0,
+          0,
+          37,
+          14,
+          5,
+          2,
+          39
+        ],
+        "margin": -109,
+        "iteration": 58
+      },
+      "accelerated_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          -287,
+          0,
+          0,
+          37,
+          14,
+          5,
+          2,
+          39
+        ],
+        "margin": -109,
+        "method": "GLPK bounded-dual basis followed by exact QQ reconstruction and all-column verification",
+        "fast_path": "dual"
+      }
+    },
+    {
+      "spectrum_key": "c394929d7e846285617a4fc1b83b0d0149d9c5db2fc5811d7148088c0eee7d4b",
+      "source_id": [
+        484
+      ],
+      "record_file": "spectral_deletion_resume_record/c394929d7e846285617a4fc1b83b0d0149d9c5db2fc5811d7148088c0eee7d4b.json",
+      "record_sha256": "e291285f7a2c682c912c1413f56991ce7616e0c73c9072f83236bcd66463772c",
+      "deck_size": 1171,
+      "coefficient_count": 8,
+      "status": "infeasible",
+      "fast_path": "dual",
+      "baseline_seconds": 0.23502025000198046,
+      "accelerated_seconds": 0.04574766600126168,
+      "baseline_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          -1342,
+          0,
+          0,
+          603,
+          99,
+          -50,
+          -57,
+          1342
+        ],
+        "margin": -7111,
+        "iteration": 39
+      },
+      "accelerated_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          -26000,
+          0,
+          0,
+          34562,
+          2968,
+          -5973,
+          -5372,
+          87644
+        ],
+        "margin": -367487,
+        "method": "GLPK bounded-dual basis followed by exact QQ reconstruction and all-column verification",
+        "fast_path": "dual"
+      }
+    },
+    {
+      "spectrum_key": "e2eae8646fdb4ec9f5ab50408c4c4e631810072fcb2a2961f945a4415ea6e642",
+      "source_id": [
+        483
+      ],
+      "record_file": "spectral_deletion_resume_record/e2eae8646fdb4ec9f5ab50408c4c4e631810072fcb2a2961f945a4415ea6e642.json",
+      "record_sha256": "88e0d5f0d8f6c31269367af21ff59379ce348487d69fe2348e7348cbfb815001",
+      "deck_size": 991,
+      "coefficient_count": 8,
+      "status": "infeasible",
+      "fast_path": "dual",
+      "baseline_seconds": 0.19674787500116508,
+      "accelerated_seconds": 0.06701670799520798,
+      "baseline_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          -445,
+          0,
+          0,
+          190,
+          36,
+          -2,
+          -21,
+          445
+        ],
+        "margin": -1711,
+        "iteration": 38
+      },
+      "accelerated_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          -13415,
+          0,
+          0,
+          14090,
+          1364,
+          -1454,
+          -2863,
+          38223
+        ],
+        "margin": -115133,
+        "method": "GLPK bounded-dual basis followed by exact QQ reconstruction and all-column verification",
+        "fast_path": "dual"
+      }
+    },
+    {
+      "spectrum_key": "cecd38b6796a1e7dd98f2a2c607849c287a9442f4ff76598dcb87cc17a560e3e",
+      "source_id": [
+        157
+      ],
+      "record_file": "spectral_deletion_resume_record/cecd38b6796a1e7dd98f2a2c607849c287a9442f4ff76598dcb87cc17a560e3e.json",
+      "record_sha256": "bcd526ded1ea930715f3921bb2beaf08374a6c8b50aa1604c2ab33a1ac04e034",
+      "deck_size": 687,
+      "coefficient_count": 8,
+      "status": "infeasible",
+      "fast_path": "dual",
+      "baseline_seconds": 0.2589404169993941,
+      "accelerated_seconds": 0.02649883399863029,
+      "baseline_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "margin": -36,
+        "iteration": 67
+      },
+      "accelerated_configuration": {
+        "status": "infeasible",
+        "certificate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "margin": -36,
+        "method": "GLPK bounded-dual basis followed by exact QQ reconstruction and all-column verification",
+        "fast_path": "dual"
+      }
+    }
+  ],
+  "limitation": "Timing is local to this selected finite sample; numerical status alone never certifies feasibility or exclusion"
+}
