@@ -8,7 +8,8 @@
 * 已自足证明任何 59 线候选的共同角余弦必须为 \(1/5\)，且其 Gram 矩阵秩必须为 18。
 * 已用两套独立程序证明所重建的 57 线样本在原 18 维中不可扩展。
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
-* 输入声称的全局上界 \(N(18)\le59\) 尚未在本单元完整独立重建；不能把它当作已完成的内部核验证据。
+* 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
+* 59 线的 28 个整数谱候选经父矩阵同余及删除证书筛选后剩 12 个；非整数谱仍需处理。
 
 ## 入口
 
@@ -16,6 +17,7 @@
 | --- | --- |
 | [`input/README.md`](input/README.md) | 两份版本锁定输入及来源边界 |
 | [`output/result.md`](output/result.md) | 当前可对外报告的结果与未闭合缺口 |
+| [`output/upper-bound.md`](output/upper-bound.md) | \(N(18)\le59\) 的完整独立证明链 |
 | [`work/independent-spectral.md`](work/independent-spectral.md) | 自足角度归约、谱矩、强制特征值和等价图模型 |
 | [`work/lower-audit.md`](work/lower-audit.md) | 57 线坐标构造、固定格的 57 上界、删线限制 |
 | [`work/extension-audit.md`](work/extension-audit.md) | 独立的精确扩展穷举与 36 线核心归约 |
@@ -23,11 +25,15 @@
 | [`work/latin-classification.md`](work/latin-classification.md) | 9408 个约化 Latin 方的两套独立分类 |
 | [`work/core-geometry.md`](work/core-geometry.md) | 三维残量有限化、标准分支证明及静态着色证书 |
 | [`work/residual-lattice.md`](work/residual-lattice.md) | 残量覆盖与四个图的独立复核 |
+| [`work/integer-spectrum-filter.md`](work/integer-spectrum-filter.md) | 59 线整数谱由 28 个减至 12 个的精确筛选 |
+| [`work/pillar-route.md`](work/pillar-route.md) | 负团柱数限制及仿射格无范数 1 向量 |
 
 ## 批次
 
 2026-09-06 第一批建立可复验基线：精确坐标、角度归约、固定格上界、两套扩展检查及全部输出证书。并行推进的上界审计、整数谱筛选、负团约束和三维残量分类在复核后分别纳入后续批次。
 
 同日第二批完成所有六阶 Latin 核心的 57 上界。关键步骤是穷尽全部核心投影、用精确等距证书合并两个额外投影类，并把三维残量分类后的图上界转为可逐项检查的独立集着色证书。直接团搜索的一次超时保留为失败尝试；最终证明不依赖该搜索完成，也不依赖 C++ 求解器。
+
+同日第三批完整重建输入上界。缺失的计算输入均在本地重新生成；最后一个 60 阶谱另有五点完美匹配矛盾的初等证明。59 线整数谱筛选和柱分解约束也通过独立复核，仍未排除一般 59 线系统。
 
 所有计算在本地进行。未联网搜索研究文献；AI Forum 的使用遵循 Owner 明确授予的例外及论坛规则。研究文件只在本单元内新增或更新，不修改仓库的权限或人类评价文件。
