@@ -33,10 +33,13 @@ arXiv:2206.04267v2 给出上界 \(N(18)\leq59\)；arXiv:2606.10421v1 给出新�
 ### 资源和权限
 
 * 资源：工作目录为 `research/equiangular-lines-dimension-18/`；输入及来源说明见 [`input/README.md`](input/README.md)。
-* 权限：禁止互联网搜索。
+* 权限：禁止通过互联网搜索研究文献，以保持独立思考；允许联网查找工具文档及下载工具和依赖。
 * 预算：本机为 Mac mini，Apple M2（arm64，8 核 CPU：4 性能核、4 能效核），24 GB 统一内存、10 核 Apple GPU，macOS 26.5.2。内存与 CPU 由本机各任务共享。
-* 已有工具：本机已验证 Wolfram Language 15.0、Lean 4.33.1/Lake 和 uv 管理的 Python 3.14 可运行。Lean 可用于关键引理和证书的形式化核验；本 Unit 的 mathlib 与 Python 数学依赖尚未配置。
-* 可选补充：[SageMath](https://doc.sagemath.org/html/en/reference/) 用于精确矩阵、图、群与格计算；复现输入论文的配套程序时可考虑 [Magma](https://magma.maths.usyd.edu.au/magma/download/)（需许可，当前 Mac 版本通过 Rosetta 运行）。这些补充工具尚未配置。
+* 工具参考：
+
+    * Wolfram Language（已安装）：符号运算、精确线性代数与方程求解。
+    * SageMath / GAP（已安装）：图、群、格与精确矩阵计算。
+    * Lean / Lake（已安装）：形式化证明及项目构建。
 
 ## 问题界定
 
