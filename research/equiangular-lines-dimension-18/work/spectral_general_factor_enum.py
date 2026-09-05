@@ -11,8 +11,9 @@ import json
 from pathlib import Path
 import time
 
-from sage.all import AA, QQ, PolynomialRing, binomial
+from sage.all import QQ, PolynomialRing, binomial
 from spectral_evaluation_pattern import filter_patterns
+from spectral_interlacing_interval import integer_bounds
 from spectral_moment_bound import moment_test
 from spectral_modular_pattern import build_patterns, prefix_sets
 
@@ -163,6 +164,8 @@ def main():
     pattern_pruned = 0
     pattern_tracking_started = 0.0
     evaluation_pattern_tracking_started = 0.0
+    interlacing_bound_counts = Counter()
+    interlacing_interval_tracking_started = 0.0
     if args.resume:
         saved = json.loads(args.resume.read_text())
         assert saved["scope"] in (SCOPE, STRONG_SCOPE) and saved["strategy"] == STRATEGY and not saved["complete"]
@@ -182,6 +185,10 @@ def main():
         pattern_tracking_started = saved.get("pattern_tracking_started_at_elapsed", previous_seconds)
         evaluation_pattern_tracking_started = saved.get(
             "evaluation_pattern_tracking_started_at_elapsed", previous_seconds
+        )
+        interlacing_bound_counts.update(saved.get("interlacing_bound_count", {}))
+        interlacing_interval_tracking_started = saved.get(
+            "interlacing_interval_tracking_started_at_elapsed", previous_seconds
         )
     if strengthened:
         modular_patterns = build_patterns(cases)
@@ -211,7 +218,7 @@ def main():
             "scope": scope,
             "strategy": STRATEGY,
             "factor_bound": "spectral_factor_bound.md, independently reviewed in spectral-factor-audit.md",
-            "arithmetic": "Sage AA exact algebraic real roots and exact integer bounds",
+            "arithmetic": "certified complex root rectangles and directed real intervals, with exact AA fallback",
             "node_count": dict(sorted(counts.items())),
             "polynomial_count": len(completed),
             "elapsed_seconds": previous_seconds + time.monotonic() - started,
@@ -229,6 +236,8 @@ def main():
             "pattern_pruning": "complete mod-4 and Euler residual patterns filtered by two integer-evaluation bounds; enabled only in strong scope",
             "evaluation_pattern_count": sum(map(len, modular_patterns)) if strengthened else 0,
             "evaluation_pattern_tracking_started_at_elapsed": evaluation_pattern_tracking_started,
+            "interlacing_bound_count": dict(interlacing_bound_counts),
+            "interlacing_interval_tracking_started_at_elapsed": interlacing_interval_tracking_started,
             "polynomial": completed,
         }
         if not complete:
@@ -271,18 +280,8 @@ def main():
             if not (hankel and localized):
                 moment_pruned["hankel" if not hankel else "localized"] += 1
                 continue
-            if degree == 1:
-                current = ring(list(reversed(coefficients)))
-                critical = [-QQ(coefficients[1]) / 2]
-            else:
-                current = ring(list(reversed([
-                    QQ(value) * ratios[order, degree][index]
-                    for index, value in enumerate(coefficients)
-                ])))
-                roots = current.roots(AA, multiplicities=True)
-                critical = sorted(root for root, multiplicity in roots for _ in range(multiplicity))
-                assert len(critical) == degree
             if degree == order:
+                current = ring(list(reversed(coefficients)))
                 if current(0) and current(1) and current(-1):
                     full = multipliers[case_index] * current
                     full_coefficient = [int(value) for value in reversed(full.list())]
@@ -300,19 +299,14 @@ def main():
                         "residual_coefficient": coefficients,
                     })
             else:
+                assert degree >= 2
+                current = ring(list(reversed([
+                    QQ(value) * ratios[order, degree][index]
+                    for index, value in enumerate(coefficients)
+                ])))
+                lower_bound, upper_bound, interval_certified = integer_bounds(current, order)
+                interlacing_bound_counts["interval" if interval_certified else "AA_fallback"] += 1
                 next_degree = degree + 1
-                primitive = current.integral() * next_degree
-                scale = binomial(order, next_degree)
-                lower = []
-                upper = []
-                for index, root in enumerate(critical, 1):
-                    endpoint = -primitive(root) * scale
-                    if (next_degree - index) % 2 == 0:
-                        lower.append(endpoint)
-                    else:
-                        upper.append(endpoint)
-                lower_bound = int(max(lower).ceil())
-                upper_bound = int(min(upper).floor())
                 bits = 0
                 for value in coefficients:
                     bits = 2 * bits + value % 2

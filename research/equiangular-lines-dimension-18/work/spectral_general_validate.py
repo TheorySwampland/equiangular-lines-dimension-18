@@ -212,7 +212,12 @@ def main():
         "count_by_residual_degree": dict(sorted(by_residual_degree.items())),
         "count_by_zero_multiplicity": dict(sorted(by_zero_multiplicity.items())),
         "elapsed_seconds": time.monotonic() - started,
-        "scope_limit": "Output validity and factor-case coverage checked; partial input remains partial",
+        "scope_limit": (
+            "Output validity and factor-case coverage checked; enumeration completeness also relies "
+            "on the independently audited traversal and its final empty frontier"
+            if artifact["complete"] else
+            "Output validity and factor-case coverage checked; partial input remains partial"
+        ),
     }
     if args.output:
         args.output.write_text(json.dumps(report, indent=2) + "\n")

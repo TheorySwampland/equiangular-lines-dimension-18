@@ -18,7 +18,7 @@
 
 7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书合计排除 16 个，剩 12 个，仅通过必要条件，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般谱的有限归约。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\)；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。最新精确搜索输出全部通过独立有理 Sturm 和同余核验，但仍保留未处理前沿，不能作为全体候选列表。固定早期快照中的 235 个谱另经删除筛选，严格排除 74 个，其他谱尚不能判定可实现。证明、检查点及范围见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md) 与 [`spectral-general-deletion.md`](../work/spectral-general-deletion.md)。
+8. **一般必要谱条件的完整枚举。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\) 及两个 Euler 同余；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。上述必要条件已完整枚举，共 **1718 个形式多项式**；全部分块已结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验。覆盖证明与完整数据见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md)。这些多项式尚未证明可实现。完整列表上的 [`可恢复删除筛选`](../work/spectral_deletion_resume.md) 已完成 491 项，严格排除 143 项，348 项通过有理计数条件，1227 项待处理；后两类共 1575 项尚未被这轮删除筛选排除。
 
 ## 等价的剩余问题
 
@@ -45,4 +45,4 @@
 
 本轮最值得推进的结构缺口是：能否证明任意 59 线候选必含一个完整六阶 Latin 核心，或排除所有不含这类核心的候选。现有结论只证明含核心时最多 57 条，没有证明核心的必然存在。
 
-计算方向可从已保存的一般谱前沿继续，再逐谱加入删除、投影及实现性约束。详细恢复命令、当前证据边界与优先方向见 [`continuation.md`](../work/continuation.md)。
+计算方向可直接使用完整的 1718 项谱列表，继续逐谱加入删除、投影及实现性约束。详细恢复命令、当前证据边界与优先方向见 [`continuation.md`](../work/continuation.md)。

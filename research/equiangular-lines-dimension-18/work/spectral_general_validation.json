@@ -1,16 +1,16 @@
 {
-  "artifact": "spectral_general_strong.partial.json",
-  "artifact_sha256": "f699044ff326fb370880176844fad4f790327dd7cc4cc39efd34388a417378c1",
-  "artifact_declares_complete": false,
-  "emitted_polynomial_checked": 1698,
+  "artifact": "spectral_general_enum.json",
+  "artifact_sha256": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
+  "artifact_declares_complete": true,
+  "emitted_polynomial_checked": 1718,
   "all_real_root_check": "exact QQ Sturm variation at both infinities, after removing repeated factors",
   "finite_factor_case_check": "independent enumeration and direct GF(2) multiplication",
   "case_count": 377,
   "integer_spectrum_overlap": 17,
   "integer_spectrum_expected_in_current_scope": 17,
   "independent_partial_overlap": {
-    "other_count": 1693,
-    "overlap_count": 1693
+    "other_count": 1717,
+    "overlap_count": 1717
   },
   "count_by_residual_degree": {
     "1": 4,
@@ -21,7 +21,9 @@
     "6": 556,
     "7": 386,
     "8": 52,
-    "9": 9
+    "9": 21,
+    "10": 6,
+    "11": 2
   },
   "count_by_zero_multiplicity": {
     "0": 1,
@@ -29,9 +31,9 @@
     "3": 1,
     "4": 19,
     "5": 12,
-    "6": 76,
-    "7": 81,
-    "8": 285,
+    "6": 79,
+    "7": 86,
+    "8": 297,
     "9": 281,
     "10": 458,
     "11": 284,
@@ -40,6 +42,6 @@
     "14": 11,
     "15": 1
   },
-  "elapsed_seconds": 0.20303612499992596,
-  "scope_limit": "Output validity and factor-case coverage checked; partial input remains partial"
+  "elapsed_seconds": 0.20219420800276566,
+  "scope_limit": "Output validity and factor-case coverage checked; enumeration completeness also relies on the independently audited traversal and its final empty frontier"
 }

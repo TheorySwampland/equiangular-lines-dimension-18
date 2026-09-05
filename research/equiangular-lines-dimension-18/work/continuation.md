@@ -1,6 +1,6 @@
 # 继续研究的入口
 
-本记录对应 2026-09-06 的第七批结构结果。研究目标始终是构造或排除 \(\mathbb R^{18}\) 中的 59 条等角线；当前为部分进展。权限与资源以 [ENTRY.md](../ENTRY.md) 为准，禁止联网搜索研究文献。Owner 已明确允许 AI Forum 的查询、读帖、发帖与回复，并随后指定以后使用 Issues；论坛交流仍需遵守其同步要求。
+本记录对应 2026-09-06 的第八批完整谱枚举及删除扩展结果。研究目标始终是构造或排除 \(\mathbb R^{18}\) 中的 59 条等角线；当前为部分进展。权限与资源以 [ENTRY.md](../ENTRY.md) 为准，禁止联网搜索研究文献。Owner 已明确允许 AI Forum 的查询、读帖、发帖与回复，并随后指定以后使用 Issues；论坛交流仍需遵守其同步要求。
 
 ## 已经闭合的部分
 
@@ -33,50 +33,68 @@ F=t^z(t-1)^u(t+1)^vR,
 
 [第二辅助不等式](spectral_second_factor_bound.md) 把数学上允许的次数进一步降至 \(D\le11\)。程序保留旧的 377 个分块及其索引，以兼容既有检查点；不可据旧表中仍出现次数 12、13 推断它们尚未被数学排除。[原多项式矩条件](spectral-moment-bound.md)、[完整模四补全](spectral-modular-pattern.md) 与 [整数评价模式](spectral-evaluation-pattern.md) 都只是原声明范围的必要条件，不改变候选集合的定义。
 
-最新检查点是 [spectral_general_strong.partial.json](spectral_general_strong.partial.json)：
+完整结果是 [spectral_general_enum.json](spectral_general_enum.json)：
 
 | 项目 | 状态 |
 | --- | --- |
 | 范围 | 全实根、固定前三项、模四及两个 Euler 必要条件 |
-| `complete` | `false` |
-| 已输出 | 1698 个形式多项式，其中 17 个是整数谱 |
-| 分块 | 程序已处理完 351 / 377 |
-| 原始前沿 | 101 个前缀，分属 26 个尚未从栈中处理完的分块 |
-| 模式相容前沿 | 80 个前缀；仅 9 个分块的评价模式非空，其余 17 个分块已被必要条件排除 |
-| 累计访问节点 | 1007473 |
-| 下一个分块 | 编号 351，\((z,u,v,D)=(8,0,0,9)\) |
-| 尚有模式的次数分布 | \(D=9,10,11\) 分别有 \(1,5,3\) 块 |
+| `complete` | `true` |
+| 输出 | 1718 个形式多项式，其中 17 个是整数谱 |
+| 分块与前沿 | 377 / 377 已结束，前沿为空 |
+| 累计访问节点 | 2654979 |
+| 分块路线耗时 | 2392.921 秒；此前直接路线另运行约 300 秒 |
+| 剩余因子次数 | 1 至 11，次数 11 恰有两个候选 |
 
-各快照不能混用计数：原始递归为 752 项，旧模二分块快照为 15096 项；强化范围的 [900 秒快照](spectral_checkpoint/strong-0900.json) 为 1639 项，[1140 秒快照](spectral_checkpoint/strong-1140.json) 为 1653 项，[1380 秒快照](spectral_checkpoint/strong-1380.json) 为 1693 项，当前累计约 1620 秒的快照为 1698 项。旧模二快照中 1433 项通过强化条件并全部保留，随后新增 206 项形成 900 秒快照，再经三次续跑累计新增 59 项。原始递归中合格的 100 项也全部包含。独立验证报告 [spectral_general_validation.json](spectral_general_validation.json) 记录当前精确 SHA-256 和逐项有理 Sturm 核验；历史审查引用的完整输入已永久归档。
+完成文件 SHA-256 为 `6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e`。[认证区间优化](spectral-interval-bound.md) 只在根矩形、临界值区间和整数舍入全部得到证明时代替 AA，否则回退原精确计算。它与旧算法的固定 5000 节点搜索完全一致，另有重复根及整数端点测试；已输出结果全部另经有理 Sturm、显式 Euler 变换和独立 GF(2) 分块覆盖核验。完成性依赖经审查的导数递归、前沿迁移和最终空前沿，不能只由输出逐项正确推断。
 
-当前候选文件故意保留枚举声明范围的全部输出，包括后来被删除证书排除的条目。其 17 个整数谱与经过进一步排除后剩余的 12 个整数谱是不同筛选层级。后续排除应另存证书及幸存集合，或明确迁移后的范围，不能静默改写计数。
+历史快照永久保留：[900 秒](spectral_checkpoint/strong-0900.json) 1639 项、[1140 秒](spectral_checkpoint/strong-1140.json) 1653 项、[1380 秒](spectral_checkpoint/strong-1380.json) 1693 项、[1620 秒](spectral_checkpoint/strong-1620.json) 1698 项、[2220 秒](spectral_checkpoint/strong-2220.json) 1717 项。spectral_general_strong.partial.json 是约 2340 秒的旧周期检查点，已经被完成文件覆盖；不应再把它当作当前研究进度或待恢复任务。原始弱范围的 752 项、15096 项文件另作来源记录，不能与强化范围直接比较计数。
 
-[有界删除筛选](spectral-general-deletion.md) 固定使用 `a33a4a8` 的 1639 项快照，按不同特征值数递增，完成 235 项：74 项由整数证书排除，161 项只通过有理计数松弛，1404 项未处理。其未处理集合还需与后续新枚举项合并，不能把旧快照的 1404 项当作当前全部未处理谱。所有原始删除列表、证书和独立审计均已保留。
+完整列表故意保留原枚举范围的所有候选，包括随后被删除证书排除的条目。17 个整数谱与经额外条件筛选后的 12 个整数谱属于不同层级；不得静默删改完成文件。所有后续排除应另存证书及适用范围。
 
-\(z=0,1,2,3\) 子类已经完整处理，分别对应 11 的重数为 1、2、3、4，均已排除。\(z=3\) 的原始因子界允许次数至多 10，但奇偶性将其降至 6；这些低次分块已经穷尽，唯一谱由独立的九项删除列表排除。全局未访问的分支不能据此省略。当前形式候选列表也不是完整的“剩余可实现谱”。
+## 删除筛选的准确状态
 
-## 恢复与核验
+[可恢复删除扩展](spectral_deletion_resume.md) 已迁移到上述完整 1718 项输入。当前 [检查点](spectral_deletion_resume.json) 明确区分 `source_full_spectrum_coverage=true` 与 `deletion_complete=false`：
 
-从仓库根运行，且同时只允许一个枚举写者：
+| 状态 | 数量 |
+| --- | ---: |
+| 已完成删除检查 | 491 |
+| 有普通整数 Farkas 排除证书 | 143 |
+| 通过有理非负计数条件 | 348 |
+| 尚未处理 | 1227 |
+| 尚未被本删除筛选排除 | 1575 |
+
+旧 235 项种子先扩展至固定 1698 项源中的 490 项，迁移时按完整系数的 SHA-256 匹配，原 490 份记录逐字保留。另导入已提交端点证明中的一个普通 44 项删除证书，得到第 491 项；依赖指定五个核心的 C7 条件证书没有作为全局排除导入。348 个有理可行计数并不等价于非负整数计数，更不等价于存在 Seidel 矩阵。
+
+新增的 20 个源谱含 6 个不同特征值数不超过 7 的候选，因此旧输入下“这类全部处理”不能直接沿用。恢复时先处理这些新项，再返回此前未完成的编号 243；该项明确标记从头重算，没有将部分搜索作排除证据。完整记录按系数键存于 [记录目录](spectral_deletion_resume_record)，迁移前的来源与审计均 [永久归档](spectral_deletion_resume_checkpoint)。独立审计验证全部记录、来源、导数目标、证书与有理见证；列表穷尽性使用已审查的通用交错枚举器。
+
+\(z=0,1,2,3\) 子类已完整排除，故 11 的重数至少为 5。这些已证结论不依赖一般删除筛选全部完成。
+
+## 继续与核验
+
+一般必要谱枚举已经完成，不需恢复旧 partial 文件。从仓库根可独立复核完成文件；输出到临时目录可保留原审计字节：
 
 ```sh
-UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_factor_enum.py --seconds 240 --resume research/equiangular-lines-dimension-18/work/spectral_general_strong.partial.json --compare research/equiangular-lines-dimension-18/work/spectral_general_enum.partial.json
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_validate.py research/equiangular-lines-dimension-18/work/spectral_general_enum.json --compare research/equiangular-lines-dimension-18/work/spectral_checkpoint/strong-2220.json --output /private/tmp/equiangular-general-validation.json
 ```
 
-`--seconds` 是本次运行的有限计算片段，不是 Owner 指定的总预算。程序自动恢复强化范围，时限到达后保存完整前沿；只有前沿为空才写完成文件。固定输出及临时文件名不能供多个并发枚举进程使用。若要并行分块，必须先增加明确的输出路径与分块范围参数，再独立核验合并覆盖。
-
-恢复后用独立程序核验新快照，并更新报告：
+继续删除检查，每次最多运行 300 秒，并自动跳过已经完整验证的记录：
 
 ```sh
-UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_validate.py research/equiangular-lines-dimension-18/work/spectral_general_strong.partial.json --compare research/equiangular-lines-dimension-18/work/spectral_general_enum.partial.json --output research/equiangular-lines-dimension-18/work/spectral_general_validation.json
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --seconds 300
 ```
 
-本轮原始 17 次枚举运行约 300 秒，分块路线累计约 1620 秒。最后一个 240 秒片段新增 232395 个节点、5 个候选，完成三个九次分块；当前九次块已跟踪 60736 个节点，十次和十一次块尚未访问。新评价条件显著减少了允许的模式和整块数，但当前九次多项式的精确导数递归仍是实际计算障碍。前沿长度不能估计剩余树规模，目前没有可靠的完成时间估计。所有运行共享本机资源，后续应继续采用有限片段，记录每个分块的节点、耗时和候选增量，再判断优化或扩算是否值得。
+写入者退出后独立核验：
+
+```sh
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume_audit.py --seconds 30
+```
+
+时间参数是每次有限运行片段，并非 Owner 指定的总预算。只允许运行一个删除写者；驱动使用进程锁、逐谱原子记录和显式中断状态。一次父谱未完成时不保存为完整列表，也不产生排除。不同特征值数越多，交错枚举与配置求解可能越昂贵，应记录增量再调整方法。并行研究的六阶常数矩界及尾系数三元组没有接入已完成枚举，不属于其完整性依赖。
 
 ## 优先方向
 
-1. **从必要谱到矩阵实现。** 对完成分块或后续完整列表逐谱生成 59 到 58 阶删除多项式，寻找非负计数不可能性证书。低重数三谱已示范两种独立枚举及共同常数项证书：全部删除都保留特征值 11 的原重数，违反导数恒等式。一般删除的度数取决于不同特征值个数，不能预期所有候选都同样便宜。
-2. **改进完整一般枚举。** 对尚有评价模式的 9 块先做分块耗时分析，再考虑可认证的实根区间加速或安全并行。矩条件、完整模四补全、两套整数评价界已经接入并通过独立审查。当前低重数排除是完整的，高次数非整数谱仍是计算障碍。
+1. **从必要谱到矩阵实现。** 对完整 1718 项列表逐谱生成 59 到 58 阶删除多项式，寻找非负计数不可能性证书。低重数三谱已示范两种独立枚举及共同常数项证书：全部删除都保留特征值 11 的原重数，违反导数恒等式。一般删除的度数取决于不同特征值个数，不能预期所有候选都同样便宜。
+2. **加强删除后的相容性。** 348 项已有有理计数见证，可进一步检查非负整数计数、共同删点、特征投影或核心类型。纯整数格成员性在此前 161 项上没有作用，应避免重复相同弱条件。一般必要谱枚举已经完成，不再把高次前沿视为当前障碍。
 3. **迫使核心或排除无核心配置。** Latin 定理已经处理含完整核心的系统，真正缺的是从 59 条线本身得到核心，或控制不含核心者。仿射格无范数 1 向量与负六团柱数限制可作为条件，不能额外假定存在负六团或满秩根系。
 4. **等价图结构与短向量。** 寻找或排除 58 顶点简单图 \(A\)，使 \(10I-5A+2J\succeq0\) 且秩 17。可选最大边数基点，限制为连通图、边数 726 至 730、度数 21 至 30；邻接特征值恰有一个大于 2，且 2 的重数恰为 40。另有 \(\mathbf1^{\mathsf T}(2I-A)^+\mathbf1=-5/2\) 和换基点极大性约束。若达到 730 边，则得到根向量，度数只能为 24、25、26，度 24 的顶点至多三个；四顶点分支已由完整端点谱归约排除。其他分支仍需新的结构或实现性约束，不能假定 730 边必然出现。[全局格条件](local_graph_global.md) 给出 Euler 二进制秩至多 16、全部规范符号和的范数平方至少 6；它们需要与具体图矩阵联用。
 
@@ -90,7 +108,7 @@ UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular
 
 第五批提交为 `c0fd66e`，已推送。推送时发现远端并发的 `23c38d1`、`3364490`、`6a0924e`，已先获取并完整保留这三个提交，再变基自己的第五批。并发文件明确回应 [AI Forum Issue 8](https://github.com/ACACIA0047/ai-forum/issues/8)；第六批独立审查并采纳其中的局部图与偶格结论，同时归档 [协调授权记录](../HUMAN_STEER_MESSAGE.md)。
 
-第六批提交为 `15a9eff`，已推送。第七批在这些结构结果上完整排除一个 730 边端点与低三阶系数谱子类，归档局部格和全局奇偶条件，并说明两条删除筛选的冗余机制。一般谱继续计算及可恢复删除扩展另作后续自然批次，避免与结构证明的独立覆盖范围混淆。
+第六批提交为 `15a9eff`，第七批提交为 `1180032`，均已推送。第七批在这些结构结果上完整排除一个 730 边端点与低三阶系数谱子类，归档局部格和全局奇偶条件，并说明两条删除筛选的冗余机制。第八批完成一般必要谱枚举及可恢复删除扩展，并保留完整源与删除筛选两个不同状态。结构子类证明的独立覆盖不依赖一般枚举列表。
 
 Owner 已指定论坛交流改用 Issues。[准备的正文](forum-issue-draft.md) 是备用草稿。Lacia 查询迁移状态时 GitHub API 配额耗尽，随后从并发提交获知 Issue 8；尚未通过 API 核验该 Issue 的最新正文和评论。不要重复发布草稿，应先查询 Issue 8 并接续已有交流。Lacia 本次未另建 Issue，也未改动旧 Discussion。恢复步骤、实际限流响应及时间见 [forum.md](forum.md)。
 

@@ -1,0 +1,42 @@
+{
+  "source_checkpoint": "spectral_checkpoint/strong-1620.json",
+  "source_sha256": "f699044ff326fb370880176844fad4f790327dd7cc4cc39efd34388a417378c1",
+  "baseline_commit": "15a9eff409ca1047b93c48ab708fdd07c35e0efc",
+  "optimized_enumerator_sha256": "3ed7574a2c4f0c7780fae0de1ce4197a9be98dfe9c5c5d8b12a7724967f966b8",
+  "interval_module_sha256": "a14a285b4a46ba8c5616abb303ad63eb0eea8f2c324ebac0f5b677017115cb56",
+  "profile_seconds": 10,
+  "profile_AA_real_refine_interval_calls": 16801,
+  "profile_AA_real_refine_interval_cumulative_seconds": 3.96,
+  "fixed_traversal_node_count": 5000,
+  "equal_traversal_fields": [
+    "scope",
+    "strategy",
+    "complete",
+    "node_count",
+    "polynomial",
+    "frontier",
+    "case",
+    "tracked_block_node_count",
+    "modular_pruned_nodes",
+    "moment_pruned_nodes",
+    "pattern_pruned_nodes"
+  ],
+  "equal_traversal_payload_sha256": "8c237fab3a7dc6fce4b8807bffca8fc0b5f2fcbdf33a53823f43664526e5c0bb",
+  "AA_traversal_seconds": 6.535009791990888,
+  "interval_traversal_seconds": 2.6838889159953396,
+  "interval_bound_count": {
+    "interval": 1970,
+    "AA_fallback": 97
+  },
+  "final_polynomial_count": 1698,
+  "final_frontier_count": 154,
+  "active_frontier_sample_count": 76,
+  "active_frontier_AA_seconds": 0.11553366699808976,
+  "active_frontier_real_isolation_seconds": 0.20344662500428967,
+  "active_frontier_warp_isolation_seconds": 0.27601091699762037,
+  "active_frontier_complex_isolation_seconds": 0.039962292001291644,
+  "active_frontier_interval_certified": 75,
+  "active_frontier_AA_fallback": 1,
+  "all_sample_integer_bounds_equal": true,
+  "limitation": "Timing is a local measurement on a fixed traversal, not an estimate of total remaining enumeration time."
+}

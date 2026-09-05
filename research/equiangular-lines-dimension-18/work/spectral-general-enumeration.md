@@ -1,6 +1,6 @@
 # 一般 \(59\) 阶谱的精确枚举
 
-这里的“一般”允许非整数特征值。本文的多项式条件是 Seidel 矩阵存在的必要条件，满足条件的多项式不自动对应矩阵。枚举状态以结果文件的 complete 字段为准；带 partial 的文件保留未访问前沿，不能作为穷尽结论。
+这里的“一般”允许非整数特征值。当前强化必要多项式范围已完整枚举，结果 [spectral_general_enum.json](spectral_general_enum.json) 含 \(1718\) 个多项式，complete 为真。本文条件是 Seidel 矩阵存在的必要条件，满足条件的多项式不自动对应矩阵。带 partial 的文件仅保留历史检查点。
 
 ## 多项式归约
 
@@ -74,9 +74,11 @@ P_{d+1}(t)=U(t)+\frac{a_{d+1}}{\binom n{d+1}}.
 
 给出下一整数系数的闭区间。对于正前导系数，这些交替符号条件与全实根性等价；重复临界点同时给出相反方向的约束，正确地强制相应的重根。
 
-程序用 Sage 的 AA 域计算精确实代数根、极值及向上／向下取整。浮点数仅用于计时和进度显示，不参与根判定、边界、系数筛选或排除。
+初始实现用 Sage 的 AA 域计算精确实代数根、极值及向上／向下取整。当前版本先尝试 [认证区间边界](spectral-interval-bound.md)：用经过证明的根矩形及有向区间运算包围临界值，仅当包围区间两端给出相同整数舍入时使用该边界；否则回退原 AA 计算。未经认证的浮点近似值不用于系数筛选或排除。
 
 原始实现 [spectral_general_enum.py](spectral_general_enum.py) 直接取 \(n=17\)、前缀 \([2,-7,-4]\)，并在每个偶数下标的系数上要求偶数。它的结果文件 spectral_general_enum.partial.json 是独立的早期部分枚举，可用于交叉检查后续算法的结果。
+
+认证区间方法及完整叶省略重复 AA 求根分别经过独立审查。从 [\(1620\) 秒前沿](spectral_checkpoint/strong-1620.json) 出发的固定 \(5000\) 节点对照得到完全相同的候选、前沿和原有计数，局部耗时从约 \(6.535\) 秒降至 \(2.684\) 秒；这不构成后续分块总耗时的估计。
 
 ## 去除 \(0,\pm1\) 的分块
 
@@ -196,41 +198,47 @@ a_7\equiv\frac{a_4}{2}+\mathbf1_{a_3\equiv2\ (4)}\pmod2.
 
 [spectral_general_validate.py](spectral_general_validate.py) 独立使用有理 Sturm 序列检查所有已输出多项式的实根性，并以直接二进制多项式乘法重新检查 \(377\) 个分块的覆盖。强化同余在该程序中通过显式构造 \(P(z)\) 和模四平方计算复核，没有复用枚举器的前缀判断。它可核验部分结果的每个条目，但不会把部分结果升级为完整结果。
 
-### 本轮检查点
+### 完整结果
 
-本轮分块搜索先运行约 \(900\) 秒，再分别于矩剪枝、完整模四补全及整数评价模式审查通过后各有限续跑约 \(240\) 秒，最终累计约 \(1620\) 秒，状态仍为 complete: false；此前原始 \(17\) 阶路线另运行约 \(300\) 秒。本批已经停机冻结，没有生成完成结果文件。
+最终结果 [spectral_general_enum.json](spectral_general_enum.json) 的 scope 是：所有首三项为 \([2,-7,-4]\) 的十七次整数全实根多项式，并满足模四范数形式及两条 \(59\) 阶 Euler 同余。全部 \(377\) 个参数块均已处理，前沿为空，complete 为真。该范围恰有 \(1718\) 个多项式。
 
-保留的三个部分结果具有不同范围，不能直接混用计数：
+分块搜索累计约 \(2392.921\) 秒，访问 \(2654979\) 个节点；此前原始十七阶路线另运行约 \(300\) 秒。认证区间优化接入后，先完成一段六百秒有限运行；从其 \(2220\) 秒检查点继续时，最后一块在约 \(172.900\) 秒内走完，新增最后一个候选。进程已正常结束。恒等式所保证的矩、模式和评价条件均保持原 strong scope；并行研究的六阶对数常数界与精确三元组尾插值没有接入本次完整运行。
 
-| 文件 | 已输出数 | 范围 |
-| --- | ---: | --- |
-| spectral_general_enum.partial.json | 752 | 原始导数递归，模二平方 |
-| spectral_general_factor.partial.json | 15096 | 分块递归，模二平方，约 600 秒检查点 |
-| spectral_general_strong.partial.json | 1698 | 模四及 Euler 强化，约 1620 秒检查点，已接入无损矩、模四补全及整数评价剪枝 |
+输出按残余次数分布如下：
 
-中间的 [\(900\) 秒](spectral_checkpoint/strong-0900.json)、[\(1140\) 秒](spectral_checkpoint/strong-1140.json) 及 [\(1380\) 秒](spectral_checkpoint/strong-1380.json) 强化检查点均已完整永久归档，原有审查可直接使用它们重放。
+| \(D\) | 多项式数 |
+| ---: | ---: |
+| 1 | 4 |
+| 2 | 26 |
+| 3 | 99 |
+| 4 | 205 |
+| 5 | 361 |
+| 6 | 556 |
+| 7 | 386 |
+| 8 | 52 |
+| 9 | 21 |
+| 10 | 6 |
+| 11 | 2 |
 
-最新强化检查点累计访问 \(1007473\) 个节点。逐项强化同余累计拒绝 \(100788\) 个节点；矩检查累计拒绝 \(76957\) 个 Hankel 不可行节点及 \(2372\) 个额外的局部化不可行节点。模四模式检查累计拒绝 \(211305\) 个节点，其中最后一段已加入整数评价过滤；因为模式检查先于逐项同余执行，这个计数也包含旧检查本来会拒绝的节点，不能全部算成额外收益。
+逐项强化同余累计拒绝 \(100788\) 个节点；矩检查累计拒绝 \(353198\) 个 Hankel 不可行节点及 \(13041\) 个额外局部化不可行节点。模四模式检查累计拒绝 \(984320\) 个节点。因为模式检查先于逐项同余执行，模式计数也包含旧检查本来会拒绝的节点。认证区间累计确证 \(570712\) 次整数边界，另有 \(15150\) 次回退 AA。
 
-最后一段 \(240\) 秒新访问 \(232395\) 个节点，新增 \(5\) 个候选并完成 \(3\) 个分块；该段模式检查拒绝 \(111754\) 个节点，矩检查另拒绝 \(31452\) 个 Hankel 不可行节点及 \(1115\) 个局部化不可行节点。程序已走完 \(351/377\) 个分块，保存的 \(101\) 个前沿节点分属 \(26\) 个分块，其中仅 \(9\) 个块的模式非空：
+最后一段访问 \(320474\) 个节点，其中模式拒绝 \(139603\) 个，矩检查另拒绝 \(60684\) 个 Hankel 不可行节点及 \(2493\) 个局部化不可行节点；\(113412\) 次边界通过认证区间，\(4232\) 次回退 AA。最后一个非空块 \((z,u,v,D)=(6,0,0,11)\) 累计跟踪 \(712024\) 个节点，恰输出两个候选。
 
-| 残余次数 \(D\) | 前沿所属分块数 | 其中模式非空数 |
-| --- | ---: | ---: |
-| 9 | 1 | 1 |
-| 10 | 15 | 5 |
-| 11 | 6 | 3 |
-| 12 | 3 | 0 |
-| 13 | 1 | 0 |
+独立核验报告 [spectral_general_validation.json](spectral_general_validation.json) 对应完成文件的 SHA-256，确认全部 \(1718\) 个多项式通过有理 Sturm、因子界、模四及显式 \(P\) 变换后的 Euler 同余，且没有重复；另以直接 GF(2) 乘法重建了全部 \(377\) 块。此前 \(2220\) 秒快照的全部 \(1717\) 个条目保留；它们已包含更早快照的全部强化条目。当前范围的 \(17\) 个整数谱全部包含，其余 \(1701\) 个条目具有非整数特征值。验证器负责条目与分块检查，树的穷尽性依赖前述已独立审查的递归、断点覆盖和最终空前沿。
 
-其余 \(17\) 个仍占前沿位置的块已由空模式严格排除，会在恢复后的正常处理时跳过。真正待处理的九块编号为 \(351,361,363,364,365,366,367,369,372\)，共 \(472\) 个完整模四模式。\(101\) 个前沿节点中，有 \(80\) 个与过滤后的模式相容；前沿大小并不是运行时间估计。
+完成文件的 SHA-256 为：
 
-下一分块的零起始编号为 \(351\)，参数为 \((z,u,v,D)=(8,0,0,9)\)，残余前缀为 \([2,-7,-4]\)。该块已跟踪 \(60736\) 个节点，尚未完成。最后一段只处理了 \(D=9\) 的四个块，其中走完前三个；\(D=10,11\) 的非空块尚未访问。当前实际瓶颈是剩余次数九分块的精确导数交错递归；没有足够数据给出后续高次数分块的可靠总耗时。
+```text
+6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e
+```
 
-独立核验报告 [spectral_general_validation.json](spectral_general_validation.json) 对应最新强化文件的 SHA-256，确认全部 \(1698\) 个多项式通过有理 Sturm 检查、因子界、模四及显式 \(P\) 变换后的 Euler 同余，且没有重复。此前 \(1380\) 秒快照的 \(1693\) 个条目全部保留；它们已包含更早快照的全部强化条目。当前范围的 \(17\) 个整数谱也全部包含；其余 \(1681\) 个条目具有非整数特征值。
+中间的 [\(900\) 秒](spectral_checkpoint/strong-0900.json)、[\(1140\) 秒](spectral_checkpoint/strong-1140.json)、[\(1380\) 秒](spectral_checkpoint/strong-1380.json)、[\(1620\) 秒](spectral_checkpoint/strong-1620.json) 及 [\(2220\) 秒](spectral_checkpoint/strong-2220.json) 强化检查点均已完整永久归档。同一目录中的 spectral_general_strong.partial.json 是约 \(2340\) 秒的最后周期检查点，保留当时的未处理前沿；完成文件已覆盖它的全部条目和前沿。更早的弱范围文件 spectral_general_enum.partial.json 和 spectral_general_factor.partial.json 分别含 \(752\) 和 \(15096\) 个条目，范围不同，不能直接与强化结果比较数量。
 
-已经完整处理的子类可以单独记录：\(z=1\) 的次数界为 \(D\le5\)，所有对应分块已结束且没有强化候选；\(z=2\) 的次数界为 \(D\le8\)，所有对应分块也已结束，恰有四个强化候选。不能由此推断 \(z\ge3\) 的未完成分块没有新候选。
+## 复核与重放
 
-## 运行
+复核完整强化结果：
+
+    UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_validate.py research/equiangular-lines-dimension-18/work/spectral_general_enum.json --compare research/equiangular-lines-dimension-18/work/spectral_checkpoint/strong-2220.json --output research/equiangular-lines-dimension-18/work/spectral_general_validation.json
 
 从仓库根开始一个六十秒分块运行：
 
@@ -242,10 +250,4 @@ a_7\equiv\frac{a_4}{2}+\mathbf1_{a_3\equiv2\ (4)}\pmod2.
 
 继续最新的强化前沿时，应把 resume 路径改为 spectral_general_strong.partial.json；程序会从其 scope 自动恢复强化模式，无需重新过滤或重跑旧前沿。
 
-本批已经停止。下一批可直接从当前冻结文件恢复一个有限时段：
-
-    UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_factor_enum.py --seconds 240 --resume research/equiangular-lines-dimension-18/work/spectral_general_strong.partial.json --compare research/equiangular-lines-dimension-18/work/spectral_checkpoint/strong-1380.json
-
-核验当前强化文件：
-
-    UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_general_validate.py research/equiangular-lines-dimension-18/work/spectral_general_strong.partial.json --compare research/equiangular-lines-dimension-18/work/spectral_general_enum.partial.json --output research/equiangular-lines-dimension-18/work/spectral_general_validation.json
+以上重放命令只在需要重新枚举时使用。当前必要谱枚举已经完成，后续工作可直接使用完整输出进行删除谱或矩阵实现性排除。
