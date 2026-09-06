@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "scope": "Conditional 730-edge graph with exactly one degree-24 vertex; k=3 subbranch excluded and 11 scalar parameter pairs retained",
+  "k_definition": "Number of degree-26 vertices not adjacent to the unique degree-24 vertex",
+  "k3_excluded": true,
+  "whole_a1_branch_closed": false,
+  "remaining_k": [
+    0,
+    1,
+    2
+  ],
+  "new_global_spectrum_exclusion": [],
+  "proof_uses_spectrum_enumeration": false,
+  "proof_integrality_mechanism": "The integer adjacency matrix preserves the rational residual Gram image and gives t=-6-mu; no inference of integrality merely from division by two",
+  "artifact_sha256": {
+    "local_graph_one_low.md": "0e9dce70eaf180207db51269b7fdb8d7f0261ea12f0dbdbfa95a9bf11574d306",
+    "local_graph_one_low_verify.py": "dc34afdc0dbfcfc8a2fbd0fbd0effe638fd4f9cb070aeb56fdd259205a08de40",
+    "local_graph_one_low_verify.json": "e2540804adf46626a748ef6bdb0d8b60b7fe3743f9d1483a4deac204ef046e60",
+    "local_graph_one_low_audit.py": "0f8a4d7ddd330a0d62fdc4f8ccc9055600b61d720918d9c498fa41b1213939e2",
+    "local_graph_one_low_audit.json": "0352e01fff3ee8c6b8799a1869b43eafeacb5ad614253b68ba4aa247837b3d72"
+  },
+  "allowed_pair_after_k3_exclusion": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "verification_cpu_seconds": 0.022034,
+  "independent_audit_cpu_seconds": 0.021456000000000003,
+  "measured_mathematical_and_verification_cpu_seconds": 0.04349,
+  "budget_cpu_seconds": 10,
+  "new_file": [
+    "local_graph_one_low.md",
+    "local_graph_one_low_verify.py",
+    "local_graph_one_low_verify.json",
+    "local_graph_one_low_audit.py",
+    "local_graph_one_low_audit.json",
+    "local_graph_one_low_freeze.json"
+  ],
+  "instruction": "Frozen six-file a=1 record. The a=0 artifacts and every prior artifact were preserved; the three remaining k cases are not claimed realized or excluded, and no 730-edge base is forced."
+}
