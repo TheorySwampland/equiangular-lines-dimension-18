@@ -1,6 +1,6 @@
 # 当前研究结果
 
-截至 2026-09-07，本单元**尚未判断 59 条等角线在 \(\mathbb R^{18}\) 中是否存在**。全部一般形式谱仅剩两个整数谱未排除。下列结果是可独立复验的部分进展，不构成最终解答。
+截至 2026-09-07，本单元**尚未判断 59 条等角线在 \(\mathbb R^{18}\) 中是否存在**。全部一般形式谱仅剩整数谱 38 的一个参数分支未排除。下列结果是可独立复验的部分进展，不构成最终解答。
 
 ## 已确立的结果
 
@@ -16,9 +16,9 @@
 
 6. **全局上界。** 已完整独立重建 \(N(18)\le59\)：精确枚举全部 44 个 60 阶候选，重建一次及二次删除数据并排除 39 个表格谱和四个例外，最后一个谱以初等正交投影与五点匹配矛盾排除。完整证明链见 [`upper-bound.md`](upper-bound.md)。因此本单元独立确立 \(57\le N(18)\le59\)。
 
-7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书先排除 16 个，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。简单特征值的 [`秩一平方类筛选`](../work/spectral_rank_one.md) 再排除其中三个；[三维特征投影](../work/spectral_rank_one_two_core.md) 又以完整三个联合平方类的正交矛盾排除整数谱 12（一般谱 689），[谱投影支撑检查](../work/spectral_projection_support.md) 又排除整数谱 6、18；[七点零投影秩矛盾](../work/spectral_integer_source4_preflight.md)排除整数谱 28（一般谱 4），[奇整数内积证明](../work/spectral_integer_source24_hand.md)再排除整数谱 27（一般谱 24）。本批的[整数投影模五矛盾](../work/spectral_integer_source3_rank_seven_projection.md)与[核心投影证明](../work/spectral_integer_source36_closure.md)又完整排除一般源 3、36。现剩两个整数谱 38、55，仅通过必要条件。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
+7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书先排除 16 个，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。简单特征值的 [`秩一平方类筛选`](../work/spectral_rank_one.md) 再排除其中三个；[三维特征投影](../work/spectral_rank_one_two_core.md) 又以完整三个联合平方类的正交矛盾排除整数谱 12（一般谱 689），[谱投影支撑检查](../work/spectral_projection_support.md) 又排除整数谱 6、18；[七点零投影秩矛盾](../work/spectral_integer_source4_preflight.md)排除整数谱 28（一般谱 4），[奇整数内积证明](../work/spectral_integer_source24_hand.md)再排除整数谱 27（一般谱 24）。此前的[整数投影模五矛盾](../work/spectral_integer_source3_rank_seven_projection.md)与[核心投影证明](../work/spectral_integer_source36_closure.md)又完整排除一般源 3、36。最新的[秩二整数投影格证明](../work/spectral_integer_source55_rank_two_projection.md)又排除一般源 55（整数谱 24），现只剩一般源 38（整数谱 14），仅通过必要条件。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般谱枚举与当前存留。** 一般必要谱条件已完整枚举为 **1718 个形式多项式**。所有已审计的条件合计排除 1716 项，现余 **2 个未排除谱：38、55**。两者均为整数谱且具有简单整数根，所有非整数谱均已排除。统一编号、每项的证明来源与重叠去重见 [当前联合审计](../work/spectral_exclusion_summary_integral_projection.md)。这两个形式谱均未证明可由 Seidel 矩阵实现。
+8. **一般谱枚举与当前存留。** 一般必要谱条件已完整枚举为 **1718 个形式多项式**。所有已审计的条件合计排除 1717 项，现余 **1 个未排除谱：38**。它是具有简单整数根的整数谱；所有非整数谱均已排除。统一编号、每项的证明来源与重叠去重见 [当前联合审计](../work/spectral_exclusion_summary_final_integer.md)。源 38 仅剩联合类 7 的参数分支 \(f=0\)，尚未证明可由 Seidel 矩阵实现。
 
     置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足模四与 Euler 必要条件；去除 \(0,\pm1\) 后的因子次数至多为 11。全部枚举分块已经结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验，见 [完整枚举证明](../work/spectral-general-enumeration.md)。完整源永久保持 1718 项，后续排除另行保存。
 
@@ -46,7 +46,11 @@
 
     第二十八批新增五项完整排除。[源 3](../work/spectral_integer_source3_rank_seven_projection.md) 的完整四型计数使一类人数小于二十九，整数谱投影的模五约束却要求至少三十。[源 16](../work/spectral_quadratic_field_source16_closure.md) 先由秩二整数投影确定完整剩余类型，再由另一整数投影的一行平方和迫使整数参数等于 \(3/2\)。[源 23](../work/spectral_quadratic_field_source23_terminal_closure.md) 的最后两种计数分别违反十二点的投影容量十和至少四点的投影容量二。[源 36](../work/spectral_integer_source36_closure.md) 的完整五个必要计数均被三点或四点核心的正交投影矛盾排除。[源 891](../work/spectral_quadratic_field_no_integer_source891_geometry.md) 的十八型计数要求类型 15 至多出现三次，整数投影与素数五处的判别式关系却要求至少六次。每项覆盖完整继承域及旧分支，主证明与独立审查均经全文核对；本批所有新数学推导均为手算。五项互不重叠，联合存留由七项降至两个整数谱。
 
-    两个尚存谱也有经过手审的进一步限制。[源 38 的联合类 0](../work/spectral_integer_source38_branch0_hand.md) 已由完整计数与投影零行矛盾排除；其[联合类 7](../work/spectral_integer_source38_hand.md) 的完整七型计数迫出五个正交纤维，只剩两个参数值。[源 55](../work/spectral_integer_source55_hand_extension.md) 的两个继承分支原有完整计数与共同正交见证；新的[两点奇偶证明](../work/spectral_integer_source55_pair_parity_hand.md)将联合类 2 的类型 322 容量降至二，[类型 22 的投影证明](../work/spectral_integer_source55_type22_hand.md)将联合类 0 的该类型容量降至十七，并排除旧代表计数。较弱必要条件的见证保留其原有含义，两个父谱均未排除。
+    第二十九批的[秩二整数投影证明](../work/spectral_integer_source55_rank_two_projection.md)完整排除源 55。其联合类 0 由模七同余迫出五十九个非零奇坐标，其平方范数却只允许五十一项；联合类 2 的完整十三型域生成秩二整数格，要求范数十八的坐标至少有十个，而同一全局同余与完整普通计数要求至多六个。结合上游已审分支覆盖，整个父谱排除，联合存留降至一项。另保留[联合类 0 的双重证明](../work/spectral_integer_source55_branch0_closure.md)；旧重点容量及较弱条件下的共同正交见证保持其历史范围。
+
+    唯一剩余的源 38 已排除[联合类 0](../work/spectral_integer_source38_branch0_hand.md)。其[联合类 7](../work/spectral_integer_source38_hand.md)的完整七型计数迫出五个正交纤维；[四点投影与框架矛盾](../work/spectral_integer_source38_f2_hand.md)进一步排除整个参数分支 \(f=2\)。最后的 [\(f=0\) 分支](../work/spectral_integer_source38_f0_hand.md)已有整数矩阵 \(16P_{11}\) 与实际孤立根，并证明每个十点类至多含六个类型 43 点；若恰有六个，只可能采用 \(C_4\sqcup C_6\)，两环的该类型数为 \((2,4)\) 或 \((4,2)\)。这两个子情形及三个十点类各含四个该类型点的配置仍未排除。上述主证明与独立审查均经全文核对，新数学全部为手算。
+
+    [空间 11 的显式模型](../work/spectral_integer_source38_integer11_frame_model.md)满足最后分支的整数 Gram、七维紧框架、全部范数及五纤维符号和，其生成格最小平方范数为二。因此这些投影条件本身相容，仍需其他谱投影或原矩阵内积约束；该模型不是 59 线构造。
 
     普通删除阶段冻结的 348 项全部具有 [精确非负整数删除计数](../work/spectral_integer_configuration.md)，所以不能仅凭一次删除计数整性排除它们。对最初 22 个范数存留谱的 [24 个分支整数列格检查](../work/spectral_resultant_integer_lattice.md) 也没有新增排除；所给有符号整数列组合允许负数。新筛选中留下的有理见证只对应其各自的必要条件，不能据此断言非负整数计数、共同谱投影或完整矩阵可实现。
 
@@ -95,9 +99,9 @@
 
 最大可切换负团的大小也可限制为 4、5 或 6。[四负团证明](../work/pillar_four_bound.md) 排除大小至多三的情形；在四负团分支，四个单负柱合计 14 至 38 条，三个双负柱合计 17 至 41 条。五负团分支中，小柱总数为 1 至 5、只有九种必要分布；[完整框架及模三检查](../work/pillar_five_frame.md) 证明每个大柱至多 13 条。两个分支整体均未排除。
 
-[关系格的剩余码](../work/spectral_lattice_code.md) 严格给出长度 59、维数 41 的二元偶码和三元码；重量四或五码字会分别迫使三个或五个正交根。整个正交偶格无根时，两个码的重量六支撑一致且对应负六团。若还没有负六团，则二元偶码距离至少为八、三元码距离至少为七；[码界检查](../work/spectral_lattice_code_bound.md) 给出二元非负 MacWilliams 分布的精确有理可行见证，并证明三元参数可由真实线性码实现，因此没有新增排除，亦未构造原格。[整数本征向量行条件](../work/spectral_rank_one_graph.md) 完整处理两个小谱的十五个整数删除计数组，排除其中三个配置；[其余七个整数谱的检查](../work/spectral_rank_one_graph_general.md) 另完整检查 290245 个整数权重计数，保留 2013 个。针对整数谱 24 的联合平方类 1，[三点核心负二次型](../work/spectral_rank_one_core_bound.md) 进一步排除其唯一权重计数分支；该父谱的另外两个联合类尚存。[其余两类的完整计数加强](../work/spectral_rank_one_core_remaining.md) 又把 33972 个整数删除计数缩至 18232 个，涉及的权重计数由 1858 个降至 932 个；两类均仍有精确必要条件见证。这一条件排除与上述整数谱 12 的完整排除分别记录。
+[关系格的剩余码](../work/spectral_lattice_code.md) 严格给出长度 59、维数 41 的二元偶码和三元码；重量四或五码字会分别迫使三个或五个正交根。整个正交偶格无根时，两个码的重量六支撑一致且对应负六团。若还没有负六团，则二元偶码距离至少为八、三元码距离至少为七；[码界检查](../work/spectral_lattice_code_bound.md) 给出二元非负 MacWilliams 分布的精确有理可行见证，并证明三元参数可由真实线性码实现，因此没有新增排除，亦未构造原格。[整数本征向量行条件](../work/spectral_rank_one_graph.md) 完整处理两个小谱的十五个整数删除计数组，排除其中三个配置；[其余七个整数谱的检查](../work/spectral_rank_one_graph_general.md) 另完整检查 290245 个整数权重计数，保留 2013 个。针对整数谱 24 的联合平方类 1，[三点核心负二次型](../work/spectral_rank_one_core_bound.md) 进一步排除其唯一权重计数分支；该历史阶段另外两个联合类尚存。[其余两类的完整计数加强](../work/spectral_rank_one_core_remaining.md) 又把 33972 个整数删除计数缩至 18232 个，涉及的权重计数由 1858 个降至 932 个；两类均有对应较弱必要条件的精确见证，现已由一般源 55 的完整证明排除；这些历史见证保留原字节。
 
-[整数谱 8 的二维顶投影](../work/spectral_rank_two_integer_eight.md) 进一步强制唯一平方类 15，将 948 个原始整数删除计数缩至 17 个，对应 31 个幅度分配和 138 个聚合符号和。所给精确投影与两条重点行见证仅满足其声明的必要条件。随后 [十四点谱支撑证明](../work/spectral_rank_two_eight_row.md) 完整排除两个重点有三个共同负邻点的分支，另一 [两重点谱主块证明](../work/spectral_rank_two_eight_remaining.md) 又排除零共同邻点的分支，现只剩 1、2。对应的 108、80 个聚合符号记录可以重叠，均只是必要条件；该父谱仍未排除。
+[整数谱 8 的二维顶投影](../work/spectral_rank_two_integer_eight.md) 进一步强制唯一平方类 15，将 948 个原始整数删除计数缩至 17 个，对应 31 个幅度分配和 138 个聚合符号和。所给精确投影与两条重点行见证仅满足其声明的必要条件。随后 [十四点谱支撑证明](../work/spectral_rank_two_eight_row.md) 完整排除两个重点有三个共同负邻点的分支，另一 [两重点谱主块证明](../work/spectral_rank_two_eight_remaining.md) 又排除零共同邻点的分支，该历史阶段只剩 1、2。对应的 108、80 个聚合符号记录可以重叠，均只是历史必要条件；该父谱现已由[一般源 36 的完整核心证明](../work/spectral_integer_source36_closure.md)排除。
 
 [共同删点余子式](../work/spectral_pair_deletion.md) 在源编号 9 上迫出唯一的三类计数；后续 [支撑证明](../work/spectral_pair_projection.md) 将五维 11 特征空间限制在 30 个坐标上，得到平方迹至少 905 而实际为 870 的矛盾，完整排除该谱。源编号 7 的 [独立短证](../work/spectral_pair_next.md) 则直接从完整删除列表强制五维空间支撑在 20 个坐标上，得到 655 大于 380 的矛盾。两者已计入当前联合审计。[多简单本征向量的联合模四条件](../work/spectral_rank_one_orthogonality.md) 证明了单独平方类检查之外的相容性限制，本批没有新增父谱排除。另有 [任意次数简单不可约因子的结式平方类定理](../work/spectral_resultant_squareclass.md)，为处理更高次因子提供必要条件；理论本身与上述后续完整数值筛选分别记录。[数域平方类的三个精确实例](../work/spectral_number_field_squareclass.md) 还证明有理范数同类可以进一步分裂，每次判定均有有理平方根或有限域反证；这个小规模实例本身没有新增父谱排除，后续完整筛选的新增排除已在上文计入。[整数阶与模二配对](../work/spectral_number_field_pair_order.md) 另外核验原数域存留集合的全部 1938 个类型对，没有禁止配对或新的类型容量。[Euler 模四配对条件](../work/spectral_number_field_pair_mod4.md) 给出可直接继续检查这些精确根的必要条件；最小多项式三点评价及相应对角条件则已证明在当前前提下冗余。
 
