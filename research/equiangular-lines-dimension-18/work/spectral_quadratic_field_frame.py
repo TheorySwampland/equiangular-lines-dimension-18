@@ -1,0 +1,226 @@
+"""One bounded B22 LP pass on every frozen quadratic-field joint leaf."""
+
+import resource
+import signal
+import time
+
+CPU_LIMIT = 5.0
+WORK_LIMIT = 4.5
+resource.setrlimit(resource.RLIMIT_CPU, (5, 5))
+
+
+class BudgetExpired(BaseException):
+    pass
+
+
+def expire(signum, frame):
+    raise BudgetExpired()
+
+
+signal.signal(signal.SIGPROF, expire)
+
+import hashlib
+import json
+from fractions import Fraction as F
+from math import lcm
+from pathlib import Path
+
+from spectral_quadratic_field import full_target, integer_horner, multiply, norm, record, remainder
+
+
+WORK = Path(__file__).resolve().parent
+OUTPUT = Path(__file__).with_suffix(".json")
+FIXED = {
+    "spectral_quadratic_field_profile.json": "8b9d54ec4ce517de4e17906bd9e2e545db8510792d2c68fc6da64ed094743ce4",
+    "spectral_quadratic_field_profile.py": "776cb4c6daa9b6bf7f3a59c773d1fb360b612b8ce210045bb82ea684079a6554",
+    "spectral_quadratic_field.py": "1d7bc916c8f0a4e2f9ed8a6a0a017e969abe2c02ef9fd144adce9379974a462b",
+    "upper_spectrum.py": "b8575a3cdfb3ca2dd29057fe928b4c78cfd12265f7c648f57d42c8214dae03c4",
+}
+result = {
+    "scope": "B22 all 12 rank-two parents, 13 quadratic factors and all 25 frozen joint leaves with 122 allowed-column uses",
+    "assessment_complete": False, "independent_audit_complete": False,
+    "selected_source_id": [], "candidate": [], "input_sha256": {},
+    "active_source_id": None, "active_leaf_identity": None, "failure": None,
+    "budget_whole_process_cpu_seconds": CPU_LIMIT,
+    "working_cpu_deadline_seconds_including_import": WORK_LIMIT,
+    "new_square_decisions_run": False, "integer_or_polynomial_factorization_run": False,
+    "uses_parent_union_as_feasibility_domain": False, "combines_alternative_branches": False,
+    "ordinary_rows_omitted_by_solver_only_after_redundancy_verification": [1, 2],
+    "full_certificate_verification_includes_omitted_rows": True,
+    "frame_condition": "For every selected q=x^2-t*x+p and its certified beta_i=a_i+b_i*theta, sum_i n_i*(a_i^2+t*a_i*b_i+p*b_i^2)=0",
+    "limitation": "Complete producer results need the separate independent audit; feasible rational counts do not construct a Seidel matrix",
+}
+raw = {}
+
+
+def read(name, expected):
+    if name not in raw:
+        raw[name] = (WORK / name).read_bytes()
+    assert hashlib.sha256(raw[name]).hexdigest() == expected, name
+    result["input_sha256"][name] = expected
+    return json.loads(raw[name]) if name.endswith(".json") else raw[name]
+
+
+def certify_configuration(configuration, allowed, columns, target):
+    assert len(columns) == len(allowed) and all(len(c) == len(target) for c in columns)
+    if configuration["status"] == "rationally feasible":
+        witness = [(i, F(v)) for i, v in configuration["witness"]]
+        assert len({i for i, v in witness}) == len(witness)
+        assert all(type(i) is int and i in allowed and v > 0 for i, v in witness)
+        lookup = dict(zip(allowed, columns))
+        assert sum(v for i, v in witness) == 59
+        assert all(sum(v * lookup[i][j] for i, v in witness) == target[j] for j in range(len(target)))
+    else:
+        assert configuration["status"] == "infeasible"
+        dual = list(map(F, configuration["certificate"]))
+        assert len(dual) == len(target)
+        evaluation = [sum(a * b for a, b in zip(c, dual)) for c in columns]
+        assert all(v >= 0 for v in evaluation)
+        margin = sum(a * b for a, b in zip(target, dual))
+        assert margin == F(configuration["margin"]) and margin < 0
+
+
+def run():
+    for name, expected in FIXED.items():
+        read(name, expected)
+    profile = read("spectral_quadratic_field_profile.json", FIXED["spectral_quadratic_field_profile.json"])
+    assert profile["assessment_complete"] and profile["failure"] is None and not profile["pending_source_id"]
+    assert not profile["linear_programs_run"] and not profile["parent_exclusions_decided"]
+    assert profile["producer_sha256"] == FIXED["spectral_quadratic_field_profile.py"]
+    assert profile["helper_sha256"] == FIXED["spectral_quadratic_field.py"]
+    assert profile["completed_parent_count"] == 12 and profile["completed_quadratic_factor_count"] == 13
+    assert profile["joint_leaf_count_before_lp"] == 25 and profile["joint_leaf_weighted_type_count_before_lp"] == 122
+    for name, expected in profile["input_sha256"].items():
+        read(name, expected)
+    baseline = json.loads(raw["spectral_exclusion_summary_frame_extension.json"])
+    metadata = {r["source_id"]: r for r in json.loads(raw["spectral_resultant_squareclass_profile.json"])["candidate"]}
+    result["selected_source_id"] = profile["selected_source_id"]
+    assert profile["completed_source_id"] == result["selected_source_id"]
+    assert all(i in baseline["remaining_source_id"] for i in result["selected_source_id"])
+    from upper_spectrum import phase_one
+    for parent in profile["candidate"]:
+        sid = parent["source_id"]
+        result["active_source_id"] = sid
+        started = time.process_time()
+        assert parent["complete"]
+        ordinary = read(parent["ordinary_record_file"], parent["ordinary_record_sha256"])
+        assert ordinary["complete"]
+        deck = ordinary["deck"]
+        m, ordinary_target = full_target(metadata[sid])
+        assert m[::-1] == parent["minimal_polynomial_descending"]
+        assert ordinary_target == list(map(F, parent["rebuilt_full_target_descending"])) == list(map(F, ordinary["target"]))
+        assert len(deck) == parent["ordinary_deck_size"] and all(len(c) == len(ordinary_target) for c in deck)
+        assert ordinary_target[0] == 59
+        assert all(c[0] == 1 and c[1] == deck[0][1] and c[2] == deck[0][2] for c in deck)
+        assert ordinary_target[1] == 59 * deck[0][1] and ordinary_target[2] == 59 * deck[0][2]
+        output_parent = {"source_id": sid, "complete": False, "ordinary_record_file": parent["ordinary_record_file"],
+                         "ordinary_record_sha256": parent["ordinary_record_sha256"],
+                         "minimal_polynomial_descending": m[::-1],
+                         "rebuilt_full_ordinary_target_descending": record(ordinary_target),
+                         "first_three_ordinary_rows_universal_verified": True,
+                         "quadratic_factor": parent["quadratic_factor"],
+                         "inherited_union_deletion_index": parent["inherited_union_deletion_index"],
+                         "branch": []}
+        for branch in parent["branch"]:
+            identity = {k: branch[k] for k in ("inherited_branch_index", "support_case_index", "family", "source_file",
+                                               "source_sha256", "projection_joint_class_index")}
+            read(identity["source_file"], identity["source_sha256"])
+            output_branch = {"inherited_projection_identity": identity,
+                             "before_field_allowed_deletion_index": branch["allowed_deletion_index"],
+                             "omitted_all_zero_joint_class": branch["omitted_joint_class"], "leaf": []}
+            for leaf_index, leaf in enumerate(branch["joint_class"]):
+                result["active_leaf_identity"] = {"inherited_projection_identity": identity, "joint_leaf_index": leaf_index,
+                                                   "field_class_index_by_factor": leaf["field_class_index_by_factor"]}
+                allowed = leaf["allowed_deletion_index"]
+                assert allowed == sorted(set(allowed)) and allowed
+                assert set(allowed) <= set(branch["allowed_deletion_index"])
+                signature = leaf["field_class_index_by_factor"]
+                assert len(signature) == len(parent["quadratic_factor"]) == len(branch["factor_partition"])
+                frames = []
+                for j, (factor, part, class_index) in enumerate(zip(parent["quadratic_factor"], branch["factor_partition"], signature)):
+                    assert part["factor_position"] == j and part["factor_polynomial_descending"] == factor["polynomial_descending"]
+                    group = part["class"][class_index]
+                    assert group["class_index"] == class_index and set(allowed) <= set(group["allowed_deletion_index"])
+                    assert set(allowed).intersection(part["positive_deletion_index"])
+                    t, p = factor["t"], factor["p"]
+                    reference = group["representative_deletion_index"]
+                    assert reference in group["positive_deletion_index"]
+                    hr = remainder(integer_horner(deck[reference])[::-1], t, p)
+                    assert hr != (0, 0)
+                    roots, norms = {}, []
+                    for i in allowed:
+                        beta = tuple(map(F, group["beta_ascending"][str(i)]))
+                        assert len(beta) == 2
+                        h = remainder(integer_horner(deck[i])[::-1], t, p)
+                        assert multiply(hr, multiply(beta, beta, t, p), t, p) == h
+                        roots[str(i)] = record(beta)
+                        norms.append(norm(beta, t, p))
+                    scale = lcm(*(v.denominator for v in norms))
+                    scaled = [int(v * scale) for v in norms]
+                    assert scale > 0 and all(F(v) * scale == c for v, c in zip(norms, scaled))
+                    frames.append({"factor_position": j, "factor_index_in_metadata": factor["factor_index_in_metadata"],
+                                   "factor_polynomial_descending": factor["polynomial_descending"],
+                                   "field_class_index": class_index, "representative_deletion_index": reference,
+                                   "beta_ascending": roots, "norm_by_allowed_index": record(norms),
+                                   "positive_row_scale": scale, "scaled_norm_by_allowed_index": scaled,
+                                   "target": 0})
+                columns = [list(deck[i]) + [f["scaled_norm_by_allowed_index"][k] for f in frames] for k, i in enumerate(allowed)]
+                target = ordinary_target + [F(0)] * len(frames)
+                configuration = phase_one(columns, target)
+                if configuration["status"] == "rationally feasible":
+                    configuration["witness"] = [[allowed[k], v] for k, v in configuration["witness"]]
+                certify_configuration(configuration, allowed, columns, target)
+                output_branch["leaf"].append({"joint_leaf_index": leaf_index,
+                                               "field_class_index_by_factor": signature,
+                                               "allowed_deletion_index": allowed,
+                                               "factor_frame": frames, "full_column_by_allowed_index": columns,
+                                               "full_target": record(target), "configuration": configuration})
+            assert len(output_branch["leaf"]) == len(branch["joint_class"])
+            assert output_branch["leaf"] or output_branch["omitted_all_zero_joint_class"]
+            output_branch["excluded"] = all(l["configuration"]["status"] == "infeasible" for l in output_branch["leaf"])
+            output_parent["branch"].append(output_branch)
+        assert output_parent["branch"] and len(output_parent["branch"]) == len(parent["branch"])
+        output_parent["excluded"] = all(b["excluded"] for b in output_parent["branch"])
+        output_parent["retained_union_deletion_index"] = sorted({i for b in output_parent["branch"] for l in b["leaf"]
+                                                                if l["configuration"]["status"] == "rationally feasible"
+                                                                for i in l["allowed_deletion_index"]})
+        output_parent["complete"] = True
+        output_parent["elapsed_cpu_seconds"] = time.process_time() - started
+        result["candidate"].append(output_parent)
+    leaves = [l for p in result["candidate"] for b in p["branch"] for l in b["leaf"]]
+    assert len(leaves) == 25 and sum(len(l["allowed_deletion_index"]) for l in leaves) == 122
+    assert sum(len(l["factor_frame"]) for l in leaves) == 29
+    result["assessment_complete"] = True
+    result["active_source_id"] = result["active_leaf_identity"] = None
+
+
+if __name__ == "__main__":
+    assert not OUTPUT.exists(), "One new LP pass only; frozen output cannot be overwritten"
+    signal.setitimer(signal.ITIMER_PROF, max(0.001, WORK_LIMIT - time.process_time()))
+    try:
+        run()
+    except BudgetExpired:
+        result["failure"] = "Whole-process working CPU budget expired; incomplete parent discarded"
+    except Exception as exc:
+        result["failure"] = type(exc).__name__ + ": " + str(exc)
+        raise
+    finally:
+        signal.setitimer(signal.ITIMER_PROF, 0)
+        result["completed_source_id"] = [p["source_id"] for p in result["candidate"]]
+        result["pending_source_id"] = [i for i in result["selected_source_id"] if i not in result["completed_source_id"]]
+        result["excluded_source_id"] = [p["source_id"] for p in result["candidate"] if p["excluded"]]
+        result["retained_source_id"] = [p["source_id"] for p in result["candidate"] if not p["excluded"]]
+        leaves = [l for p in result["candidate"] for b in p["branch"] for l in b["leaf"]]
+        feasible = [l for l in leaves if l["configuration"]["status"] == "rationally feasible"]
+        result["completed_parent_count"] = len(result["candidate"])
+        result["completed_joint_leaf_count"] = len(leaves)
+        result["completed_allowed_column_count"] = sum(len(l["allowed_deletion_index"]) for l in leaves)
+        result["completed_norm_frame_row_count"] = sum(len(l["factor_frame"]) for l in leaves)
+        result["rational_witness_count"] = len(feasible)
+        result["farkas_certificate_count"] = len(leaves) - len(feasible)
+        result["retained_union_type_count"] = sum(len(p["retained_union_deletion_index"]) for p in result["candidate"])
+        result["retained_leaf_weighted_type_count"] = sum(len(l["allowed_deletion_index"]) for l in feasible)
+        result["producer_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+        result["elapsed_cpu_seconds_including_import_before_output"] = time.process_time()
+        OUTPUT.write_text(json.dumps(result, indent=2) + "\n")
+        print(json.dumps({k: v for k, v in result.items() if k not in ("candidate", "input_sha256")}, indent=2))

@@ -1,0 +1,29 @@
+Launch 1: uv launcher only; Python was not started.
+Command:
+uv run --no-project python research/equiangular-lines-dimension-18/work/local_graph_three_double_k2_initial_audit_projection.py
+Exit code: 2
+Output:
+error: Failed to initialize cache at `/Users/Reiko/.cache/uv`
+  Caused by: failed to open file `/Users/Reiko/.cache/uv/sdists-v9/.git`: Operation not permitted (os error 1)
+
+Launch 2: first mathematical Python execution; failed audit adapter.
+Command:
+uv run --cache-dir /private/tmp/codex-k2-audit-uv-cache --no-project python research/equiangular-lines-dimension-18/work/local_graph_three_double_k2_initial_audit_projection.py
+Exit code: 1
+Output:
+Traceback (most recent call last):
+  File "/Users/Reiko/Project/Research/equiangular-lines-dimension-18/research/equiangular-lines-dimension-18/work/local_graph_three_double_k2_initial_audit_projection.py", line 432, in <module>
+    audit_main()
+    ~~~~~~~~~~^^
+  File "/Users/Reiko/Project/Research/equiangular-lines-dimension-18/research/equiangular-lines-dimension-18/work/local_graph_three_double_k2_initial_audit_projection.py", line 266, in audit_main
+    assert stringify(expected_old_basis_gram) == primary["root_basis_gram"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+The failing assertion compared string entries to integer entries. The preceding
+fourteen-profile and fourteen-by-fourteen Gram checks passed. The eleven case
+checks had not started. The actual CPU duration was not captured; it was bounded
+above by the enforced two-second CPU hard limit, and is not reported as zero.
+
+The root agent subsequently authorized one replacement mathematical execution
+under the same two-second CPU limit. No production computation was rerun.

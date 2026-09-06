@@ -1,0 +1,34 @@
+Scope: source 69, retained old joint class 0, number-field class 0 only.
+Authorized production budget: one single-core calculation, at most 3 process CPU seconds including imports and output.
+Working CPU limit: 2.7 seconds, reserving time for output.
+
+Sole production numerical invocation:
+uv run --cache-dir /private/tmp/equiangular-frame-row-uv-cache python research/equiangular-lines-dimension-18/work/spectral_number_field_frame_symmetry.py
+Exit status: 0.
+Process CPU seconds including imports, before output: 0.105275.
+Process CPU seconds including imports, after JSON output: 0.105922.
+Exact launcher output:
+{"assessment_complete": true, "retained_pattern_count": 47, "configuration_status": "rationally feasible", "source_excluded": false, "process_cpu_seconds_including_import_after_output": 0.105922}
+
+Old row patterns: 88.
+Retained patterns after anchor filter: 47.
+Full equation count including safe universal prefix: 24.
+Rational simplex calls: 1.
+Simplex pivots: 74.
+Returned witness support: 9.
+Returned witness fractional: false.
+Source excluded: false.
+
+The CPU checkpoints exclude uv launcher overhead and are not wall-clock or complete process-exit measurements.
+
+Sole independent numerical audit invocation:
+uv run --cache-dir /private/tmp/equiangular-frame-row-uv-cache python research/equiangular-lines-dimension-18/work/spectral_number_field_frame_symmetry_audit.py
+Authorized independent budget: one single-core calculation, at most 2 process CPU seconds including imports and output.
+Exit status: 0.
+Process CPU seconds including imports, before output: 0.063511.
+Process CPU seconds including imports, after JSON output: 0.064174.
+Exact launcher output:
+{"audit_complete": true, "source_id": 69, "old_joint_class_index": 0, "branch0_excluded": false, "process_cpu_seconds_including_import_and_full_output": 0.064174}
+
+Production plus independent checkpoints after output: 0.170096 process CPU seconds.
+Neither checkpoint is a complete process-exit measurement.
