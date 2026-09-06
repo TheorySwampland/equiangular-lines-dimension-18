@@ -1,0 +1,33 @@
+Scope: source 69, both complete frame branches only.
+Authorized production budget: one single-core Python calculation, at most 5 process CPU seconds including imports.
+
+Launcher attempt before the numerical run:
+uv run python research/equiangular-lines-dimension-18/work/spectral_number_field_frame_row.py
+Exit status: 2.
+Failure: uv could not initialize /Users/Reiko/.cache/uv because the sandbox denied opening sdists-v9/.git.
+Python and the producer did not start; this was not a numerical run.
+
+Sole successful production invocation:
+uv run --cache-dir /private/tmp/equiangular-frame-row-uv-cache python research/equiangular-lines-dimension-18/work/spectral_number_field_frame_row.py
+Exit status: 0.
+Process CPU seconds including imports, before output: 0.054590.
+Process CPU seconds including imports, after output serialization: 0.055254.
+Examined free tuples: 424.
+Assessment complete: true.
+Source excluded: false.
+Branch 0 pattern counts: 32, 26, 12, 5, 12, 1.
+Branch 1 pattern counts: 48, 30, 14, 25, 0, 0.
+
+The checkpoints exclude uv launcher overhead and are not wall-clock timings.
+
+Sole independent numerical audit invocation:
+uv run --cache-dir /private/tmp/equiangular-frame-row-uv-cache python research/equiangular-lines-dimension-18/work/spectral_number_field_frame_row_audit.py
+Authorized independent budget: one single-core calculation, at most 2 process CPU seconds including imports.
+Exit status: 0.
+Process CPU seconds including imports, before output: 0.041038.
+Process CPU seconds including imports, after output serialization: 0.041379.
+Exact launcher output:
+{"audit_complete": true, "source_id": 69, "row_condition_excludes_source69": false, "process_cpu_seconds_including_import": 0.041379}
+
+Production plus independent checkpoints after output: 0.096633 process CPU seconds.
+Neither checkpoint is a complete process-exit measurement.
