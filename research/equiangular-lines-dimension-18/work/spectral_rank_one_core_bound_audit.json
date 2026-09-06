@@ -1,0 +1,49 @@
+{
+  "audit": "pass",
+  "result_sha256": "d2f036b320f6824ca2c46d48270ed1ed720e71162509f1aa0880e453590725d0",
+  "audit_source_sha256": "798002e4c67ca09cfa7e75fbbc693bffd79872801d9a48e71acffe3f9ed2856b",
+  "protected_input_sha256": {
+    "upper_integer_spectrum.json": "7f8998917fdaa755c7c401e60ac80e87b5b640609b7fcf7cd0313027746404d5",
+    "spectral_rank_one.json": "52fd633d224993a05f651bb711cf25483e8abbcbc9564b9d8cb354ad6376e53a",
+    "spectral_rank_one_graph.json": "04f54e1e5bdeba1772be6e02cc7f60714f48f149cf960398b46f77588c1f3334",
+    "spectral_rank_one_graph.py": "e2443bc7343716d25bfd64e8bf31ca4b585d5148cfffb4968ca936f4728a5f9a",
+    "spectral_rank_one_graph_fast.py": "86dd3ec7959b95581daaa7bb15882ec74336c1aeeb27757ee258ce159afde221",
+    "spectral_rank_one_graph_general.json": "8bc3be3d69171874b4ce4bef81ce604a50b4357d22544c0e8c7c704b1049dfc3",
+    "spectral_rank_one_graph_general_core.md": "6fab69735bf9e72345fd5513ccc2701fd3944f05b5b54cbfb48a90a8195c1d3b"
+  },
+  "method": "Independent Fraction arithmetic; no producer imports, solver, or LP",
+  "coverage": "Enumerate binary double patterns, empty weight-3 count, and all three singleton compositions; independently solve each weighted row for counts of weights 5 and 7",
+  "checked_all_potential_pattern_diagonal_count": 24,
+  "allowed_pattern_count": 15,
+  "independent_complete_count": 52,
+  "checked_trace_certificate_count": 52,
+  "checked_local_schur_certificate_count": 52,
+  "residual_trace_histogram": {
+    "210": 19,
+    "218": 6,
+    "214": 21,
+    "206": 6
+  },
+  "local_determinant_histogram": {
+    "-64": 44,
+    "-34/5": 8
+  },
+  "full_residual_gram_spectrum": {
+    "0": 42,
+    "12": 1,
+    "14": 2,
+    "16": 9,
+    "18": 4,
+    "20": 1
+  },
+  "frame_compression_trace_lower_bound": 220,
+  "trace_explanation": "A rank-three orthogonal projection removes at most the three largest eigenvalues from the 17-dimensional frame-operator trace",
+  "four_point_quadratic_upper_bound": "-58/15",
+  "joint_branch_excluded": [
+    24,
+    1
+  ],
+  "parent_spectrum_excluded": false,
+  "old_input_hashes_unchanged": true,
+  "elapsed_cpu_seconds": 0.157335
+}

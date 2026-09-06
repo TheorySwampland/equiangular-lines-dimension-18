@@ -1,0 +1,227 @@
+{
+  "audit_complete": true,
+  "freeze_recommended": true,
+  "frozen_batch": "B16",
+  "scope": "Independent all-source identity/status and set union, frozen fingerprints, 75 two-layer checkpoints, last-five audited scope, and exact six-polynomial classification; no LP or rank-one certificate rerun",
+  "artifact_sha256": {
+    "spectral_exclusion_summary_tail.py": "c018e4cd6839d67b32d64b3294948d5fb578899ebb19ca8fc4f0d177643bad67",
+    "spectral_exclusion_summary_tail.json": "fd8b6a573b041e18546d1d7cd1de9f413d3dc4ef1b1e3e73c5a14f2dc47b1293",
+    "spectral_exclusion_summary_tail.md": "89897cddbdb14f5f804713780a0f773e2b7a27e1e1c8a2dac57bc405d313630e",
+    "spectral_exclusion_summary_tail_input.json": "833e1c400ba76f311462053e0508d3579a1f8964bbc315ac1e41c6bf39e0992e"
+  },
+  "previous_twelve_file_sha256": {
+    "spectral_exclusion_summary.py": "fa0e303ffc5b7f0f307977afff858177e9a46165054aa4af3dd73d7e8aa071cc",
+    "spectral_exclusion_summary.json": "0514ff45b33deb99dac6ddc8cdcc825aef9edf223a4441d81900bbc8953a1d0a",
+    "spectral_exclusion_summary.md": "cf905fe34eb896e46ba89b240712a7ca5c9c2a39c3c02d0fafa74d53453b0677",
+    "spectral_exclusion_summary_input.json": "543b3ab601575a403ef0baad2371da1f672e371d72fa5861ad2669264579125c",
+    "spectral_exclusion_summary_audit.py": "a0c159103dffc0f653ca091d3d30b4095c5c4523d0c1f61aead5f91ac29bdf02",
+    "spectral_exclusion_summary_audit.json": "25291e0051ab121b56e50d99c967ed13e9c0fc279902a426c6a98b06d69210ab",
+    "spectral_exclusion_summary_next.py": "6506f15d8f6c0963d2e02bb801d3c5876f4bbf54641719d23e394f085d589cf1",
+    "spectral_exclusion_summary_next.json": "389daf302699c52319fabb2283087d8ab90530b81c034768670e5c86a3efc18d",
+    "spectral_exclusion_summary_next.md": "86d6f8276e21aeb6d009b2b6a0ac89ba271921ff64fd431393a97f08ae9d9144",
+    "spectral_exclusion_summary_next_input.json": "debcd134ddfb71a92c9f63bad2da068fb6702819b3d04537e94e6bf3bd92f14d",
+    "spectral_exclusion_summary_next_audit.py": "6e690e093ef312b4ce173cc84b966edb991b28ec0d923ec0b4152ea94bfad9ba",
+    "spectral_exclusion_summary_next_audit.json": "514050ee08cdd892a19e2af0ab55b81c1140cd8a33d6276ac284698e8e2f70b4"
+  },
+  "previous_twelve_files_unchanged": true,
+  "audit_script_sha256": "565aa7c2a6c417b2cb2511e896b506c95cb5178913d91b354bdeaf22c82a297d",
+  "source_sha256": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
+  "verified_input_file_count": 1340,
+  "verified_source_row_count": 1718,
+  "verified_ordinary_record_hash_count": 1214,
+  "preserved_previous_record_hash_count": 1210,
+  "new_ordinary_record_body_count": 4,
+  "verified_tail_checkpoint_count": 75,
+  "tail_checkpoint_and_inner_ordinary_identity_match": true,
+  "verified_last_parent_count": 5,
+  "last_excluded_source_id": [
+    1408
+  ],
+  "exclusion_method_count": {
+    "ordinary_deletion": 572,
+    "higher_congruence": 504,
+    "rank_one_general": 17,
+    "rank_one_odd": 11,
+    "rank_one_odd_parity": 3,
+    "rank_one_extension": 9,
+    "rank_one_tail": 8,
+    "rank_one_last": 1
+  },
+  "pairwise_exclusion_disjoint": true,
+  "unconditional_excluded_count": 1125,
+  "remaining_count": 593,
+  "ordinary_pending_count": 0,
+  "all_row_status_matches": true,
+  "simple_integer_classification_domain_count": 642,
+  "audited_simple_integer_batch_count": {
+    "general_33": 33,
+    "odd_137": 137,
+    "extension_39": 39,
+    "tail_75": 75,
+    "last_5": 5
+  },
+  "simple_integer_spectrum_count": 289,
+  "no_simple_integer_spectrum_count": 353,
+  "inherited_no_simple_integer_classification_count": 347,
+  "new_independent_full_characteristic_classification_count": 6,
+  "new_classification_method": "Expand chi(x)=(x+5)^41*2^17*tF(t), t=(x-11)/2, as a monic degree-59 integer polynomial. Evaluate chi and chi' at all 117 integers in [-58,58]. This differs from the producer's dyadic evaluation and special-case derivative test.",
+  "new_classification": [
+    {
+      "source_id": 721,
+      "spectrum_key": "bebc03d2e665fd2de83ded468fbabcd0a1f25432326c382d518ae2a40080d1fe",
+      "full_characteristic_degree": 59,
+      "full_characteristic_coefficient_sha256": "4195cd79a50f00715a46e565ceefcf7bb286b3708e800ae0afabebfa820f0fa5",
+      "checked_integer_interval": [
+        -58,
+        58
+      ],
+      "checked_integer_count": 117,
+      "integer_root": [
+        {
+          "eigenvalue": -5,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 9,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 11,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 13,
+          "full_characteristic_derivative": 0
+        }
+      ],
+      "simple_integer_eigenvalue": []
+    },
+    {
+      "source_id": 1305,
+      "spectrum_key": "72a8d20101065b119d1a3748d08203345595ee46ff1b7a83f60c74bbd3292e50",
+      "full_characteristic_degree": 59,
+      "full_characteristic_coefficient_sha256": "7a34291db8df0f92d1fd716dbca4b0f5ed905f882cdd8faabeb81b093d04a7bd",
+      "checked_integer_interval": [
+        -58,
+        58
+      ],
+      "checked_integer_count": 117,
+      "integer_root": [
+        {
+          "eigenvalue": -5,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 11,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 13,
+          "full_characteristic_derivative": 0
+        }
+      ],
+      "simple_integer_eigenvalue": []
+    },
+    {
+      "source_id": 1327,
+      "spectrum_key": "34975ca69741eee0f288acddae802a76c8e67ded01af2097814d952d6c6c23d8",
+      "full_characteristic_degree": 59,
+      "full_characteristic_coefficient_sha256": "01e921cc809b10072ae66e3c84d93e7fdeeb67a6523c9a01c10e65454173807a",
+      "checked_integer_interval": [
+        -58,
+        58
+      ],
+      "checked_integer_count": 117,
+      "integer_root": [
+        {
+          "eigenvalue": -5,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 11,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 13,
+          "full_characteristic_derivative": 0
+        }
+      ],
+      "simple_integer_eigenvalue": []
+    },
+    {
+      "source_id": 1658,
+      "spectrum_key": "16964cc617eafdff3d61dd7181d0c18c2966d30dbd066d7437d640a846ae3c60",
+      "full_characteristic_degree": 59,
+      "full_characteristic_coefficient_sha256": "cb1483b77db03fb4625c88f8000a90a0af00d8238e068ae4fa41f2fb5df49e5a",
+      "checked_integer_interval": [
+        -58,
+        58
+      ],
+      "checked_integer_count": 117,
+      "integer_root": [
+        {
+          "eigenvalue": -5,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 11,
+          "full_characteristic_derivative": 0
+        }
+      ],
+      "simple_integer_eigenvalue": []
+    },
+    {
+      "source_id": 1664,
+      "spectrum_key": "3f0ef40a3ee95913781a3493a1293f762fdd212ef494620ed5834c44792adc4d",
+      "full_characteristic_degree": 59,
+      "full_characteristic_coefficient_sha256": "a6258ea892dc4e6b34e61380dee0ac0dc1c2f0059a99c11064e74142f574a63d",
+      "checked_integer_interval": [
+        -58,
+        58
+      ],
+      "checked_integer_count": 117,
+      "integer_root": [
+        {
+          "eigenvalue": -5,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 11,
+          "full_characteristic_derivative": 0
+        }
+      ],
+      "simple_integer_eigenvalue": []
+    },
+    {
+      "source_id": 1670,
+      "spectrum_key": "d333f6e63c1ae19eb3d6955078ab5b855109d380565376bfc84e903d0743d5c5",
+      "full_characteristic_degree": 59,
+      "full_characteristic_coefficient_sha256": "a8eeb74089836a4defc1a0ecad88916fdbc58370ee40380f523b721c8eae01a3",
+      "checked_integer_interval": [
+        -58,
+        58
+      ],
+      "checked_integer_count": 117,
+      "integer_root": [
+        {
+          "eigenvalue": -5,
+          "full_characteristic_derivative": 0
+        },
+        {
+          "eigenvalue": 11,
+          "full_characteristic_derivative": 0
+        }
+      ],
+      "simple_integer_eigenvalue": []
+    }
+  ],
+  "classification_cpu_seconds": 0.003366999999999981,
+  "remaining_simple_integer_count": 240,
+  "remaining_no_simple_integer_count": 353,
+  "embedded_reader_works_without_live_paths": true,
+  "summary_assessment_called": false,
+  "lp_or_exclusion_certificate_rerun": false,
+  "conditional_q46_C4_or_later_batch_exclusions_counted": false,
+  "matrix_existence_status": "unsolved",
+  "cpu_seconds": 0.24266100000000002
+}

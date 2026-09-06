@@ -3,11 +3,11 @@
   "scope": "Complete 1718-spectrum input: independent same-root modulo-four filtering, separate deletion and admissible-deletion coverage, immutable historical records, and every complete record's static evidence",
   "source_sha256": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
   "seed_sha256": "296bdcbe9678699d2599064d289c87aee9eb9909a013649af825ff5c3f72fff8",
-  "manifest_sha256": "8476149f65f6ff928659a7178064906c2bf96b85a13e9b929b44f786c3326a24",
+  "manifest_sha256": "77ad87bd6809693f91f754a3a455770f83249b7af32d629fcb116ba0edb26c08",
   "source_snapshot_complete": true,
   "source_full_spectrum_coverage": true,
   "deletion_complete": false,
-  "admissible_deletion_complete": false,
+  "admissible_deletion_complete": true,
   "admissible_full_spectrum_coverage": true,
   "enumeration_engine": "interval",
   "configuration_engine": "verified",
@@ -15,7 +15,7 @@
   "congruence_evidence_sha256": "2fd588eea68696d58f75e7572e0cc42383a8226e019433535bc78d88c2fee6cb",
   "necessary_condition": "F(t) == (1+2*t)*h(t)^2 mod 4, where h^2 == F mod 2",
   "congruence_excluded_count": 504,
-  "combined_unconditional_excluded_count": 1072,
+  "combined_unconditional_excluded_count": 1076,
   "congruence_excluded_source_id": [
     698,
     699,
@@ -523,15 +523,10 @@
     1718
   ],
   "admissible_count": 1214,
-  "admissible_completed_count": 1210,
-  "admissible_pending_count": 4,
-  "admissible_pending_source_id": [
-    1651,
-    1653,
-    1700,
-    1706
-  ],
-  "remaining_to_enumerate": 4,
+  "admissible_completed_count": 1214,
+  "admissible_pending_count": 0,
+  "admissible_pending_source_id": [],
+  "remaining_to_enumerate": 0,
   "decks_reenumerated": false,
   "linear_programs_rerun": false,
   "input_count": 1718,
@@ -548,13 +543,13 @@
     "source_sha256": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
     "source_full_spectrum_coverage": true,
     "input_candidate_count": 1718,
-    "completed_unique_count": 1124,
-    "manifest_archive": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-1124.json",
-    "manifest_sha256": "fcf968daf8f76d3ed58d91ebeba0ce1a1a561c146557f7ed39fdbf3a7e7c49a9",
-    "audit_archive": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-1124-audit.json",
-    "audit_sha256": "36a7f4f2749f9a6d8e8c18dbc6c42d368135a6596e50f5756d002f146cf235fe"
+    "completed_unique_count": 1210,
+    "manifest_archive": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-1210.json",
+    "manifest_sha256": "8476149f65f6ff928659a7178064906c2bf96b85a13e9b929b44f786c3326a24",
+    "audit_archive": "spectral_deletion_resume_checkpoint/source-6dbe5caf043b-1210-audit.json",
+    "audit_sha256": "7c5fd93ccc0bd81ab45ba9705a6ed4b219a02a22bfc18f1c31783f86ed4bbf85"
   },
-  "prior_run_complete_records_preserved_byte_for_byte": 1124,
+  "prior_run_complete_records_preserved_byte_for_byte": 1210,
   "pre_extension_complete_records_preserved_byte_for_byte": 491,
   "schema_migration_checkpoint": {
     "format_version": 2,
@@ -575,29 +570,25 @@
   "conditional_endpoint_not_imported": [
     "9a798503ff8b8446c05700e8843e5934cc0b34c977d513add9b55847ba7a01d2"
   ],
-  "complete_record_count": 1210,
-  "excluded_count": 568,
+  "complete_record_count": 1214,
+  "excluded_count": 572,
   "rationally_feasible_count": 642,
-  "unprocessed_count": 508,
+  "unprocessed_count": 504,
   "configuration_status": {
-    "infeasible": 568,
+    "infeasible": 572,
     "rationally feasible": 642
   },
   "record_origin": {
     "imported_complete": 235,
-    "enumerated_complete": 974,
+    "enumerated_complete": 978,
     "imported_unconditional_complete": 1
   },
-  "interrupted_spectrum_key": "5986c1cd7cc8f140f64e39528d5ce1365630c812441b1cbf9a4e5e2b1dcd5f9f",
-  "retry_from_start_spectrum_key": [
-    "5986c1cd7cc8f140f64e39528d5ce1365630c812441b1cbf9a4e5e2b1dcd5f9f"
-  ],
-  "retry_from_start_source_id": [
-    1651
-  ],
+  "interrupted_spectrum_key": null,
+  "retry_from_start_spectrum_key": [],
+  "retry_from_start_source_id": [],
   "ignored_record_outside_input": [],
   "ignored_temporary_file": [],
-  "elapsed_seconds": 2.395131584002229,
+  "elapsed_seconds": 2.2238916659989627,
   "candidate": [
     {
       "spectrum_key": "e07f49d5b48ffcadbe0bbf47f516d3d8160b58c451ca726fccf957216cdc2d73",
@@ -15140,6 +15131,58 @@
       "enumeration_engine": "interval",
       "configuration_engine": "verified",
       "target_margin": "-4166971243770"
+    },
+    {
+      "spectrum_key": "5986c1cd7cc8f140f64e39528d5ce1365630c812441b1cbf9a4e5e2b1dcd5f9f",
+      "source_id": [
+        1651
+      ],
+      "record_sha256": "2287e80b0778078e3a51b072ae664887fe54d03dd45b4263bcd8713f0eca4ac1",
+      "deck_size": 757,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "enumeration_engine": "interval",
+      "configuration_engine": "verified",
+      "target_margin": "-1730171100"
+    },
+    {
+      "spectrum_key": "cfaaf2475fcd8f6b26081794f7d234d3673ca47d36342c9a18fb7568cbc996f6",
+      "source_id": [
+        1653
+      ],
+      "record_sha256": "fa49d9778d69fda77c9a1889ecb2fefe1c41bb7e32bbc537411892a754ce9556",
+      "deck_size": 200,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "enumeration_engine": "interval",
+      "configuration_engine": "verified",
+      "target_margin": "-2319403515263784"
+    },
+    {
+      "spectrum_key": "e4bfdfd67fa681868015b095159100b9699049ba89bc229abc3f51e4c56f173f",
+      "source_id": [
+        1700
+      ],
+      "record_sha256": "ff075e396b17ab71b3fbbb070328aed150908fa3a1d4f74d0475f62d54e72ee1",
+      "deck_size": 72,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "enumeration_engine": "interval",
+      "configuration_engine": "verified",
+      "target_margin": "-38789916649605274"
+    },
+    {
+      "spectrum_key": "eecaa528dee2d254be7c871a449b683bb105055ea680ed571b9f21e52792cf40",
+      "source_id": [
+        1706
+      ],
+      "record_sha256": "eb3429381489413f17c3c6b08ea42a1a93ebf9664874fe676ab04062700cef73",
+      "deck_size": 202,
+      "origin_kind": "enumerated_complete",
+      "status": "infeasible",
+      "enumeration_engine": "interval",
+      "configuration_engine": "verified",
+      "target_margin": "-9888001607718"
     }
   ]
 }
