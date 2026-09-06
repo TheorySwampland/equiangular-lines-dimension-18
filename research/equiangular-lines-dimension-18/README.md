@@ -10,10 +10,11 @@
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
 * 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类筛选剩 9 个；三维谱投影与共同正交关系又排除一个完整谱，通用投影支撑再排除两个，现剩 6 个。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举，共 1718 个形式候选；更强同根模四条件排除 504 项，通过同余的 1214 项已全部完成普通删除筛选，其中 572 项被排除；全部 289 个适用谱的秩一条件再排除 49 项。新的几何证明与秩二投影筛选另排除 16 项，当时剩余 577 项。高次结式与投影支撑再新增 262 项排除，现尚余 315 项，其中 223 项有简单整数根、92 项没有。形式候选尚未证明可实现。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1605 项，现余 113 项，其中 74 项有简单整数根、39 项没有。最新一批在旧投影分支中加入高次结式条件，并进一步使用数域平方类及投影支撑，新增排除 202 项。形式候选尚未证明可实现。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
 * 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
 * 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
+* 双边模式中，高型与中型点总数为三的分支进一步产生根块 \(D_6\oplus D_{3+k}\)，且 \(k=2,3\)；该分支的必要整数计数由 248 项缩至 24 项。整数谱 8 的两个重点则只可能有 1 或 2 个共同负邻点；双边模式和该父谱均仍未排除。
 
 ## 入口
 
@@ -40,7 +41,14 @@
 | [`work/spectral_exclusion_summary_next.md`](work/spectral_exclusion_summary_next.md) | 第十五批 606 项历史存留及部分秩一范围审计 |
 | [`work/spectral_exclusion_summary_tail.md`](work/spectral_exclusion_summary_tail.md) | 第十六批完整普通删除及秩一筛选后的 593 项历史存留 |
 | [`work/spectral_exclusion_summary_projection.md`](work/spectral_exclusion_summary_projection.md) | 第十七批投影筛选联合审计，577 项历史存留 |
-| [`work/spectral_exclusion_summary_resultant.md`](work/spectral_exclusion_summary_resultant.md) | 当前高次结式与支撑排除联合审计，315 项存留 |
+| [`work/spectral_exclusion_summary_resultant.md`](work/spectral_exclusion_summary_resultant.md) | 第十八批高次结式与支撑联合审计，315 项历史存留 |
+| [`work/spectral_exclusion_summary_extension.md`](work/spectral_exclusion_summary_extension.md) | 当前联合审计，累计排除 1605 项、存留 113 项 |
+| [`work/spectral_resultant_squareclass_extension.md`](work/spectral_resultant_squareclass_extension.md) | 完整扩展 246 个谱的旧投影分支，新增排除 196 项 |
+| [`work/spectral_number_field_squareclass_screen.md`](work/spectral_number_field_squareclass_screen.md) | 22 个纯高次存留谱的精确数域筛选，再排除 3 项 |
+| [`work/spectral_number_field_support.md`](work/spectral_number_field_support.md) | 在数域存留分支上重用支撑条件，再排除 3 项 |
+| [`work/spectral_resultant_integer_lattice.md`](work/spectral_resultant_integer_lattice.md) | 24 个范数存留分支均通过整数列格必要条件 |
+| [`work/spectral_number_field_pair_order.md`](work/spectral_number_field_pair_order.md) | 1938 个数域配对均通过整数阶与模二条件 |
+| [`work/spectral_number_field_pair_mod4.md`](work/spectral_number_field_pair_mod4.md) | 整数阶中的模四配对条件及两个冗余边界 |
 | [`work/spectral_resultant_squareclass_screen.md`](work/spectral_resultant_squareclass_screen.md) | 258 个高次父谱的完整联合筛选，新增排除 236 项 |
 | [`work/spectral_projection_support.md`](work/spectral_projection_support.md) | 全部 577 谱及旧投影分支的支撑检查，排除 28 项 |
 | [`work/spectral_pair_projection.md`](work/spectral_pair_projection.md) | 30 阶主块平方迹矛盾，完整排除源编号 9 |
@@ -84,6 +92,8 @@
 | [`work/three_triangle_two_high.md`](work/three_triangle_two_high.md) | 双高型分支全部排除 |
 | [`work/three_triangle_four_high.md`](work/three_triangle_four_high.md) | 四高型分支全部排除，关闭整个异常三角形模式 |
 | [`work/local_graph_three_double.md`](work/local_graph_three_double.md) | 双边模式的根扩张及 469 个必要计数；整个模式未排除 |
+| [`work/local_graph_three_double_k3.md`](work/local_graph_three_double_k3.md) | 三计数分支的十七型完整投影及 248 个必要计数 |
+| [`work/local_graph_three_double_k3_axis.md`](work/local_graph_three_double_k3_axis.md) | 根轴数只能为二或三，将该分支缩至 24 个必要计数 |
 | [`work/pillar_four_bound.md`](work/pillar_four_bound.md) | 59 条迫使负团至少四；四负团下单柱总数 14 至 38 |
 | [`work/pillar_five_frame.md`](work/pillar_five_frame.md) | 五负团下每个大柱至多十三条的完整证明 |
 | [`work/spectral_lattice_code.md`](work/spectral_lattice_code.md) | 整数关系的二元、三元码与短码字根证书 |
@@ -95,6 +105,7 @@
 | [`work/spectral_rank_one_two_core.md`](work/spectral_rank_one_two_core.md) | 三维谱投影排除整数谱 12 的全部三个联合平方类 |
 | [`work/spectral_rank_two_integer_eight.md`](work/spectral_rank_two_integer_eight.md) | 整数谱 8 的精确二维顶投影与有限计数；父谱仍未排除 |
 | [`work/spectral_rank_two_eight_row.md`](work/spectral_rank_two_eight_row.md) | 整数谱 8 的三共同邻点分支全部排除，其余三支尚存 |
+| [`work/spectral_rank_two_eight_remaining.md`](work/spectral_rank_two_eight_remaining.md) | 再排除整数谱 8 的零共同邻点分支，仅余一或二 |
 | [`work/spectral_resultant_squareclass_profile.md`](work/spectral_resultant_squareclass_profile.md) | 577 个存留谱的 958 个简单因子统计及三个高次例子 |
 | [`work/constructive_search.md`](work/constructive_search.md) | 18 次数值构造实验及可恢复状态，未得近似候选 |
 | [`work/spectral_local_deletion.md`](work/spectral_local_deletion.md) | 已有删除列表中局部边数与整数格筛选的冗余机制 |

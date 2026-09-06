@@ -1,0 +1,5426 @@
+{
+  "integer_spectrum_id": 8,
+  "general_source_id": 36,
+  "scope": "Exclude t=0 and record necessary parameters for t=1,2",
+  "input_sha256": {
+    "upper_integer_spectrum.json": "7f8998917fdaa755c7c401e60ac80e87b5b640609b7fcf7cd0313027746404d5",
+    "spectral_rank_one.json": "52fd633d224993a05f651bb711cf25483e8abbcbc9564b9d8cb354ad6376e53a",
+    "spectral_rank_two_integer_eight.json": "df37ff699bc6dc772fe4e3c58285a541060fb0d3f831b1c49becf458aa63911f",
+    "spectral_rank_two_integer_eight.md": "c7664cbe88a02bfae77b2ef072c5ad8dfe77ab8f2dd83ddddbe2fe0ca4f82166",
+    "spectral_rank_one_two_core_audit.md": "32654931fefc58e6d049db4d4a0c974c91a9d2a7fee926780df578bce6d1ec0b",
+    "spectral_rank_two_eight_row.json": "782e058dfc688594e2d6ee4bcb040870c7c51ff0dabdf58aacf1b155ed37141d",
+    "spectral_rank_two_eight_row.md": "9d911b1941e6bb20e2e6c30a55bab3d28d37a6a123ff84ff6a26eef91c08de29"
+  },
+  "spectral_Gram_diagonal": {
+    "5": {
+      "14": "2/3",
+      "16": "0",
+      "18": "2",
+      "20": "8/15"
+    },
+    "8": {
+      "14": "0",
+      "16": "2",
+      "18": "0",
+      "20": "6/5"
+    }
+  },
+  "heavy_coordinate_pair_count": 10,
+  "heavy_coordinate_pair": [
+    {
+      "left": [
+        5,
+        -4,
+        0
+      ],
+      "right": [
+        5,
+        -4,
+        0
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "5/3",
+            "16": "0",
+            "18": "-3",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-7/3",
+            "16": "0",
+            "18": "-5",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "2/3",
+            "16": "0",
+            "18": "-2",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-1/3",
+            "16": "0",
+            "18": "-1",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "1/3",
+            "16": "0",
+            "18": "3",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 3,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "0",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "4",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        -4,
+        0
+      ],
+      "right": [
+        5,
+        1,
+        -1
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "4/3",
+            "16": "0",
+            "18": "-2",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "0",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "1/3",
+            "16": "0",
+            "18": "-1",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "1/3",
+            "16": "0",
+            "18": "3",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-2/3",
+            "16": "0",
+            "18": "0",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "4",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 3,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-5/3",
+            "16": "0",
+            "18": "1",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-7/3",
+            "16": "0",
+            "18": "3",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        -4,
+        0
+      ],
+      "right": [
+        5,
+        1,
+        1
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "4/3",
+            "16": "0",
+            "18": "-2",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "0",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "1/3",
+            "16": "0",
+            "18": "-1",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "1/3",
+            "16": "0",
+            "18": "3",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-2/3",
+            "16": "0",
+            "18": "0",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "4",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 3,
+          "P_uv": -2,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-5/3",
+            "16": "0",
+            "18": "1",
+            "20": "-2/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-7/3",
+            "16": "0",
+            "18": "3",
+            "20": "4/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        -4,
+        0
+      ],
+      "right": [
+        8,
+        6,
+        0
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": -12,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "-4/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": -12,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "-4/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": -12,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "-4/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 3,
+          "P_uv": -12,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "-4/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        1,
+        -1
+      ],
+      "right": [
+        5,
+        1,
+        -1
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "5/3",
+            "16": "0",
+            "18": "-3",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-7/3",
+            "16": "0",
+            "18": "-5",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "2/3",
+            "16": "0",
+            "18": "-2",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-1/3",
+            "16": "0",
+            "18": "-1",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "1/3",
+            "16": "0",
+            "18": "3",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 3,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "0",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "4",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        1,
+        -1
+      ],
+      "right": [
+        5,
+        1,
+        1
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": -7,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "7/6",
+            "16": "0",
+            "18": "-3/2",
+            "20": "-7/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-11/12",
+            "16": "0",
+            "18": "7/4",
+            "20": "1/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": -7,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "1/6",
+            "16": "0",
+            "18": "-1/2",
+            "20": "-7/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "5/12",
+            "16": "0",
+            "18": "15/4",
+            "20": "1/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": -7,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-5/6",
+            "16": "0",
+            "18": "1/2",
+            "20": "-7/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-1/4",
+            "16": "0",
+            "18": "15/4",
+            "20": "1/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 3,
+          "P_uv": -7,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-11/6",
+            "16": "0",
+            "18": "3/2",
+            "20": "-7/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-35/12",
+            "16": "0",
+            "18": "7/4",
+            "20": "1/15"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        1,
+        -1
+      ],
+      "right": [
+        8,
+        6,
+        0
+      ],
+      "allowed_t_before_previous_t3_exclusion": [],
+      "allowed_t_after_previous_t3_exclusion": [],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 2,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 3,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        1,
+        1
+      ],
+      "right": [
+        5,
+        1,
+        1
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "allowed_t_after_previous_t3_exclusion": [
+        1,
+        2
+      ],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "5/3",
+            "16": "0",
+            "18": "-3",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-7/3",
+            "16": "0",
+            "18": "-5",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "2/3",
+            "16": "0",
+            "18": "-2",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 2,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-1/3",
+            "16": "0",
+            "18": "-1",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "1/3",
+            "16": "0",
+            "18": "3",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        },
+        {
+          "t": 3,
+          "P_uv": 8,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "0",
+            "20": "8/15"
+          },
+          "spectral_Gram_determinant": {
+            "14": "-4/3",
+            "16": "0",
+            "18": "4",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        5,
+        1,
+        1
+      ],
+      "right": [
+        8,
+        6,
+        0
+      ],
+      "allowed_t_before_previous_t3_exclusion": [],
+      "allowed_t_after_previous_t3_exclusion": [],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 2,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 3,
+          "P_uv": 3,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "1/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "3/5"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        }
+      ]
+    },
+    {
+      "left": [
+        8,
+        6,
+        0
+      ],
+      "right": [
+        8,
+        6,
+        0
+      ],
+      "allowed_t_before_previous_t3_exclusion": [
+        3
+      ],
+      "allowed_t_after_previous_t3_exclusion": [],
+      "test": [
+        {
+          "t": 0,
+          "P_uv": 18,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "-2",
+            "18": "0",
+            "20": "6/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 1,
+          "P_uv": 18,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "-2",
+            "18": "0",
+            "20": "6/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 2,
+          "P_uv": 18,
+          "moment_consistent": false,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "-2",
+            "18": "0",
+            "20": "6/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": false
+        },
+        {
+          "t": 3,
+          "P_uv": 18,
+          "moment_consistent": true,
+          "spectral_Gram_off_diagonal": {
+            "14": "0",
+            "16": "-2",
+            "18": "0",
+            "20": "6/5"
+          },
+          "spectral_Gram_determinant": {
+            "14": "0",
+            "16": "0",
+            "18": "0",
+            "20": "0"
+          },
+          "two_heavy_principal_blocks_positive_semidefinite": true
+        }
+      ]
+    }
+  ],
+  "aggregate_intersection": [
+    {
+      "old_allocation_index_zero_based": 0,
+      "h": 0,
+      "v": 4,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 0,
+      "h": 0,
+      "v": 4,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 1,
+      "h": 0,
+      "v": 5,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 1,
+      "h": 0,
+      "v": 5,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 1,
+      "h": 0,
+      "v": 5,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 2,
+      "h": 0,
+      "v": 6,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 2,
+      "h": 0,
+      "v": 6,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 3,
+      "h": 0,
+      "v": 7,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 4,
+      "h": 1,
+      "v": 5,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 2,
+        "Q": -1,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 4,
+      "h": 1,
+      "v": 5,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 0,
+        "Q": 1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 4,
+      "h": 1,
+      "v": 5,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 0,
+        "Q": -1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 4,
+      "h": 1,
+      "v": 5,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -2,
+        "Q": 1,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 5,
+      "h": 1,
+      "v": 6,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 5,
+      "h": 1,
+      "v": 6,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 5,
+      "h": 1,
+      "v": 6,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 6,
+      "h": 1,
+      "v": 6,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 3,
+        "Q": -1,
+        "L": 4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 6,
+      "h": 1,
+      "v": 6,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 1,
+        "Q": 1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 6,
+      "h": 1,
+      "v": 6,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 1,
+        "Q": -1,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 6,
+      "h": 1,
+      "v": 6,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -1,
+        "Q": 1,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 6,
+      "h": 1,
+      "v": 6,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -1,
+        "Q": -1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 6,
+      "h": 1,
+      "v": 6,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -3,
+        "Q": 1,
+        "L": -4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 7,
+      "h": 1,
+      "v": 7,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 3,
+        "Q": 0,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 7,
+      "h": 1,
+      "v": 7,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 7,
+      "h": 1,
+      "v": 7,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 7,
+      "h": 1,
+      "v": 7,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -3,
+        "Q": 0,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 8,
+      "h": 1,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 2,
+        "Q": 1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 8,
+      "h": 1,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 2,
+        "Q": -1,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 8,
+      "h": 1,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 0,
+        "Q": 1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 8,
+      "h": 1,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 0,
+        "Q": -1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 8,
+      "h": 1,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -2,
+        "Q": 1,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 8,
+      "h": 1,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -2,
+        "Q": -1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 9,
+      "h": 1,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 9,
+      "h": 1,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 9,
+      "h": 1,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 10,
+      "h": 1,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 1,
+        "Q": 1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 10,
+      "h": 1,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 1,
+        "Q": -1,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 10,
+      "h": 1,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -1,
+        "Q": 1,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 10,
+      "h": 1,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -1,
+        "Q": -1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 11,
+      "h": 1,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 11,
+      "h": 1,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 12,
+      "h": 1,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 0,
+        "Q": 1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 12,
+      "h": 1,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 0,
+        "Q": -1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": []
+    },
+    {
+      "old_allocation_index_zero_based": 13,
+      "h": 1,
+      "v": 10,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 6,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 14,
+      "h": 2,
+      "v": 6,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 3,
+        "Q": -2,
+        "L": 5
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 14,
+      "h": 2,
+      "v": 6,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 14,
+      "h": 2,
+      "v": 6,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": -1,
+        "Q": 2,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 14,
+      "h": 2,
+      "v": 6,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 1,
+        "Q": -2,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 14,
+      "h": 2,
+      "v": 6,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 14,
+      "h": 2,
+      "v": 6,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 1,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -3,
+        "Q": 2,
+        "L": -5
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 15,
+      "h": 2,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 3,
+        "Q": -1,
+        "L": 4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 15,
+      "h": 2,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 1,
+        "Q": 1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 15,
+      "h": 2,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 1,
+        "Q": -1,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 15,
+      "h": 2,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -1,
+        "Q": 1,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 15,
+      "h": 2,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -1,
+        "Q": -1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 15,
+      "h": 2,
+      "v": 7,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 2,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -3,
+        "Q": 1,
+        "L": -4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 4,
+        "Q": -2,
+        "L": 6
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 0,
+        "Q": 2,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 2,
+        "Q": -2,
+        "L": 4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -2,
+        "Q": 2,
+        "L": -4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": 0,
+        "Q": -2,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 16,
+      "h": 2,
+      "v": 7,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 2,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -4,
+        "Q": 2,
+        "L": -6
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 17,
+      "h": 2,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 3,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 3,
+        "Q": 0,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 17,
+      "h": 2,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 3,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 17,
+      "h": 2,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 3,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 17,
+      "h": 2,
+      "v": 8,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 0,
+        "r": 3,
+        "s": 5
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -3,
+        "Q": 0,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 4,
+        "Q": -1,
+        "L": 5
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 2,
+        "Q": 1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 2,
+        "Q": -1,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 0,
+        "Q": 1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 0,
+        "Q": -1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -2,
+        "Q": 1,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -2,
+        "Q": -1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 18,
+      "h": 2,
+      "v": 8,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 3,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -4,
+        "Q": 1,
+        "L": -5
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 3,
+        "Q": 0,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 1,
+        "Q": 2,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 3,
+        "Q": -2,
+        "L": 5
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": -1,
+        "Q": 2,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 1,
+        "Q": -2,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -3,
+        "Q": 2,
+        "L": -5
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -1,
+        "Q": -2,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 19,
+      "h": 2,
+      "v": 8,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 3,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -3,
+        "Q": 0,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 20,
+      "h": 2,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 4,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -4,
+        "S": 4,
+        "Q": 0,
+        "L": 4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 20,
+      "h": 2,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 4,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 20,
+      "h": 2,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 4,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 20,
+      "h": 2,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 4,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 20,
+      "h": 2,
+      "v": 9,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 1,
+        "r": 4,
+        "s": 4
+      },
+      "signed_sum": {
+        "R": 4,
+        "S": -4,
+        "Q": 0,
+        "L": -4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -4,
+        "S": 3,
+        "Q": 1,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 3,
+        "Q": -1,
+        "L": 4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 1,
+        "Q": 1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 1,
+        "Q": -1,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -1,
+        "Q": 1,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -1,
+        "Q": -1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -3,
+        "Q": 1,
+        "L": -4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 21,
+      "h": 2,
+      "v": 9,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 4,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 4,
+        "S": -3,
+        "Q": -1,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -4,
+        "S": 2,
+        "Q": 2,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 0,
+        "Q": 2,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 2,
+        "Q": -2,
+        "L": 4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -2,
+        "Q": 2,
+        "L": -4
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": 0,
+        "Q": -2,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 22,
+      "h": 2,
+      "v": 9,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 4,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 4,
+        "S": -2,
+        "Q": -2,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 23,
+      "h": 2,
+      "v": 10,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 5,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 3,
+        "Q": 0,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 23,
+      "h": 2,
+      "v": 10,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 5,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 23,
+      "h": 2,
+      "v": 10,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 5,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 23,
+      "h": 2,
+      "v": 10,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 2,
+        "r": 5,
+        "s": 3
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -3,
+        "Q": 0,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 24,
+      "h": 2,
+      "v": 10,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 2,
+        "Q": 1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 24,
+      "h": 2,
+      "v": 10,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 2,
+        "Q": -1,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 24,
+      "h": 2,
+      "v": 10,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 0,
+        "Q": 1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 24,
+      "h": 2,
+      "v": 10,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 0,
+        "Q": -1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 24,
+      "h": 2,
+      "v": 10,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -2,
+        "Q": 1,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 24,
+      "h": 2,
+      "v": 10,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 5,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -2,
+        "Q": -1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 25,
+      "h": 2,
+      "v": 10,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -3,
+        "S": 1,
+        "Q": 2,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 25,
+      "h": 2,
+      "v": 10,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 25,
+      "h": 2,
+      "v": 10,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": -1,
+        "Q": 2,
+        "L": -3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 25,
+      "h": 2,
+      "v": 10,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 1,
+        "Q": -2,
+        "L": 3
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 25,
+      "h": 2,
+      "v": 10,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 25,
+      "h": 2,
+      "v": 10,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 5,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 3,
+        "S": -1,
+        "Q": -2,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 26,
+      "h": 2,
+      "v": 11,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 6,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 2,
+        "Q": 0,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 26,
+      "h": 2,
+      "v": 11,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 6,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 26,
+      "h": 2,
+      "v": 11,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 3,
+        "r": 6,
+        "s": 2
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -2,
+        "Q": 0,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 27,
+      "h": 2,
+      "v": 11,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 6,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 1,
+        "Q": 1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 27,
+      "h": 2,
+      "v": 11,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 6,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 1,
+        "Q": -1,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 27,
+      "h": 2,
+      "v": 11,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 6,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": -1,
+        "Q": 1,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 27,
+      "h": 2,
+      "v": 11,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 6,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": -1,
+        "Q": -1,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 28,
+      "h": 2,
+      "v": 11,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 5,
+        "r": 6,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": -2,
+        "S": 0,
+        "Q": 2,
+        "L": -2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 28,
+      "h": 2,
+      "v": 11,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 5,
+        "r": 6,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": 0,
+        "S": 0,
+        "Q": 0,
+        "L": 0
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 28,
+      "h": 2,
+      "v": 11,
+      "q": 2,
+      "low_magnitude_count": {
+        "p": 5,
+        "r": 6,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": 2,
+        "S": 0,
+        "Q": -2,
+        "L": 2
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 29,
+      "h": 2,
+      "v": 12,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 7,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 1,
+        "Q": 0,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 29,
+      "h": 2,
+      "v": 12,
+      "q": 0,
+      "low_magnitude_count": {
+        "p": 4,
+        "r": 7,
+        "s": 1
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": -1,
+        "Q": 0,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          -4,
+          0
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 30,
+      "h": 2,
+      "v": 12,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 5,
+        "r": 7,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": -1,
+        "S": 0,
+        "Q": 1,
+        "L": -1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    },
+    {
+      "old_allocation_index_zero_based": 30,
+      "h": 2,
+      "v": 12,
+      "q": 1,
+      "low_magnitude_count": {
+        "p": 5,
+        "r": 7,
+        "s": 0
+      },
+      "signed_sum": {
+        "R": 1,
+        "S": 0,
+        "Q": -1,
+        "L": 1
+      },
+      "heavy_coordinate": [
+        [
+          5,
+          -4,
+          0
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "allowed_t": [
+        1,
+        2
+      ]
+    }
+  ],
+  "surviving_magnitude_allocation_count": 22,
+  "surviving_signed_sum_count": 108,
+  "branch": {
+    "1": {
+      "magnitude_allocation_count": 22,
+      "signed_sum_count": 108,
+      "source_count_profile_count": 12,
+      "heavy_type_count": {
+        "1": 13,
+        "2": 95
+      }
+    },
+    "2": {
+      "magnitude_allocation_count": 17,
+      "signed_sum_count": 80,
+      "source_count_profile_count": 7,
+      "heavy_type_count": {
+        "2": 80
+      }
+    }
+  },
+  "t_zero_branch_excluded": true,
+  "remaining_common_neighbor_count": [
+    1,
+    2
+  ],
+  "integer_spectrum_excluded": false,
+  "finite_profile_complete": true,
+  "external_mathematical_dependencies": [
+    "The original rank-one class and its positive weight vector",
+    "Two heavy vertices are nonadjacent and have 0<=t<=3",
+    "The integral top projection has delta=15 and only heavy sources 5 or 8",
+    "The 31 magnitude allocations and 138 aggregate signed sums cover every realization",
+    "The previously proved complete t=3 exclusion"
+  ],
+  "limitation": "Only the two-heavy principal blocks of the four spectral Gram matrices are tested. Their positive semidefiniteness and inherited aggregate counts do not establish graph or spectral realization. No remaining ordinary adjacency rows are enumerated.",
+  "elapsed_cpu_seconds": 0.011935000000000001
+}
