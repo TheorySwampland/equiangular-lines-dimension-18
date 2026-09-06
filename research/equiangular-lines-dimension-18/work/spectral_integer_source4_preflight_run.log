@@ -1,0 +1,26 @@
+Source 4 / B26 exact verification execution record
+
+Authorization: root approved the complete source-4 schema and frozen scripts before execution.
+Producer script SHA-256: 047213cdf16cc94b07bc22efd10d6e28fd38e11bb8567976698bd8632374fe11
+Independent checker SHA-256: 28d67996d187cc0bdd698b423a45fa1f51ca8fe5707bf08eeb58a82c5e9cab42
+Each process: RLIMIT_CPU hard limit 1 second; absolute process_time work guard 0.75 second.
+One producer execution and one independent checker execution; no failed attempt or rerun.
+
+Command:
+UV_CACHE_DIR=/private/tmp/lacia-uv-cache uv run --no-project python research/equiangular-lines-dimension-18/work/spectral_integer_source4_preflight.py
+Exit code: 0
+Standard output:
+{"source_id": 4, "parent_excluded": true, "cumulative_cpu_after_output": 0.204788}
+Result SHA-256: 99035b4ec303674df6f795d5b007c1b0ef700a7187813fd8538ba051444d6802
+
+Command:
+UV_CACHE_DIR=/private/tmp/lacia-uv-cache uv run --no-project python research/equiangular-lines-dimension-18/work/spectral_integer_source4_preflight_audit.py
+Exit code: 0
+Standard output:
+{"source_id": 4, "audit": "pass", "cumulative_cpu_after_output": 0.179163}
+
+The recorded CPU times are cumulative process times measured after the JSON file was written and before the final standard-output status line.
+Both processes also passed their work guard after writing that status line.
+Combined recorded CPU: 0.383951 seconds.
+The uv parent process, earlier metadata-only reads, and external hashing commands are outside these two mathematical process measurements.
+No old LP, classification, deletion enumeration, kernel/eigenvalue calculation, or configuration search was run.

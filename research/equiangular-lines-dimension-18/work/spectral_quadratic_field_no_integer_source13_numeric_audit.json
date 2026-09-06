@@ -1,0 +1,773 @@
+{
+  "affine_dimension": 2,
+  "affine_origin": [
+    "-10",
+    "13",
+    "23",
+    "15",
+    "18",
+    "0",
+    "0"
+  ],
+  "all_four_prescribed_regimes_excluded": true,
+  "artifact_sha256": {
+    "spectral_quadratic_field_no_integer_source13.json": "82f22da4d7cda62e732161aafa2d5c23f7958f8e93f7718c42b8095c43b00a24",
+    "spectral_quadratic_field_no_integer_source13.py": "7c5d7875b2e6e2d50cae16ec8b511558b87eed55fc679ee043952d26aaeea952"
+  },
+  "audit": "pass",
+  "audit_complete": true,
+  "auditor_sha256": "2df6186223ae3f9f39649e8f3f25b95c9099d94b1b7d9f8e14e7795f50db0cf7",
+  "augmented_rank": 5,
+  "budget_whole_process_cpu_seconds": 2.0,
+  "coefficient_rank": 5,
+  "complete_incoming_coverage_verified": true,
+  "count_vector_enumeration_run": false,
+  "f_direction": [
+    "1",
+    "1",
+    "-2",
+    "-1",
+    "0",
+    "1",
+    "0"
+  ],
+  "failure": null,
+  "full_count_matrix_shape": [
+    7,
+    7
+  ],
+  "g2_scalar_audit": {
+    "all_ones_upper": "-6/7",
+    "pair_cross": "-16/13",
+    "pair_sum_negative_norm": "4/13",
+    "q_norm_squared": "32/91",
+    "residual_diagonal": "18/7",
+    "residual_off_upper": "-10/7"
+  },
+  "g3_scalar_audit": {
+    "V_rank_upper_bound": 8,
+    "k_cases": [
+      {
+        "cross": [
+          "2/13",
+          "2/13",
+          "2/13"
+        ],
+        "k": 0,
+        "projection_coefficient": [
+          "1/8",
+          "1/8",
+          "1/8"
+        ],
+        "projection_inner_product_with_p": "3/52",
+        "projection_norm_squared": "3/52",
+        "required_residual_product": "1/4",
+        "residual_norm_squared": "9/4"
+      },
+      {
+        "cross": [
+          "-24/13",
+          "2/13",
+          "2/13"
+        ],
+        "k": 1,
+        "projection_coefficient": [
+          "-3/4",
+          "-1/4",
+          "-1/4"
+        ],
+        "projection_inner_product_with_p": "-5/26",
+        "projection_norm_squared": "17/13",
+        "required_residual_product": "1/2",
+        "residual_norm_squared": "1"
+      },
+      {
+        "cross": [
+          "-24/13",
+          "-24/13",
+          "2/13"
+        ],
+        "k": 2,
+        "projection_coefficient": [
+          "-9/8",
+          "-9/8",
+          "-5/8"
+        ],
+        "projection_inner_product_with_p": "-23/52",
+        "projection_norm_squared": "211/52",
+        "required_residual_product": "3/4",
+        "residual_norm_squared": "-7/4"
+      },
+      {
+        "cross": [
+          "-24/13",
+          "-24/13",
+          "-24/13"
+        ],
+        "k": 3,
+        "projection_coefficient": [
+          "-3/2",
+          "-3/2",
+          "-3/2"
+        ],
+        "projection_inner_product_with_p": "-9/13",
+        "projection_norm_squared": "108/13",
+        "required_residual_product": "1",
+        "residual_norm_squared": "-6"
+      }
+    ],
+    "nullity_upper_bound": 6,
+    "p_norm_squared": "3/52",
+    "rank_lower_bound": 12,
+    "type13_V_offdiagonal": [
+      "0",
+      "-2"
+    ],
+    "type13_count": 18,
+    "type13_residual_norm_squared": "1/4"
+  },
+  "g4_scalar_audit": {
+    "maximum_cross_sum": "8/13",
+    "norm_gap": "2",
+    "p_sum_norm_squared": "16/13",
+    "required_cross_sum": "8/13",
+    "type13_norm_squared": "4/13",
+    "type19_actual_norm_squared": "30/13",
+    "type19_forced_norm_squared": "4/13"
+  },
+  "g_direction": [
+    "2",
+    "3",
+    "-3",
+    "-3",
+    "0",
+    "0",
+    "1"
+  ],
+  "geometric_theorem_in_frozen_hand_audit": "Perron-Frobenius singular-component nullity bound; no graph construction",
+  "graph_construction_or_enumeration_run": false,
+  "independent_count_method": "Cramer replacement determinants on prescribed rows 0,3,4,5,6 and columns 0..4; full seven-row substitution",
+  "independent_count_minor_determinant": "68",
+  "independent_field_method": "two-by-two multiplication matrices and companion-matrix polynomial evaluation",
+  "independent_fixed_Gram_method": "adjugate inverses and positive leading principal minors for g=2,3,4",
+  "independent_fixed_gram_data": {
+    "2": {
+      "gram": [
+        [
+          "40/13",
+          "-12/13"
+        ],
+        [
+          "-12/13",
+          "40/13"
+        ]
+      ],
+      "inverse": [
+        [
+          "5/14",
+          "3/28"
+        ],
+        [
+          "3/28",
+          "5/14"
+        ]
+      ],
+      "leading_principal_minor": [
+        "40/13",
+        "112/13"
+      ],
+      "ones_norm_squared": "56/13",
+      "type11_projection_coefficient": [
+        "-2/7",
+        "-2/7"
+      ],
+      "type11_projection_norm_squared": "32/91",
+      "type13_projection_coefficient": [
+        "1/14",
+        "1/14"
+      ],
+      "type13_projection_norm_squared": "2/91"
+    },
+    "3": {
+      "gram": [
+        [
+          "40/13",
+          "-12/13",
+          "-12/13"
+        ],
+        [
+          "-12/13",
+          "40/13",
+          "-12/13"
+        ],
+        [
+          "-12/13",
+          "-12/13",
+          "40/13"
+        ]
+      ],
+      "inverse": [
+        [
+          "7/16",
+          "3/16",
+          "3/16"
+        ],
+        [
+          "3/16",
+          "7/16",
+          "3/16"
+        ],
+        [
+          "3/16",
+          "3/16",
+          "7/16"
+        ]
+      ],
+      "leading_principal_minor": [
+        "40/13",
+        "112/13",
+        "256/13"
+      ],
+      "ones_norm_squared": "48/13",
+      "type11_projection_coefficient": [
+        "-1/2",
+        "-1/2",
+        "-1/2"
+      ],
+      "type11_projection_norm_squared": "12/13",
+      "type13_projection_coefficient": [
+        "1/8",
+        "1/8",
+        "1/8"
+      ],
+      "type13_projection_norm_squared": "3/52"
+    },
+    "4": {
+      "gram": [
+        [
+          "40/13",
+          "-12/13",
+          "-12/13",
+          "-12/13"
+        ],
+        [
+          "-12/13",
+          "40/13",
+          "-12/13",
+          "-12/13"
+        ],
+        [
+          "-12/13",
+          "-12/13",
+          "40/13",
+          "-12/13"
+        ],
+        [
+          "-12/13",
+          "-12/13",
+          "-12/13",
+          "40/13"
+        ]
+      ],
+      "inverse": [
+        [
+          "1",
+          "3/4",
+          "3/4",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1",
+          "3/4",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "3/4",
+          "1",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "3/4",
+          "3/4",
+          "1"
+        ]
+      ],
+      "leading_principal_minor": [
+        "40/13",
+        "112/13",
+        "256/13",
+        "256/13"
+      ],
+      "ones_norm_squared": "16/13",
+      "type11_projection_coefficient": [
+        "-2",
+        "-2",
+        "-2",
+        "-2"
+      ],
+      "type11_projection_norm_squared": "64/13",
+      "type13_projection_coefficient": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "type13_projection_norm_squared": "4/13"
+    }
+  },
+  "input_count": 41,
+  "input_sha256": {
+    "spectral_deletion_resume_record/103665266f9b903697a53a980869ab760a2761b0caa4b1e619409816d2fa8677.json": "ced308d4e3f45b9f7e7e7cb6a6a245f5c5b9a8e4def5d0ad0e00b6a792420123",
+    "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json": "5f4340cc0ab273f34e2e76f895d979de99f2425cf4c3d8a3924675f910bb1af5",
+    "spectral_deletion_resume_record/2189805234164641a8a94b203602a6ae765294bf5e35f10e890343d1616768f3.json": "31c9be06c23114be685b1db2e27390c14bc500e828d8b99f750eddc8b9cbaecc",
+    "spectral_deletion_resume_record/25d87a1bdb010844a8e3787776f209d12d02524807057b5ef1f28acee23401d5.json": "62c5231fd5661479b88ea4899848879a171beab02cd84db7d379ec3c7ed5cd05",
+    "spectral_deletion_resume_record/39c6af307a61afbe69d28da7f6f790f78f60798dae6ce146f1c8731ca5d32369.json": "6ba3ffa5409b103adbd17135a52f6fa059b0295fdd09c0d0de27bad6f284a65a",
+    "spectral_deletion_resume_record/3d67c92f328f90494af78fbb357a01ba260dae6e06a17934156431c44f4b4c63.json": "da6d7f35919d5a23f48033102e8d89e34acaab0171467f7911592aa6e1614166",
+    "spectral_deletion_resume_record/8c23e845eb18d10bfe2a9d0d1b52e76d89d1ae114aaece07542c052be262c1a3.json": "8a85a010e02a130130fc6772b56e9b6122990c2d2a10c8db1edda5c9a7a74d74",
+    "spectral_deletion_resume_record/c043c4e615e9bc96ec66b5089c61e0e615d045cdc2646cb5117fd2ae0a07195d.json": "4b97a189eaf0c94d7e43f0823eaad089d8af0d84429ba74aae5c803febc9f9b1",
+    "spectral_deletion_resume_record/c3472fc4d57aa3e11fc787a82e0450986c1804e91bad4e985983d393e2d34b45.json": "ad944d0d9e850753b3b099bba8cf1f51bd7d8f4b72e0e792473cae0b9edd3d31",
+    "spectral_deletion_resume_record/e4bcd85fdfe2396a2d3d853ed55081a422dad962f5bed38aa263245692838e57.json": "e1c2e4e0018b3303a63f4e3bfa420108c0ec4aa494ed31561c2acf0a71de1f28",
+    "spectral_deletion_resume_record/ed64c53c3549d57a29c5fed09eb0e232c2af97a224633a6203002c2d0a11551c.json": "9ac444d17e1b7a4108b533dabb58b146061f1ed0fccaba2e666e9ff16731ca48",
+    "spectral_deletion_resume_record/fe8aff9db86721ab9ea258812f3ef7731e2d4b895d802617de5ea220491429fb.json": "ef85a8fe3a6ee7180bcdd6f484c9dc75a2aa73edd9c6fbf162c9c9ff342ebf90",
+    "spectral_exclusion_summary_frame_extension.json": "76e9e1079373d5d6e14219e0bcc02f9767920d3ceb5fedefa0ce09f64f137c12",
+    "spectral_exclusion_summary_frame_extension_audit.json": "5bee537c724d645036be2c9064010d54752a01be45b6222ba2a17217e653c60b",
+    "spectral_low_rank_projection_screen_record/source-1105.json": "e73c437660f028ba800b53fd0d2dca2da3428b5796498b7079542b87228bacad",
+    "spectral_low_rank_projection_screen_record/source-1190.json": "fd02624c534acd31ffbca0ccd84cccf4a11f8fe1697caebb0591765bc6bb9d0a",
+    "spectral_low_rank_projection_screen_record/source-12.json": "e5e42232fde1fa6b70e18279c7d63e3b209da690ae55cbd6babf23d857b2b28f",
+    "spectral_low_rank_projection_screen_record/source-13.json": "d001ef14a2a25a18cb50174494df61e44b37ff8b932455a5ced7febd9fda0cd6",
+    "spectral_low_rank_projection_screen_record/source-16.json": "43a7b060ca0c16ef4a18aa51103ba0e34ba951fb9f9a60043c4c90abb449d507",
+    "spectral_low_rank_projection_screen_record/source-19.json": "4fddebe7eaaeda10598789cb7c84c758fcecfceb2e436f52d4d91111a0a56599",
+    "spectral_low_rank_projection_screen_record/source-25.json": "ccccd03b0bbbc723f6924d4af475360bd092e60def6a5eb69d522f2d230e2efd",
+    "spectral_low_rank_projection_screen_record/source-259.json": "6a3fbb6e25733528071d5bf6986870765410d6646d9be84b82f3ef49ec1d797a",
+    "spectral_low_rank_projection_screen_record/source-27.json": "086daaafd70c651165069195b5d07b121bf06ef27b288dcf972439d6263dce8c",
+    "spectral_low_rank_projection_screen_record/source-334.json": "7719d2808d14b86fa7b83d5e1f396b23d9a2dd28d10833aca0247025b72199e8",
+    "spectral_low_rank_projection_screen_record/source-891.json": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+    "spectral_low_rank_projection_screen_record/source-968.json": "538f97fcef49e1ff1e32783498408ba80c7a46a9a2bad1473183e1619c2ffac8",
+    "spectral_projection_support.json": "a691767e018b9bc7111f5538b73b8b0cd883ccd01ae84853b6780a1e813d3b64",
+    "spectral_projection_support_audit.json": "030c5697a5e6ed76a736e41150059b24fbcb2845e995229f58526b47509fcf7b",
+    "spectral_quadratic_field.py": "1d7bc916c8f0a4e2f9ed8a6a0a017e969abe2c02ef9fd144adce9379974a462b",
+    "spectral_quadratic_field_audit.json": "9f4465bbdd6f21a3b14cc1ca485846180f8d5aebbb49e8ecd79f6cf6d2ef4158",
+    "spectral_quadratic_field_audit.py": "a09c9285bfe5e4c80c3b2a9b265361a144e18eaed133ca7308304391f47a78ca",
+    "spectral_quadratic_field_frame.json": "a4ebd099284b8c711ff8c1a39360dfb738f5ee9f4a5a41b366cd9968469f61c0",
+    "spectral_quadratic_field_frame.py": "d6d6d8c717d4277b404b7ea5c76403595bc680f0c5627d16e1e11aa073181d01",
+    "spectral_quadratic_field_no_integer_source13.json": "82f22da4d7cda62e732161aafa2d5c23f7958f8e93f7718c42b8095c43b00a24",
+    "spectral_quadratic_field_no_integer_source13.py": "7c5d7875b2e6e2d50cae16ec8b511558b87eed55fc679ee043952d26aaeea952",
+    "spectral_quadratic_field_no_integer_source13_theory_audit.md": "a507f35961e02469a8858b8b6a17a0e7dfc39df8326efbaf1044137636864193",
+    "spectral_quadratic_field_profile.json": "8b9d54ec4ce517de4e17906bd9e2e545db8510792d2c68fc6da64ed094743ce4",
+    "spectral_quadratic_field_profile.py": "776cb4c6daa9b6bf7f3a59c773d1fb360b612b8ce210045bb82ea684079a6554",
+    "spectral_resultant_squareclass_profile.json": "23c7f2e6e20dc08bc0f379e725eec74b364dfef287b6798252252979626d76ff",
+    "spectral_resultant_squareclass_profile_audit.json": "6849ac7fd8edaa4ef09ebc785a50592ce1e0fbf09714ca74f8cd53961c8711d9",
+    "upper_spectrum.py": "b8575a3cdfb3ca2dd29057fe928b4c78cfd12265f7c648f57d42c8214dae03c4"
+  },
+  "integer_or_polynomial_factorization_run": false,
+  "linear_programs_run": false,
+  "minimal_derivative_at_rational_eigenvalue": {
+    "11": "-512",
+    "13": "-288",
+    "9": "2912"
+  },
+  "new_square_decisions_run": false,
+  "other_parent_arithmetic_run": false,
+  "parent_excluded": true,
+  "peak_rss_bytes": 56885248,
+  "prescribed_count_minor_column": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "prescribed_count_minor_row": [
+    0,
+    3,
+    4,
+    5,
+    6
+  ],
+  "prescribed_count_regime": [
+    {
+      "count_by_allowed_index": [
+        "0",
+        "25",
+        "5",
+        "3",
+        "18",
+        "6",
+        "2"
+      ],
+      "f": 6,
+      "g": 2
+    },
+    {
+      "count_by_allowed_index": [
+        "0",
+        "26",
+        "6",
+        "2",
+        "18",
+        "4",
+        "3"
+      ],
+      "f": 4,
+      "g": 3
+    },
+    {
+      "count_by_allowed_index": [
+        "0",
+        "27",
+        "7",
+        "1",
+        "18",
+        "2",
+        "4"
+      ],
+      "f": 2,
+      "g": 4
+    },
+    {
+      "count_by_allowed_index": [
+        "1",
+        "28",
+        "5",
+        "0",
+        "18",
+        "3",
+        "4"
+      ],
+      "f": 3,
+      "g": 4
+    }
+  ],
+  "producer_or_helper_or_old_auditor_imported": false,
+  "saved_square_identity_verification_only": true,
+  "scope": "Independent exact source13 whole-parent audit of one complete B22 leaf and all seven original columns",
+  "sign_assignment_search_run": false,
+  "source_id": 13,
+  "standard_library_only": true,
+  "theory_audit_sha256": "a507f35961e02469a8858b8b6a17a0e7dfc39df8326efbaf1044137636864193",
+  "unknown_projector_matrix_constructed": false,
+  "unordered_type_kernel": [
+    {
+      "deletion_index": [
+        1,
+        1
+      ],
+      "weighted_quadratic_projector": "49/13"
+    },
+    {
+      "deletion_index": [
+        1,
+        2
+      ],
+      "weighted_quadratic_projector": "11/13"
+    },
+    {
+      "deletion_index": [
+        1,
+        7
+      ],
+      "weighted_quadratic_projector": "-27/13"
+    },
+    {
+      "deletion_index": [
+        1,
+        11
+      ],
+      "weighted_quadratic_projector": "33/13"
+    },
+    {
+      "deletion_index": [
+        1,
+        13
+      ],
+      "weighted_quadratic_projector": "-5/13"
+    },
+    {
+      "deletion_index": [
+        1,
+        19
+      ],
+      "weighted_quadratic_projector": "-5/13"
+    },
+    {
+      "deletion_index": [
+        1,
+        27
+      ],
+      "weighted_quadratic_projector": "17/13"
+    },
+    {
+      "deletion_index": [
+        2,
+        2
+      ],
+      "weighted_quadratic_projector": "3/13"
+    },
+    {
+      "deletion_index": [
+        2,
+        7
+      ],
+      "weighted_quadratic_projector": "-5/13"
+    },
+    {
+      "deletion_index": [
+        2,
+        11
+      ],
+      "weighted_quadratic_projector": "9/13"
+    },
+    {
+      "deletion_index": [
+        2,
+        13
+      ],
+      "weighted_quadratic_projector": "1/13"
+    },
+    {
+      "deletion_index": [
+        2,
+        19
+      ],
+      "weighted_quadratic_projector": "1/13"
+    },
+    {
+      "deletion_index": [
+        2,
+        27
+      ],
+      "weighted_quadratic_projector": "7/13"
+    },
+    {
+      "deletion_index": [
+        7,
+        7
+      ],
+      "weighted_quadratic_projector": "17/13"
+    },
+    {
+      "deletion_index": [
+        7,
+        11
+      ],
+      "weighted_quadratic_projector": "-15/13"
+    },
+    {
+      "deletion_index": [
+        7,
+        13
+      ],
+      "weighted_quadratic_projector": "7/13"
+    },
+    {
+      "deletion_index": [
+        7,
+        19
+      ],
+      "weighted_quadratic_projector": "7/13"
+    },
+    {
+      "deletion_index": [
+        7,
+        27
+      ],
+      "weighted_quadratic_projector": "-3/13"
+    },
+    {
+      "deletion_index": [
+        11,
+        11
+      ],
+      "weighted_quadratic_projector": "27/13"
+    },
+    {
+      "deletion_index": [
+        11,
+        13
+      ],
+      "weighted_quadratic_projector": "3/13"
+    },
+    {
+      "deletion_index": [
+        11,
+        19
+      ],
+      "weighted_quadratic_projector": "3/13"
+    },
+    {
+      "deletion_index": [
+        11,
+        27
+      ],
+      "weighted_quadratic_projector": "21/13"
+    },
+    {
+      "deletion_index": [
+        13,
+        13
+      ],
+      "weighted_quadratic_projector": "9/13"
+    },
+    {
+      "deletion_index": [
+        13,
+        19
+      ],
+      "weighted_quadratic_projector": "9/13"
+    },
+    {
+      "deletion_index": [
+        13,
+        27
+      ],
+      "weighted_quadratic_projector": "11/13"
+    },
+    {
+      "deletion_index": [
+        19,
+        19
+      ],
+      "weighted_quadratic_projector": "9/13"
+    },
+    {
+      "deletion_index": [
+        19,
+        27
+      ],
+      "weighted_quadratic_projector": "11/13"
+    },
+    {
+      "deletion_index": [
+        27,
+        27
+      ],
+      "weighted_quadratic_projector": "25/13"
+    }
+  ],
+  "verified_beta_square_identity_count": 7,
+  "verified_incoming_map_union_count": 35,
+  "verified_leaf_identity": [
+    {
+      "allowed_deletion_index": [
+        1,
+        2,
+        7,
+        11,
+        13,
+        19,
+        27
+      ],
+      "configuration_status": "rationally feasible",
+      "field_class_index_by_factor": [
+        0
+      ],
+      "inherited_projection_identity": {
+        "family": "rank_two",
+        "inherited_branch_index": 0,
+        "projection_joint_class_index": 3,
+        "source_file": "spectral_low_rank_projection_screen_record/source-13.json",
+        "source_sha256": "d001ef14a2a25a18cb50174494df61e44b37ff8b932455a5ced7febd9fda0cd6",
+        "support_case_index": 1
+      },
+      "joint_leaf_index": 0
+    }
+  ],
+  "verified_producer_certificate_field_count": 43,
+  "verified_producer_input_count": 39,
+  "verified_producer_input_sha256": {
+    "spectral_deletion_resume_record/103665266f9b903697a53a980869ab760a2761b0caa4b1e619409816d2fa8677.json": "ced308d4e3f45b9f7e7e7cb6a6a245f5c5b9a8e4def5d0ad0e00b6a792420123",
+    "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json": "5f4340cc0ab273f34e2e76f895d979de99f2425cf4c3d8a3924675f910bb1af5",
+    "spectral_deletion_resume_record/2189805234164641a8a94b203602a6ae765294bf5e35f10e890343d1616768f3.json": "31c9be06c23114be685b1db2e27390c14bc500e828d8b99f750eddc8b9cbaecc",
+    "spectral_deletion_resume_record/25d87a1bdb010844a8e3787776f209d12d02524807057b5ef1f28acee23401d5.json": "62c5231fd5661479b88ea4899848879a171beab02cd84db7d379ec3c7ed5cd05",
+    "spectral_deletion_resume_record/39c6af307a61afbe69d28da7f6f790f78f60798dae6ce146f1c8731ca5d32369.json": "6ba3ffa5409b103adbd17135a52f6fa059b0295fdd09c0d0de27bad6f284a65a",
+    "spectral_deletion_resume_record/3d67c92f328f90494af78fbb357a01ba260dae6e06a17934156431c44f4b4c63.json": "da6d7f35919d5a23f48033102e8d89e34acaab0171467f7911592aa6e1614166",
+    "spectral_deletion_resume_record/8c23e845eb18d10bfe2a9d0d1b52e76d89d1ae114aaece07542c052be262c1a3.json": "8a85a010e02a130130fc6772b56e9b6122990c2d2a10c8db1edda5c9a7a74d74",
+    "spectral_deletion_resume_record/c043c4e615e9bc96ec66b5089c61e0e615d045cdc2646cb5117fd2ae0a07195d.json": "4b97a189eaf0c94d7e43f0823eaad089d8af0d84429ba74aae5c803febc9f9b1",
+    "spectral_deletion_resume_record/c3472fc4d57aa3e11fc787a82e0450986c1804e91bad4e985983d393e2d34b45.json": "ad944d0d9e850753b3b099bba8cf1f51bd7d8f4b72e0e792473cae0b9edd3d31",
+    "spectral_deletion_resume_record/e4bcd85fdfe2396a2d3d853ed55081a422dad962f5bed38aa263245692838e57.json": "e1c2e4e0018b3303a63f4e3bfa420108c0ec4aa494ed31561c2acf0a71de1f28",
+    "spectral_deletion_resume_record/ed64c53c3549d57a29c5fed09eb0e232c2af97a224633a6203002c2d0a11551c.json": "9ac444d17e1b7a4108b533dabb58b146061f1ed0fccaba2e666e9ff16731ca48",
+    "spectral_deletion_resume_record/fe8aff9db86721ab9ea258812f3ef7731e2d4b895d802617de5ea220491429fb.json": "ef85a8fe3a6ee7180bcdd6f484c9dc75a2aa73edd9c6fbf162c9c9ff342ebf90",
+    "spectral_exclusion_summary_frame_extension.json": "76e9e1079373d5d6e14219e0bcc02f9767920d3ceb5fedefa0ce09f64f137c12",
+    "spectral_exclusion_summary_frame_extension_audit.json": "5bee537c724d645036be2c9064010d54752a01be45b6222ba2a17217e653c60b",
+    "spectral_low_rank_projection_screen_record/source-1105.json": "e73c437660f028ba800b53fd0d2dca2da3428b5796498b7079542b87228bacad",
+    "spectral_low_rank_projection_screen_record/source-1190.json": "fd02624c534acd31ffbca0ccd84cccf4a11f8fe1697caebb0591765bc6bb9d0a",
+    "spectral_low_rank_projection_screen_record/source-12.json": "e5e42232fde1fa6b70e18279c7d63e3b209da690ae55cbd6babf23d857b2b28f",
+    "spectral_low_rank_projection_screen_record/source-13.json": "d001ef14a2a25a18cb50174494df61e44b37ff8b932455a5ced7febd9fda0cd6",
+    "spectral_low_rank_projection_screen_record/source-16.json": "43a7b060ca0c16ef4a18aa51103ba0e34ba951fb9f9a60043c4c90abb449d507",
+    "spectral_low_rank_projection_screen_record/source-19.json": "4fddebe7eaaeda10598789cb7c84c758fcecfceb2e436f52d4d91111a0a56599",
+    "spectral_low_rank_projection_screen_record/source-25.json": "ccccd03b0bbbc723f6924d4af475360bd092e60def6a5eb69d522f2d230e2efd",
+    "spectral_low_rank_projection_screen_record/source-259.json": "6a3fbb6e25733528071d5bf6986870765410d6646d9be84b82f3ef49ec1d797a",
+    "spectral_low_rank_projection_screen_record/source-27.json": "086daaafd70c651165069195b5d07b121bf06ef27b288dcf972439d6263dce8c",
+    "spectral_low_rank_projection_screen_record/source-334.json": "7719d2808d14b86fa7b83d5e1f396b23d9a2dd28d10833aca0247025b72199e8",
+    "spectral_low_rank_projection_screen_record/source-891.json": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+    "spectral_low_rank_projection_screen_record/source-968.json": "538f97fcef49e1ff1e32783498408ba80c7a46a9a2bad1473183e1619c2ffac8",
+    "spectral_projection_support.json": "a691767e018b9bc7111f5538b73b8b0cd883ccd01ae84853b6780a1e813d3b64",
+    "spectral_projection_support_audit.json": "030c5697a5e6ed76a736e41150059b24fbcb2845e995229f58526b47509fcf7b",
+    "spectral_quadratic_field.py": "1d7bc916c8f0a4e2f9ed8a6a0a017e969abe2c02ef9fd144adce9379974a462b",
+    "spectral_quadratic_field_audit.json": "9f4465bbdd6f21a3b14cc1ca485846180f8d5aebbb49e8ecd79f6cf6d2ef4158",
+    "spectral_quadratic_field_audit.py": "a09c9285bfe5e4c80c3b2a9b265361a144e18eaed133ca7308304391f47a78ca",
+    "spectral_quadratic_field_frame.json": "a4ebd099284b8c711ff8c1a39360dfb738f5ee9f4a5a41b366cd9968469f61c0",
+    "spectral_quadratic_field_frame.py": "d6d6d8c717d4277b404b7ea5c76403595bc680f0c5627d16e1e11aa073181d01",
+    "spectral_quadratic_field_no_integer_source13_theory_audit.md": "a507f35961e02469a8858b8b6a17a0e7dfc39df8326efbaf1044137636864193",
+    "spectral_quadratic_field_profile.json": "8b9d54ec4ce517de4e17906bd9e2e545db8510792d2c68fc6da64ed094743ce4",
+    "spectral_quadratic_field_profile.py": "776cb4c6daa9b6bf7f3a59c773d1fb360b612b8ce210045bb82ea684079a6554",
+    "spectral_resultant_squareclass_profile.json": "23c7f2e6e20dc08bc0f379e725eec74b364dfef287b6798252252979626d76ff",
+    "spectral_resultant_squareclass_profile_audit.json": "6849ac7fd8edaa4ef09ebc785a50592ce1e0fbf09714ca74f8cd53961c8711d9",
+    "upper_spectrum.py": "b8575a3cdfb3ca2dd29057fe928b4c78cfd12265f7c648f57d42c8214dae03c4"
+  },
+  "verified_weighted_unordered_kernel_count_including_diagonal": 28,
+  "weighted_basis_matrix": [
+    [
+      "49/13",
+      "11/13"
+    ],
+    [
+      "11/13",
+      "3/13"
+    ]
+  ],
+  "weighted_rational_projector_diagonal_by_eigenvalue": {
+    "11": [
+      "0",
+      "2",
+      "0",
+      "2",
+      "4",
+      "0",
+      "0"
+    ],
+    "13": [
+      "0",
+      "2",
+      "2",
+      "0",
+      "0",
+      "2",
+      "0"
+    ],
+    "9": [
+      "16/13",
+      "10/13",
+      "22/13",
+      "12/13",
+      "4/13",
+      "30/13",
+      "40/13"
+    ]
+  },
+  "weighted_trace_matrix": [
+    [
+      "49/13",
+      "610/13"
+    ],
+    [
+      "610/13",
+      "7596/13"
+    ]
+  ],
+  "whole_process_cpu_seconds_including_import_before_output": 0.076875,
+  "working_cpu_deadline_seconds_including_import": 1.5
+}

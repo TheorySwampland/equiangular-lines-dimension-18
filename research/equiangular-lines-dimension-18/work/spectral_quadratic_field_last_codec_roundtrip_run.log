@@ -1,0 +1,33 @@
+{
+  "scope": "One metadata-only lossless JSON stream-shard roundtrip and corruption-rejection check",
+  "complete": true,
+  "failure": null,
+  "metadata_only": true,
+  "new_square_decisions_run": false,
+  "linear_programs_run": false,
+  "mathematical_certificate_replay_run": false,
+  "codec_file": "spectral_quadratic_field_last_codec.py",
+  "codec_sha256": "e571ecc4f2bdf58ee0fceed100e722d78d127c5322320753688cf196831a5374",
+  "budget_whole_process_cpu_seconds": 3,
+  "working_cpu_deadline_seconds_including_import": 2.5,
+  "active_case": null,
+  "rejection_check": [
+    "ordered_part_identity",
+    "basename_path_boundary",
+    "compressed_digest",
+    "uncompressed_digest",
+    "physical_compressed_length",
+    "whole_parent_digest_at_iterator_exhaustion",
+    "whole_parent_length",
+    "uncompressed_chunk_limit",
+    "strict_compressed_part_limit",
+    "bounded_decompression_rejects_excess_output",
+    "decoded_source_identity",
+    "exclusive_write_refuses_existing_part"
+  ],
+  "exclusive_failure_progress_checked": true,
+  "no_uncompressed_output_file_created": true,
+  "producer_sha256": "a39b977c2804763b493c94c4f4f8f063a51bfec1bfa4514f781d83f579c5b2d9",
+  "elapsed_cpu_seconds_including_import_before_output": 0.238596
+}
+{"elapsed_cpu_seconds_including_import_and_artifact_output": 0.239027}

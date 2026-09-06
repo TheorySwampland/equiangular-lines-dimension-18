@@ -9,8 +9,8 @@
 * 已用两套独立程序证明所重建的 57 线样本在原 18 维中不可扩展。
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
-* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类筛选剩 9 个；三维谱投影与共同正交关系又排除一个完整谱，通用投影支撑再排除两个，现剩 6 个。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1696 项，现余 22 项，其中 16 项有简单整数根、6 项没有。最新一批以二次域帧、删除计数整性、投影容量和正半定秩矛盾排除七项，并证明另一项必扩张为已经独立排除的 60 阶谱。形式候选尚未证明可实现。
+* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类筛选剩 9 个；三维谱投影与共同正交关系又排除一个完整谱，通用投影支撑再排除两个，最新七点零投影秩矛盾再排除一个，现剩 5 个。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1703 项，现余 15 项，其中 11 项有简单整数根、4 项没有。最新一批完整处理最后四个秩一二次域父谱，再以帧证书、计数整性和投影几何共排除七项。全部适用的 28 个秩一二次域父谱均已分类，形式候选的矩阵实现性仍未解决。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
 * 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
 * 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
@@ -47,7 +47,13 @@
 | [`work/spectral_exclusion_summary_frame_extension.md`](work/spectral_exclusion_summary_frame_extension.md) | 第二十一批联合审计，54 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic.md](work/spectral_exclusion_summary_quadratic.md) | 第二十二批联合审计，50 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic_extension.md](work/spectral_exclusion_summary_quadratic_extension.md) | 第二十三批联合审计，36 项历史存留 |
-| [work/spectral_exclusion_summary_pair_extension.md](work/spectral_exclusion_summary_pair_extension.md) | 当前联合审计，累计排除 1696 项、存留 22 项 |
+| [work/spectral_exclusion_summary_last_quadratic.md](work/spectral_exclusion_summary_last_quadratic.md) | 当前联合审计，累计排除 1703 项、存留 15 项 |
+| [work/spectral_quadratic_field_last_profile.md](work/spectral_quadratic_field_last_profile.md) | 最后四个秩一二次域父谱的完整分类与帧检查，排除 296、586、778 |
+| [work/spectral_integer_source4_preflight.md](work/spectral_integer_source4_preflight.md) | 七个零投影坐标的秩矛盾，排除一般谱 4、整数谱 28 |
+| [work/spectral_quadratic_field_no_integer_source13.md](work/spectral_quadratic_field_no_integer_source13.md) | 四种完整计数情形的投影矛盾，排除 13 |
+| [work/spectral_quadratic_field_pair_support_79_preflight.md](work/spectral_quadratic_field_pair_support_79_preflight.md) | 完整计数与共同符号模四矛盾，排除 79 |
+| [work/spectral_quadratic_field_no_integer_source968_preflight_closure.md](work/spectral_quadratic_field_no_integer_source968_preflight_closure.md) | 人数须为三的倍数却严格介于三和六，排除 968 |
+| [work/spectral_exclusion_summary_pair_extension.md](work/spectral_exclusion_summary_pair_extension.md) | 第二十五批历史联合审计，存留 22 项 |
 | [work/spectral_quadratic_field_tail_profile.md](work/spectral_quadratic_field_tail_profile.md) | 四个二次域父谱的完整平方类与帧审计，排除 282 |
 | [work/spectral_quadratic_field_no_integer_preflight.md](work/spectral_quadratic_field_no_integer_preflight.md) | 无简单整数根的源 12，由必需人数与投影容量矛盾排除 |
 | [work/spectral_quadratic_field_no_integer_preflight_source19.md](work/spectral_quadratic_field_no_integer_preflight_source19.md) | 源 19 的完整计数要求至少四点，同型投影至多容纳两点 |
@@ -62,7 +68,7 @@
 | [work/spectral_number_field_last_high_source256.md](work/spectral_number_field_last_high_source256.md) | 零行禁对与投影容量矛盾，排除最后一个纯高次候选 256 |
 | [work/spectral_number_field_pair_support_146_closure.md](work/spectral_number_field_pair_support_146_closure.md) | 源 146 的十四点正半定秩与逆矩阵正性矛盾，完整排除 |
 | [work/spectral_number_field_pair_support_146_preflight.md](work/spectral_number_field_pair_support_146_preflight.md) | 源 146 的历史局部检查，当时保留三个必要计数 |
-| [work/spectral_quadratic_field_extension_profile.md](work/spectral_quadratic_field_extension_profile.md) | 十五个秩一父谱的二次域分片，完整排除十三个；另十三个尚未分类 |
+| [work/spectral_quadratic_field_extension_profile.md](work/spectral_quadratic_field_extension_profile.md) | 十五个秩一父谱的二次域分片，完整排除十三个；该历史阶段另十三个尚未分类 |
 | [work/spectral_number_field_pair_support_preflight.md](work/spectral_number_field_pair_support_preflight.md) | 投影两点条件将类型容量限制为二，完整排除候选 120 |
 | [work/spectral_number_field_cross_factor.md](work/spectral_number_field_cross_factor.md) | 跨因子正交保留源 120，计数整性仅排除源 146 的一个分支 |
 | [work/spectral_number_field_cross_factor_extension.md](work/spectral_number_field_cross_factor_extension.md) | 源 235 的完整非负计数唯一，跨因子正交条件仍通过 |
@@ -132,7 +138,8 @@
 | [work/local_graph_three_double_k2_short_b.md](work/local_graph_three_double_k2_short_b.md) | 六个秩九标签的短 B 型点均不可出现 |
 | [work/local_graph_three_double_k2_axis_preflight.md](work/local_graph_three_double_k2_axis_preflight.md) | 八个半旋量点与两轴迫使 E7 矛盾，完整排除六标签；其余五标签尚存 |
 | [work/local_graph_three_double_k2_remaining_preflight.md](work/local_graph_three_double_k2_remaining_preflight.md) | 其余五标签的真实根扩张；179 条旧必要计数仍保留 |
-| [work/local_graph_three_double_k2_mm_affine_d7.md](work/local_graph_three_double_k2_mm_affine_d7.md) | 双中型十种辅助图已关闭五种，仍有五图；完整标签尚未排除 |
+| [work/local_graph_three_double_k2_mm_c4_d4.md](work/local_graph_three_double_k2_mm_c4_d4.md) | 双中型十种辅助图已关闭六种，仍有四图；完整标签尚未排除 |
+| [work/local_graph_three_double_k2_mm_affine_d7.md](work/local_graph_three_double_k2_mm_affine_d7.md) | 历史仿射 D7 排除，此阶段累计关闭五图 |
 | [work/spectral_source676_preflight.md](work/spectral_source676_preflight.md) | 谱 676 的两种权重计数、四维偶格判别式及主要投影至多三个位置 |
 | [work/spectral_source676_fiber.md](work/spectral_source676_fiber.md) | 重复投影的正核与框架能量排除权重五分支 |
 | [work/spectral_source676_pair_lattice.md](work/spectral_source676_pair_lattice.md) | 两个主要位置确定完整四维格与剩余删除类型 |
@@ -206,3 +213,7 @@
 同日第二十四批完整处理五个秩一二次域余项，以 626 份完整帧 Farkas 证书及三份有理见证新增排除 673、712；投影零行与容量短证明另排除 129、235、256。谱 676 的重复投影、四维格基与框架能量形成完整解析排除链，最终得到四十四点的十六维秩矛盾。六项新增互不重叠，联合存留降至 30 项；没有简单整数根的九项均含简单二次因子。源 146 与局部双边二计数剩余标签的部分结构加强一并归档，原问题仍未解决。
 
 同日第二十五批新增八项互不重叠的完整排除：12、19、146、164、217、280、282、334，联合存留降至 22 项。新增四个二次域父谱的 1121 叶均有精确帧证书，完整排除 282；其余短证明分别使用人数整性、投影零行与容量、正半定秩和逆矩阵正性。源 334 强迫一个第六十坐标，其扩张谱被此前独立的解析上界链排除，没有循环依赖。局部双中型图另完整排除有限 E8、D8、A8 与仿射 E7、D7，尚有五图和四个共线双高型标签。原问题仍未解决。
+
+同日第二十六批完成最后四个秩一二次域父谱的全部平方类与完整帧检查，2008 叶的证书排除 296、586、778，1042 保留一个分数见证。七点零投影秩界、投影几何与计数整性另排除 4、13、79、968，联合存留降至 15 项。全部 28 个适用秩一二次域父谱均已分类，但剩余形式谱的矩阵实现性仍未解决。
+
+同批的双中型分支进一步排除辅助图 C4+D4：四个实际树点之和补出正交根，随后实际自由根与尾部容量把低型总数限制为二十或二十二，小于必需二十四。尚有四图，双中型三十五条与五个标签合计一百七十九条旧必要计数保持不变。
