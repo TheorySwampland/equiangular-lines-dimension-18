@@ -1,6 +1,6 @@
 # 十八维等角线研究
 
-研究目标与权限以 [`ENTRY.md`](ENTRY.md) 为准：构造 \(\mathbb R^{18}\) 中的 59 条等角线，或证明这样的集合不存在。当前状态为**部分进展，问题尚未解决**。
+研究目标与权限以 [`ENTRY.md`](ENTRY.md) 为准。本单元已证明：**\(\mathbb R^{18}\) 中不存在 59 条等角线**。结合独立重建的 57 线构造，得到 \(57\le N(18)\le58\)。完整证明入口见 [不存在性证明](output/nonexistence.md)；58 条是否存在仍未决定。
 
 ## 当前证据
 
@@ -8,11 +8,14 @@
 * 已自足证明任何 59 线候选的共同角余弦必须为 \(1/5\)，且其 Gram 矩阵秩必须为 18。
 * 已用两套独立程序证明所重建的 57 线样本在原 18 维中不可扩展。
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
-* 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
-* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类、投影支撑与几何条件逐步排除。最新的秩二整数投影格与完整计数证明排除一般源 55，现只剩整数谱 38。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1717 项，现只剩 38。所有非整数谱均已排除，全部适用的 28 个秩一二次域父谱均已分类。源 38 的联合类 0 及联合类 7 的参数分支 \(f=2\) 均已排除；\(f=0\) 的矩阵实现性仍未解决。
+* 已完整独立重建原全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。本次完整 59 线排除进一步把上界降至 58。
+* 一般必要谱条件覆盖整数与非整数谱，完整枚举为 1718 个形式候选；同余、完整普通删除、特征投影及格几何证明现已排除全部 1718 项。逐谱证据及完整范围由 [最终联合审计](work/spectral_exclusion_summary_complete.md) 绑定。
+* 最后源 38 的原联合类 0、7 及全部参数分支均已排除。最后的 \(f=0\) 证明构造七维整数 Gram 矩阵，以实际 B 根的重数界和完整 ADE 对偶分析关闭所有秩与正交余量；主稿及两份独立全文审查均通过。
+
+以下局部图成果保留各自路线的范围；其中未单独关闭的分支已经受上述全局不存在性定理排除，不再是本题的缺口。
+
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
-* 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
+* 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；该局部路线未单独关闭其他分支。
 * 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
 * 双边模式中，高型与中型点总数为三的整个分支已经排除。总数二时，实际根格为 \(D_6\oplus A_3\) 的六个锚点标签也已排除：点数与轴容量迫使二十四个满四面体残量，再由七维 \(E_7\) 对偶范数矛盾闭合。其余五个标签仍未排除。旧整数谱 8 的局部支撑结果现已由一般源 36 的完整排除加强。
 
@@ -21,7 +24,10 @@
 | 文件 | 用途 |
 | --- | --- |
 | [`input/README.md`](input/README.md) | 两份版本锁定输入及来源边界 |
-| [`output/result.md`](output/result.md) | 当前可对外报告的结果与未闭合缺口 |
+| [output/nonexistence.md](output/nonexistence.md) | 59 线不存在性定理、完整证明链与核验入口 |
+| [`output/result.md`](output/result.md) | 最终结论及历史研究成果 |
+| [work/final_exclusion_dependency_audit.md](work/final_exclusion_dependency_audit.md) | 任意线系到完整谱排除的独立依赖审查 |
+| [work/forum-source38-review.md](work/forum-source38-review.md) | 新论坛回复全文归档、另一条完整根格证明及独立评估 |
 | [`output/upper-bound.md`](output/upper-bound.md) | \(N(18)\le59\) 的完整独立证明链 |
 | [`work/independent-spectral.md`](work/independent-spectral.md) | 自足角度归约、谱矩、强制特征值和等价图模型 |
 | [`work/lower-audit.md`](work/lower-audit.md) | 57 线坐标构造、固定格的 57 上界、删线限制 |
@@ -47,11 +53,15 @@
 | [`work/spectral_exclusion_summary_frame_extension.md`](work/spectral_exclusion_summary_frame_extension.md) | 第二十一批联合审计，54 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic.md](work/spectral_exclusion_summary_quadratic.md) | 第二十二批联合审计，50 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic_extension.md](work/spectral_exclusion_summary_quadratic_extension.md) | 第二十三批联合审计，36 项历史存留 |
-| [work/spectral_exclusion_summary_final_integer.md](work/spectral_exclusion_summary_final_integer.md) | 当前联合审计，累计排除 1717 项、仅存整数谱 38 |
+| [work/spectral_exclusion_summary_complete.md](work/spectral_exclusion_summary_complete.md) | 最终联合审计，全部 1718 项排除、无存留谱 |
+| [work/spectral_integer_source38_f0_root_closure.md](work/spectral_integer_source38_f0_root_closure.md) | 最后参数分支的七维整数根格完整排除 |
+| [work/spectral_integer_source38_f0_e_six_hand.md](work/spectral_integer_source38_f0_e_six_hand.md) | 独立旁支：每个十点类必须有六 A、四 E |
+| [work/spectral_exclusion_summary_final_integer.md](work/spectral_exclusion_summary_final_integer.md) | 第二十九批历史审计，排除 1717 项、当时仅存 38 |
 | [work/spectral_integer_source55_rank_two_projection.md](work/spectral_integer_source55_rank_two_projection.md) | 模七与秩二整数投影格给出完整计数矛盾，排除 55 |
 | [work/spectral_integer_source55_branch0_closure.md](work/spectral_integer_source55_branch0_closure.md) | 源 55 联合类 0 的全局同余与实际类型 0 两条独立证明 |
+| [work/spectral_integer_source55_common_sign_hand.md](work/spectral_integer_source55_common_sign_hand.md) | 独立旁支：类型 69、322 的共同符号、方向与容量界 |
 | [work/spectral_integer_source38_f2_hand.md](work/spectral_integer_source38_f2_hand.md) | 源 38 联合类 7 的整个参数分支 \(f=2\) 排除 |
-| [work/spectral_integer_source38_f0_hand.md](work/spectral_integer_source38_f0_hand.md) | 最后 \(f=0\) 分支的整数投影、环消元与三角容量限制 |
+| [work/spectral_integer_source38_f0_hand.md](work/spectral_integer_source38_f0_hand.md) | \(f=0\) 的历史局部路线：整数投影、环消元与三角容量 |
 | [work/spectral_integer_source38_integer11_frame_model.md](work/spectral_integer_source38_integer11_frame_model.md) | 空间 11 的完整整数框架模型，说明这些投影条件本身相容 |
 | [work/spectral_exclusion_summary_integral_projection.md](work/spectral_exclusion_summary_integral_projection.md) | 第二十八批历史联合审计，存留 38、55 两项 |
 | [work/spectral_integer_source3_rank_seven_projection.md](work/spectral_integer_source3_rank_seven_projection.md) | 完整四型的框架界与整数投影模五界矛盾，排除 3 |
@@ -59,8 +69,8 @@
 | [work/spectral_quadratic_field_source23_terminal_closure.md](work/spectral_quadratic_field_source23_terminal_closure.md) | 最后两种计数均违反正交投影容量，排除 23 |
 | [work/spectral_integer_source36_closure.md](work/spectral_integer_source36_closure.md) | 三点与四点核心的投影矛盾，排除 36 |
 | [work/spectral_quadratic_field_no_integer_source891_geometry.md](work/spectral_quadratic_field_no_integer_source891_geometry.md) | 十八型计数与局部判别式迫出的人数下界矛盾，排除 891 |
-| [work/spectral_integer_source38_branch0_hand.md](work/spectral_integer_source38_branch0_hand.md) | 源 38 的联合类 0 排除，联合类 7 仍存留 |
-| [work/spectral_integer_source38_hand.md](work/spectral_integer_source38_hand.md) | 源 38 的完整七型计数及五纤维结构，父谱仍未排除 |
+| [work/spectral_integer_source38_branch0_hand.md](work/spectral_integer_source38_branch0_hand.md) | 源 38 的完整联合类 0 排除 |
+| [work/spectral_integer_source38_hand.md](work/spectral_integer_source38_hand.md) | 源 38 的完整七型计数、五纤维与三参数分支归约 |
 | [work/spectral_integer_source55_hand_extension.md](work/spectral_integer_source55_hand_extension.md) | 源 55 的历史重点容量与较弱条件下的共同正交见证 |
 | [work/spectral_integer_source55_pair_parity_hand.md](work/spectral_integer_source55_pair_parity_hand.md) | 源 55 联合类 2 的类型 322 容量至多二 |
 | [work/spectral_integer_source55_type22_hand.md](work/spectral_integer_source55_type22_hand.md) | 源 55 联合类 0 的类型 22 容量至多十七，排除旧代表计数 |
@@ -249,3 +259,5 @@
 同批的双中型分支进一步排除辅助图 C4+D4：四个实际树点之和补出正交根，随后实际自由根与尾部容量把低型总数限制为二十或二十二，小于必需二十四。尚有四图，双中型三十五条与五个标签合计一百七十九条旧必要计数保持不变。
 
 同日第二十七批以完整计数、实际特征向量、投影容量和根格矩条件排除 24、25、75、80、102、263、1042、1105 八个父谱，联合存留降至七项。每项均经过完整范围核对与独立审查；源 3、23、891 的未闭合加强另行记录。双中型八圈也被完整排除，十种必要图余 C4+A4、C6+A2、2C4，整个标签和一般 59 线问题仍未解决。
+
+第二十八批以整数投影、完整计数和格判别式排除五谱，第二十九批的源 55 秩二格证明又排除一谱。第三十批以源 38 的七维整数根格关闭最后原分支，完整 1718 项全部排除，得到 \(57\le N(18)\le58\)。最终定理、独立依赖审查及逐谱证据已汇合；局部路线的历史存留和必要条件模型保留原始范围。
