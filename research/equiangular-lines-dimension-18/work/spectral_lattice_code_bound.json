@@ -1,0 +1,34 @@
+{
+  "scope": "Rational MacWilliams LP witness only; not a binary code construction",
+  "binary": {
+    "length": 59,
+    "dimension": 41,
+    "minimum_distance_lower_bound": 8,
+    "even": true,
+    "dual_endpoint_weight": 1,
+    "dual_reflection_rule": "B[59-j] = B[j]",
+    "dual_common_denominator": 315,
+    "dual_half_nonzero_numerator": [
+      [19, 50862],
+      [20, 885968],
+      [21, 2097664],
+      [24, 6203538],
+      [25, 3297792],
+      [27, 13117125],
+      [28, 15634416]
+    ],
+    "all_unlisted_dual_weights": 0,
+    "exact_primal_weight_eight": [1909766, 105]
+  },
+  "ternary": {
+    "length": 59,
+    "dimension": 41,
+    "minimum_distance_lower_bound": 7,
+    "proof": "Greedy parity-check columns beginning with the 18 standard basis vectors; avoid combinations of at most five earlier columns",
+    "last_step_forbidden_upper_bound": 153669609,
+    "ambient_vector_count": 387420489
+  },
+  "binary_search_cpu_seconds": 2.204627,
+  "new_exclusion_count": 0,
+  "limitation": "The binary witness has fractional entries. It proves feasibility of the nonnegative MacWilliams distribution LP, not existence of an integer weight enumerator, binary code, or joint lattice realization."
+}

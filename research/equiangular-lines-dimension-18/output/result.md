@@ -18,7 +18,7 @@
 
 7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书先排除 16 个，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。简单特征值的 [`秩一平方类筛选`](../work/spectral_rank_one.md) 再排除其中三个，现剩 9 个，仅通过必要条件。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般必要谱条件的完整枚举。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\) 及两个 Euler 同余；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。上述必要条件已完整枚举，共 **1718 个形式多项式**；全部分块已结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验。覆盖证明与完整数据见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md)。随后已自足证明更强的 [`同根模四条件`](../work/spectral_higher_congruence.md)，即 \(F\equiv(1+2t)h^2\pmod4\)，完整排除 504 项，留下 1214 项。完整列表上的 [`可恢复删除筛选`](../work/spectral_deletion_resume.md) 已完成 925 项、排除 349 项，与这 504 项没有交集。另有 [`秩一平方类`](../work/spectral_rank_one.md) 给出的三个全整数谱排除，以及 [`一般谱推广`](../work/spectral_rank_one_general.md) 给出的十四个含非整数根的谱排除；这 17 项原本都通过普通有理删除计数。因此目前尚余 **848 个未排除谱**：559 项通过普通有理计数且未被上述额外条件排除，289 项尚待删除检查。其中冻结的前 348 项还全部具有 [`精确非负整数删除计数`](../work/spectral_integer_configuration.md)，故一次删除计数整性不能排除它们。所有存留多项式仍未证明可实现。
+8. **一般必要谱条件的完整枚举。** 置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足 \(F\equiv h^2+2tg^2\pmod4\) 及两个 Euler 同余；去除 \(0,\pm1\) 后的因子次数由 [`第二辅助不等式`](../work/spectral_second_factor_bound.md) 限制为至多 11。上述必要条件已完整枚举，共 **1718 个形式多项式**；全部分块已结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验。覆盖证明与完整数据见 [`spectral-general-enumeration.md`](../work/spectral-general-enumeration.md)。随后已自足证明更强的 [`同根模四条件`](../work/spectral_higher_congruence.md)，即 \(F\equiv(1+2t)h^2\pmod4\)，完整排除 504 项，留下 1214 项。完整列表上的 [`可恢复删除筛选`](../work/spectral_deletion_resume.md) 已完成 1124 项、排除 493 项，与这 504 项没有交集。另有 [`秩一平方类`](../work/spectral_rank_one.md) 给出的三个全整数谱排除、[`一般谱推广`](../work/spectral_rank_one_general.md) 的十四项、[`奇根平方类`](../work/spectral_rank_one_odd.md) 的十一项，以及 [`原始向量支撑`](../work/spectral_rank_one_odd_parity.md) 的三项；这 31 项原本都通过普通有理删除计数。[联合来源审计](../work/spectral_exclusion_summary.md) 确认目前尚余 **690 个未排除谱**：600 项通过普通有理计数且未被上述额外条件排除，90 项尚待删除检查。其中冻结的前 348 项还全部具有 [`精确非负整数删除计数`](../work/spectral_integer_configuration.md)，故一次删除计数整性不能排除它们。所有存留多项式仍未证明可实现。
 
 ## 等价的剩余问题
 
@@ -45,13 +45,17 @@
 
 该归约还在候选的仿射格正交补中给出 59 个显式偶格向量，张成完整 18 维，其中至少一个的范数平方属于 \(\{2,4,6,8,10\}\)。满维数来自直接评价 \(q(12)\equiv2\pmod4\)，从而排除 Seidel 特征值 12，见 [`规范矩阵变换`](../work/spectral_matrix_transform.md)；它没有证明根子格满秩。若某个基点有 730 条边，则得到根向量，度数只能为 24、25、26，且度 24 的顶点相互不邻接。原先至多四个的上界已提高为**至多三个**：四顶点分支所给五类残量迫出固定谱因子，独立八次完整枚举经同余筛选后恰有三个谱，全部被精确删除证书排除。完整证明见 [`端点排除`](../work/local_graph_endpoint_spectrum.md)。
 
-恰有三个度 24 顶点时，可构造六个两两正交的根；全部其余顶点按投影分为五个正常类及异常点。根几何与完整的单点框架排除证明异常点只能有 **2 至 4 个**，最初按核心顶点置换剩 13 种重数模式，见 [`三顶点框架条件`](../work/local_graph_three_vertex_frame.md)。后续 [`多异常点框架`](../work/local_graph_three_vertex_multiple_frame.md) 再排除四种，现仅剩 **9 种**：两点、三点、四点模式分别为 3、5、1 种。这些模式尚未全部排除；零至两个度 24 顶点的分支也未解决，且没有证明必有 730 边基点。
+恰有三个度 24 顶点时，可构造六个两两正交的根；全部其余顶点按投影分为五个正常类及异常点。根几何与完整的单点框架排除证明异常点只能有 **2 至 4 个**，最初按核心顶点置换剩 13 种重数模式，见 [`三顶点框架条件`](../work/local_graph_three_vertex_frame.md)。后续 [`多异常点框架`](../work/local_graph_three_vertex_multiple_frame.md) 先排除四种；随后 [`八点核心投影`](../work/local_graph_four_cycle_projection.md) 完整分类 17 种投影，将唯一四点四圈模式归约为九维中的 47 个向量，再以精确迹不等式排除。因此异常点只能有 **2 或 3 个**，现剩 **8 种**：两点 3 种、三点 5 种。这些模式尚未全部排除；零至两个度 24 顶点的分支也未解决，且没有证明必有 730 边基点。
 
 规范向量生成格 \(A\) 在上述偶格 \(N\) 中的指数也已确定为奇数 \([N:A]=|q(12)|/2\)，其中原完整列表有 79 项的指数为 1。指定二阶判别陪集的最小平方范数为 \(5/2\)，至少有 118 个最短向量。证明及与整数关系格的判别式公式见 [`规范格指数`](../work/spectral-lattice-index.md)；这些条件暂未带来新增谱排除。
 
 进一步令 \(E\) 是 59 顶点负号图 switching 类中的唯一全偶度代表，\(Q\) 为上述 59 个规范向量的 Gram 矩阵。已证 \(\operatorname{rank}_{\mathbb F_2}E\le16\)，且对任意符号向量 \(\varepsilon\)，都有 \(\varepsilon^{\mathsf T}Q\varepsilon\ge6\) 及 \(\varepsilon^{\mathsf T}Q\varepsilon\equiv2\pmod4\)。证明与适用边界见 [`全局格条件`](../work/local_graph_global.md)；尚未将这些条件转化为覆盖全部谱的排除。
 
 上述度类约束已经用于完整的整数度计数与最大基点平方和筛选，见 [`度数矩检查`](../work/spectral_degree_moment.md)。在冻结的 594 个父谱、243701 个删点类型中，只禁用了 20 个已有四顶点端点类型；399 个原有理可行父谱仍各有精确有理可行分支，没有新增父谱排除。另已证明 [`Euler 模八恢复恒等式`](../work/spectral_mod8.md)，但所检验的基本恢复条件自动成立；全部 1214 个同根模四候选均通过。
+
+最大可切换负团的大小也可限制为 4、5 或 6。[四负团证明](../work/pillar_four_bound.md) 排除大小至多三的情形；在四负团分支，四个单负柱合计 14 至 38 条，三个双负柱合计 17 至 41 条。五负团分支中，小柱总数为 1 至 5、只有九种必要分布；[完整框架及模三检查](../work/pillar_five_frame.md) 证明每个大柱至多 13 条。两个分支整体均未排除。
+
+[关系格的剩余码](../work/spectral_lattice_code.md) 严格给出长度 59、维数 41 的二元偶码和三元码；重量四或五码字会分别迫使三个或五个正交根。整个正交偶格无根时，两个码的重量六支撑一致且对应负六团。若还没有负六团，则二元偶码距离至少为八、三元码距离至少为七；[码界检查](../work/spectral_lattice_code_bound.md) 给出二元非负 MacWilliams 分布的精确有理可行见证，并证明三元参数可由真实线性码实现，因此没有新增排除，亦未构造原格。[整数本征向量行条件](../work/spectral_rank_one_graph.md) 完整处理两个小谱的十五个整数删除计数组，排除其中三个配置，仍未排除父谱。
 
 ## 证据边界
 

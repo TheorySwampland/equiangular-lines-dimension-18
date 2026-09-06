@@ -10,10 +10,10 @@
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
 * 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经简单特征值的秩一平方类筛选剩 9 个。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举，共 1718 个形式候选；更强同根模四条件新增排除 504 项，删除筛选完成 925 项并排除另外 349 项，秩一平方类再排除 17 项，合计尚余 848 项未排除。形式候选尚未证明可实现。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举，共 1718 个形式候选；更强同根模四条件排除 504 项，删除筛选完成 1124 项并排除另外 493 项，秩一条件再排除 31 项，合计尚余 690 项未排除。形式候选尚未证明可实现。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
 * 已完整排除 730 边图中恰有四个度 24 顶点的条件分支。因此 730 边时度 24 顶点至多三个；其他分支仍待处理。
-* 三个度 24 顶点的分支已构造六个正交根，并将异常点限制为 2 至 4 个、共 9 种重数模式。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
+* 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈后，将异常点限制为 2 或 3 个、共 8 种重数模式。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
 
 ## 入口
 
@@ -35,7 +35,8 @@
 | [`work/spectral_second_factor_bound.md`](work/spectral_second_factor_bound.md) | 第二辅助不等式将一般剩余因子次数降至 11 |
 | [`work/spectral-general-deletion.md`](work/spectral-general-deletion.md) | 对固定早期快照的有界删除筛选及精确证书 |
 | [`work/spectral-general-enumeration.md`](work/spectral-general-enumeration.md) | 一般必要谱条件的完整 1718 项枚举与复验命令 |
-| [`work/spectral_deletion_resume.md`](work/spectral_deletion_resume.md) | 完整源上的可恢复删除筛选、349 份排除证书及来源迁移审计 |
+| [`work/spectral_deletion_resume.md`](work/spectral_deletion_resume.md) | 完整源上的可恢复删除筛选、493 份排除证书及来源迁移审计 |
+| [`work/spectral_exclusion_summary.md`](work/spectral_exclusion_summary.md) | 排除集合的系数匹配、冻结来源及 690 项联合存留审计 |
 | [`work/spectral_higher_congruence.md`](work/spectral_higher_congruence.md) | 同根模四定理与 504 个新增谱排除 |
 | [`work/spectral_integer_configuration.md`](work/spectral_integer_configuration.md) | 348 个非负整数删除配置的精确见证 |
 | [`work/spectral_configuration_fast.md`](work/spectral_configuration_fast.md) | 浮点提议、精确验收及自动回退的配置求解器 |
@@ -43,6 +44,8 @@
 | [`work/spectral_mod8.md`](work/spectral_mod8.md) | Euler 模八恢复恒等式及形式提升的局限 |
 | [`work/spectral_rank_one.md`](work/spectral_rank_one.md) | 秩一投影的联合平方类筛选与三个整数谱排除 |
 | [`work/spectral_rank_one_general.md`](work/spectral_rank_one_general.md) | 推广到含非整数根的谱，另排除十四项 |
+| [`work/spectral_rank_one_odd.md`](work/spectral_rank_one_odd.md) | 137 个奇根谱的完整平方类检查，另排除十一项 |
+| [`work/spectral_rank_one_odd_parity.md`](work/spectral_rank_one_odd_parity.md) | 原始奇根本征向量的偶支撑条件，再排除三项 |
 | [`work/spectral-lattice-index.md`](work/spectral-lattice-index.md) | 规范格的奇指数、判别式关系与指定陪集条件 |
 | [`work/continuation.md`](work/continuation.md) | 继续研究时的已证结论、剩余障碍及恢复入口 |
 | [`work/pillar-route.md`](work/pillar-route.md) | 负团柱数限制及仿射格无范数 1 向量 |
@@ -56,6 +59,12 @@
 | [`work/local_graph_three_vertex_frame.md`](work/local_graph_three_vertex_frame.md) | 三个度 24 顶点分支的六根、异常点与初始 13 种必要模式 |
 | [`work/local_graph_three_vertex_multiple_frame.md`](work/local_graph_three_vertex_multiple_frame.md) | 多异常点框架的四项新排除及剩余九模式 |
 | [`work/local_graph_pair_lattice.md`](work/local_graph_pair_lattice.md) | 280 个两顶点局部格、联合禁型与度类计数界 |
+| [`work/local_graph_four_cycle_projection.md`](work/local_graph_four_cycle_projection.md) | 八点核心的完整投影与四圈分支的严格排除 |
+| [`work/pillar_four_bound.md`](work/pillar_four_bound.md) | 59 条迫使负团至少四；四负团下单柱总数 14 至 38 |
+| [`work/pillar_five_frame.md`](work/pillar_five_frame.md) | 五负团下每个大柱至多十三条的完整证明 |
+| [`work/spectral_lattice_code.md`](work/spectral_lattice_code.md) | 整数关系的二元、三元码与短码字根证书 |
+| [`work/spectral_lattice_code_bound.md`](work/spectral_lattice_code_bound.md) | 无根且无负六团的码界检查，无新增排除 |
+| [`work/spectral_rank_one_graph.md`](work/spectral_rank_one_graph.md) | 两个整数谱的完整权重计数与行条件，暂无新增父谱排除 |
 | [`work/spectral_local_deletion.md`](work/spectral_local_deletion.md) | 已有删除列表中局部边数与整数格筛选的冗余机制 |
 
 ## 批次
@@ -85,5 +94,7 @@
 同日第十二批将同根同余跳过、认证区间枚举及精确验收的快速配置求解接入删除续算。旧 594 份记录逐字保留，尚需删除检查为 620 项；跳过的 504 项单独标为同余排除。完整度计数及最大基点平方和检查没有新增父谱排除；Euler 模八恢复条件也没有新增排除，二者的证明、证书与适用边界均已归档。
 
 同日第十三批使用已审加速器续算 300 秒，新增完成 331 项、取得 154 份普通删除排除证书；累计 925 项完成，尚有 289 项适用谱待枚举。简单特征值的整数秩一投影另给出三个全整数谱与十四个含非整数根的谱排除，使整数谱由 12 个降至 9 个；合并后 848 项形式谱仍未排除。
+
+同日第十四批再完成 199 项普通删除检查、新增 144 份排除证书，累计 1124 项完成，剩余 90 项。奇根平方类与原始向量支撑条件另排除十四谱；联合审计按完整系数及冻结证书来源核对，确认总共排除 1028 项、尚余 690 项。结构方向严格排除三顶点局部图的四圈异常分支，并归档四负团、五负团的加强界，以及关系码和本征向量行条件的准确适用边界。
 
 所有计算在本地进行。未联网搜索研究文献；AI Forum 的使用遵循 Owner 明确授予的例外及论坛规则。研究文件只在本单元内新增或更新，不修改仓库的权限或人类评价文件。

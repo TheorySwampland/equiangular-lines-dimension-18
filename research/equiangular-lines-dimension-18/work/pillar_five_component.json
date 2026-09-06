@@ -1,0 +1,178 @@
+{
+  "D_affine_sign_pattern": {
+    "10": {
+      "affine_compatible_pattern_count": 168,
+      "coordinate_norm_numerator_modulo_three": {
+        "0": 168
+      },
+      "projection_norm_square_at_most_four": {
+        "10/3": 8,
+        "11/3": 32,
+        "2": 6,
+        "4": 4,
+        "4/3": 1,
+        "7/3": 16,
+        "8/3": 12
+      },
+      "projection_norm_square_equal_four_count": 4,
+      "simple_root_sign_pattern_count": 1024
+    },
+    "13": {
+      "affine_compatible_pattern_count": 975,
+      "coordinate_norm_numerator_modulo_three": {
+        "2": 975
+      },
+      "projection_norm_square_at_most_four": {
+        "16/9": 1,
+        "22/9": 8,
+        "28/9": 24,
+        "34/9": 32,
+        "53/18": 32
+      },
+      "projection_norm_square_equal_four_count": 0,
+      "simple_root_sign_pattern_count": 8192
+    },
+    "4": {
+      "affine_compatible_pattern_count": 7,
+      "coordinate_norm_numerator_modulo_three": {
+        "2": 7
+      },
+      "projection_norm_square_at_most_four": {
+        "10/9": 6,
+        "4/9": 1
+      },
+      "projection_norm_square_equal_four_count": 0,
+      "simple_root_sign_pattern_count": 16
+    },
+    "7": {
+      "affine_compatible_pattern_count": 31,
+      "coordinate_norm_numerator_modulo_three": {
+        "1": 31
+      },
+      "projection_norm_square_at_most_four": {
+        "14/9": 4,
+        "20/9": 4,
+        "31/18": 8,
+        "32/9": 2,
+        "55/18": 8,
+        "8/9": 1
+      },
+      "projection_norm_square_equal_four_count": 0,
+      "simple_root_sign_pattern_count": 128
+    }
+  },
+  "limitation": "This certificate checks the component and projection claims proved in the sibling Markdown; it is not a nonexistence certificate for the full 59-point branch.",
+  "low_order_connected_component_census": {
+    "4": {
+      "cycle_height_divisible_by_three": false,
+      "cycle_kernel_height": 4,
+      "labelled_tree_count": 16,
+      "singular_tree": [],
+      "status": {
+        "positive_definite": 16
+      }
+    },
+    "5": {
+      "cycle_height_divisible_by_three": false,
+      "cycle_kernel_height": 5,
+      "labelled_tree_count": 125,
+      "singular_tree": [
+        {
+          "degree_sequence": [
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "kernel_height": 6,
+          "labelled_count": 5
+        }
+      ],
+      "status": {
+        "positive_definite": 120,
+        "singular_psd": 5
+      }
+    },
+    "6": {
+      "cycle_height_divisible_by_three": true,
+      "cycle_kernel_height": 6,
+      "labelled_tree_count": 1296,
+      "singular_tree": [
+        {
+          "degree_sequence": [
+            3,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "kernel_height": 8,
+          "labelled_count": 90
+        }
+      ],
+      "status": {
+        "not_psd": 126,
+        "positive_definite": 1080,
+        "singular_psd": 90
+      }
+    }
+  },
+  "projection": {
+    "A1_norm_square": [
+      "1/9",
+      "4/9"
+    ],
+    "C6": {
+      "11/9": 6,
+      "20/9": 6,
+      "8/9": 3
+    },
+    "Dtilde4": {
+      "10/9": 6,
+      "4/9": 1
+    },
+    "three_Dtilde4_plus_A1_norm_square": [
+      "13/9",
+      "16/9",
+      "19/9",
+      "22/9",
+      "25/9",
+      "28/9",
+      "31/9",
+      "34/9"
+    ],
+    "three_Dtilde4_rational_product_class": [
+      [
+        0,
+        3
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "three_Dtilde4_remaining_norm_square_by_t": [
+      "8/3",
+      "2",
+      "4/3",
+      "2/3"
+    ],
+    "two_Dtilde4_plus_C6_norm_square": [
+      "16/9",
+      "19/9",
+      "22/9",
+      "25/9",
+      "28/9",
+      "31/9",
+      "34/9",
+      "40/9"
+    ]
+  },
+  "scope": "Exact auxiliary checks for 59 vectors of norm square 5, pairwise inner product +/-1, dimension at most 18, maximum switching-negative clique size 5.",
+  "single_process_cpu_seconds": 0.101204,
+  "verification": "passed"
+}

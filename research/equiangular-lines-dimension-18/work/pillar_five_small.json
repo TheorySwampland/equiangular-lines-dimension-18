@@ -1,0 +1,758 @@
+{
+  "status": "exact checks passed; partial K=5 necessary conditions",
+  "assumption": [
+    "59 lines in dimension at most 18, angle 1/5",
+    "maximum switching negative clique K=5",
+    "affine lattice has no norm-one vector",
+    "already established N(18)<=59 for s>=1"
+  ],
+  "small_total_range": [
+    1,
+    5
+  ],
+  "positive_small_partition_before_unit_exclusion": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "allowed_positive_small_partition": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "identity_check": {
+    "distribution": [
+      {
+        "count": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 7
+      },
+      {
+        "count": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 8
+      },
+      {
+        "count": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 8
+      },
+      {
+        "count": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 9
+      },
+      {
+        "count": [
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 9
+      },
+      {
+        "count": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 8
+      },
+      {
+        "count": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "affine_small_model_rank": 10
+      },
+      {
+        "count": [
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        "affine_small_model_rank": 10
+      },
+      {
+        "count": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "affine_small_model_rank": 10
+      }
+    ],
+    "formal_large_pairing_case_count": 980
+  },
+  "unit_certificate": {
+    "two_doubled_pillar_unit_basis": [
+      "r",
+      "y0",
+      "y1",
+      "y2",
+      "y3",
+      "y4",
+      "b0",
+      "b1",
+      "b2",
+      "b3"
+    ],
+    "two_doubled_pillar_unit_coefficient": [
+      4,
+      -2,
+      -2,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unit_norm_squared": 1,
+    "all_small_positive_unit_identity_checked": true
+  },
+  "switch_check": {
+    "normalized_sign_case_count": 130,
+    "new_small_count": "m'_a=m_a; m'_b=# {x in large {a,b}: (z,x)_original=-1}"
+  },
+  "s4_equality_check": [
+    {
+      "count": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "t2_big_upper_bound": 4,
+      "equality_big_pillar_multiset": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "equality_root_sum": "sum(d)=sum(b)"
+    },
+    {
+      "count": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "t2_big_upper_bound": 3,
+      "equality_big_pillar_multiset": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "equality_root_sum": "sum(d)=sum(b)"
+    }
+  ],
+  "local_211_countermodel": {
+    "scope": "local nine-line model only; no 59-line extension is asserted",
+    "affine_gram": [
+      [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "affine_rank": 10,
+    "affine_positive_pivot": [
+      "2",
+      "5/2",
+      "12/5",
+      "9/4",
+      "2",
+      "3/2",
+      "4/3",
+      "1",
+      "1",
+      "5/9"
+    ],
+    "original_gram": [
+      [
+        5,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        5,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        5,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        5,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        5,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5
+      ]
+    ],
+    "original_rank": 9,
+    "minimum_norm_squared": 2,
+    "M": [
+      [
+        3,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        4,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        4,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        5,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        5
+      ]
+    ],
+    "M_inverse_diagonal": [
+      "4",
+      "13/5",
+      "13/5",
+      "11/6",
+      "11/6"
+    ],
+    "parity_residue_case_count": 1024,
+    "unit_reduction_candidate": [
+      {
+        "a": [
+          -2,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "quadratic_value": 13
+      },
+      {
+        "a": [
+          -2,
+          0,
+          0,
+          1,
+          0
+        ],
+        "quadratic_value": 21
+      },
+      {
+        "a": [
+          -2,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "quadratic_value": 13
+      },
+      {
+        "a": [
+          -2,
+          0,
+          0,
+          0,
+          1
+        ],
+        "quadratic_value": 21
+      },
+      {
+        "a": [
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "quadratic_value": 5
+      },
+      {
+        "a": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "quadratic_value": 5
+      },
+      {
+        "a": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "quadratic_value": 5
+      },
+      {
+        "a": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "quadratic_value": 5
+      },
+      {
+        "a": [
+          2,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "quadratic_value": 21
+      },
+      {
+        "a": [
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        "quadratic_value": 13
+      },
+      {
+        "a": [
+          2,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "quadratic_value": 21
+      },
+      {
+        "a": [
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        "quadratic_value": 13
+      }
+    ],
+    "switching_negative_clique_count_by_size": {
+      "1": 9,
+      "2": 36,
+      "3": 44,
+      "4": 21,
+      "5": 5,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0
+    },
+    "maximum_switching_negative_clique": 5
+  },
+  "source_sha256": {
+    "pillar_five_small.py": "d5fd96731cada7d3f3372a285f0969274795d6ca46e722f06234372d5d661789",
+    "pillar_five_small.md": "30518e889dbdf99b61752ec106b4124c74562bdb4d06675dd7cc17df517ad475"
+  },
+  "elapsed_seconds": 0.010231874999590218
+}
