@@ -1,0 +1,107 @@
+{
+  "audit": "pass",
+  "source_sha256": "7acc6544af32e2a43e254e68158b80d58053e80d496c7e5e461b6c19b998069e",
+  "witness_sha256": "84c4a12d1f822e9f9ebb89a2f54479de531545bd53ec2102c4b33455ae2071e9",
+  "audit_source_sha256": "10b18795f245770f8706a5ea510165135ed573bf78678e441e85e005e2c810eb",
+  "protected_input_sha256": {
+    "upper_integer_spectrum.json": "7f8998917fdaa755c7c401e60ac80e87b5b640609b7fcf7cd0313027746404d5",
+    "spectral_rank_one.json": "52fd633d224993a05f651bb711cf25483e8abbcbc9564b9d8cb354ad6376e53a",
+    "spectral_rank_one_graph_general.json": "8bc3be3d69171874b4ce4bef81ce604a50b4357d22544c0e8c7c704b1049dfc3",
+    "spectral_rank_one_core_bound.json": "d2f036b320f6824ca2c46d48270ed1ed720e71162509f1aa0880e453590725d0"
+  },
+  "protected_input_unchanged": true,
+  "method": "Independent class-difference coordinates and feasible interval enumeration; no producer imports or solver",
+  "coverage": "All 1858 source weight counts; independent complete sets equal all 33972 saved integer configurations, with every original polynomial coordinate checked",
+  "pair_method": "Individual-copy complete bounded subset sums, independently of producer binary blocks",
+  "common_mod4_method": "Exhaustive dual annihilator test over the eight binary functionals",
+  "weight_count": 1858,
+  "integer_configuration_count": 33972,
+  "checked_free_box_cardinality": 636052,
+  "group": [
+    {
+      "joint_class_index": 0,
+      "weight_count": 1334,
+      "independent_integer_configuration_count": 19975,
+      "checked_free_box_cardinality": 86020,
+      "status_count": {
+        "3": 10097,
+        "5": 9878
+      },
+      "retained_weight_count": 651,
+      "weight_count_without_integer_configuration": 0,
+      "necessary_condition_failure_count": {
+        "q22_plus_q59_odd": 10048,
+        "different_parity_support_zero": 0,
+        "different_parity_support_not_divisible_by_4": 10048
+      },
+      "class_difference_rank": 3,
+      "audit": "pass"
+    },
+    {
+      "joint_class_index": 2,
+      "weight_count": 524,
+      "independent_integer_configuration_count": 13997,
+      "checked_free_box_cardinality": 550032,
+      "status_count": {
+        "0": 5643,
+        "5": 8354
+      },
+      "retained_weight_count": 281,
+      "weight_count_without_integer_configuration": 0,
+      "necessary_condition_failure_count": {
+        "q322_greater_than_4": 5643
+      },
+      "class_difference_rank": 2,
+      "audit": "pass"
+    }
+  ],
+  "signed_witness": [
+    {
+      "joint_class_index": 0,
+      "gram": [
+        [
+          1995,
+          0,
+          0
+        ],
+        [
+          0,
+          126,
+          0
+        ],
+        [
+          0,
+          0,
+          30
+        ]
+      ],
+      "q322_four_point_core_balance_checked": false,
+      "audit": "pass"
+    },
+    {
+      "joint_class_index": 2,
+      "gram": [
+        [
+          1995,
+          0,
+          0
+        ],
+        [
+          0,
+          504,
+          0
+        ],
+        [
+          0,
+          0,
+          40
+        ]
+      ],
+      "q322_four_point_core_balance_checked": true,
+      "audit": "pass"
+    }
+  ],
+  "parent_spectrum_excluded": false,
+  "limitation": "The two witnesses certify simultaneous integer orthogonality only, not a Seidel matrix; other retained configurations have only the stated necessary sign tests",
+  "elapsed_cpu_seconds": 1.5393690000000002
+}

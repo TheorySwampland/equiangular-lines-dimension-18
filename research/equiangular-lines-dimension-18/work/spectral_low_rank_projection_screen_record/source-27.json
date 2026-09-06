@@ -1,0 +1,1289 @@
+{
+  "format": 1,
+  "complete": true,
+  "source_id": 27,
+  "input_sha256": {
+    "spectral_low_rank_projection_profile.json": "1905126dfad6e37d012d7349149366f788407c2abaaf22a1c104b9fd64549c93",
+    "spectral_low_rank_projection_example_audit.json": "b38fdea41072e68f7fd234b1102ddf1e09b33aa0f5bcc92c37af774728f3246b",
+    "spectral_low_rank_projection_example.json": "cdddf00e44c7db9ba400a9e85b8488654d12bde97dd36b5e3b96c8fd664e60bc",
+    "spectral_low_rank_projection_example.py": "8f7db4d750c366ddbca5a4556d7bd451d48ca9587ad9aa1466f43c1388f88479",
+    "spectral_low_rank_projection_profile.py": "2e05722eb693cb854661d70e36609eaf399d04454445f91bc74700cb198faa10",
+    "spectral_deletion_resume.json": "77ad87bd6809693f91f754a3a455770f83249b7af32d629fcb116ba0edb26c08",
+    "spectral_deletion_resume_audit.json": "19ca5c36ca395a6cbac05497c84d02b6ddd23a6cc5c32917d831bf60ef654797",
+    "spectral_general_enum.json": "6dbe5caf043b16e2a71732d5bc16512c5dc18a5d4267b6e12238c482e248918e",
+    "upper_spectrum.py": "b8575a3cdfb3ca2dd29057fe928b4c78cfd12265f7c648f57d42c8214dae03c4",
+    "spectral_low_rank_projection_screen.py": "8d4ae7bd90af5e884d6c3e574bcb017e8b70e464a9a09c8a262f201f9d6e6e08"
+  },
+  "candidate": {
+    "source_id": 27,
+    "complete": true,
+    "distinct_eigenvalue_count": 5,
+    "minimal_polynomial_descending": [
+      1,
+      -44,
+      628,
+      -2330,
+      -14885,
+      92950
+    ],
+    "deletion_deck_size": 111,
+    "rank_two_projection": [
+      {
+        "quadratic_descending": [
+          1,
+          -25,
+          130
+        ],
+        "factor_multiplicity": 1,
+        "projection_rank": 2,
+        "denominator_N": 174720,
+        "integer_projector_polynomial_descending": [
+          -43,
+          1827,
+          -20179,
+          -7515,
+          722150
+        ],
+        "projector_polynomial_mod_two_at_zero_one": [
+          0,
+          0
+        ],
+        "N_prime_factorization": [
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "A_coefficient_functional_descending": [
+          35712,
+          20736,
+          768,
+          3264,
+          -688
+        ],
+        "B_coefficient_functional_descending": [
+          748800,
+          299520,
+          49920,
+          37440,
+          -1040
+        ],
+        "diagonal": [
+          {
+            "deletion_index": 0,
+            "A": 1568,
+            "B": 14560,
+            "C": 39137280,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 195,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 1,
+            "A": 880,
+            "B": 13520,
+            "C": 13977600,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 546,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 2,
+            "A": 7584,
+            "B": 56160,
+            "C": 16773120,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 455,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 3,
+            "A": 6896,
+            "B": 55120,
+            "C": 282347520,
+            "cofactor_after_removing_N_primes": 101,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 4,
+            "A": 6208,
+            "B": 54080,
+            "C": 458465280,
+            "cofactor_after_removing_N_primes": 41,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 5,
+            "A": 5520,
+            "B": 53040,
+            "C": 545126400,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 14,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 6,
+            "A": 4832,
+            "B": 52000,
+            "C": 542330880,
+            "cofactor_after_removing_N_primes": 97,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 7,
+            "A": 4144,
+            "B": 50960,
+            "C": 450078720,
+            "cofactor_after_removing_N_primes": 23,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 8,
+            "A": 3456,
+            "B": 49920,
+            "C": 268369920,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 455,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 9,
+            "A": 12912,
+            "B": 96720,
+            "C": 192890880,
+            "cofactor_after_removing_N_primes": 23,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 10,
+            "A": 12224,
+            "B": 95680,
+            "C": 659742720,
+            "cofactor_after_removing_N_primes": 59,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 11,
+            "A": 11536,
+            "B": 94640,
+            "C": 1037137920,
+            "cofactor_after_removing_N_primes": 53,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 12,
+            "A": 10848,
+            "B": 93600,
+            "C": 1325076480,
+            "cofactor_after_removing_N_primes": 79,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 13,
+            "A": 10160,
+            "B": 92560,
+            "C": 1523558400,
+            "cofactor_after_removing_N_primes": 109,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 14,
+            "A": 9472,
+            "B": 91520,
+            "C": 1632583680,
+            "cofactor_after_removing_N_primes": 73,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 15,
+            "A": 8784,
+            "B": 90480,
+            "C": 1652152320,
+            "cofactor_after_removing_N_primes": 197,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 16,
+            "A": 8096,
+            "B": 89440,
+            "C": 1582264320,
+            "cofactor_after_removing_N_primes": 283,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 17,
+            "A": 7408,
+            "B": 88400,
+            "C": 1422919680,
+            "cofactor_after_removing_N_primes": 509,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 18,
+            "A": 6720,
+            "B": 87360,
+            "C": 1174118400,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 26,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 19,
+            "A": 6032,
+            "B": 86320,
+            "C": 835860480,
+            "cofactor_after_removing_N_primes": 23,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 20,
+            "A": 18240,
+            "B": 137280,
+            "C": 503193600,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 546,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 21,
+            "A": 17552,
+            "B": 136240,
+            "C": 1171322880,
+            "cofactor_after_removing_N_primes": 419,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 22,
+            "A": 16864,
+            "B": 135200,
+            "C": 1749995520,
+            "cofactor_after_removing_N_primes": 313,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 23,
+            "A": 16176,
+            "B": 134160,
+            "C": 2239211520,
+            "cofactor_after_removing_N_primes": 89,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 24,
+            "A": 15488,
+            "B": 133120,
+            "C": 2638970880,
+            "cofactor_after_removing_N_primes": 59,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 25,
+            "A": 14800,
+            "B": 132080,
+            "C": 2949273600,
+            "cofactor_after_removing_N_primes": 211,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 26,
+            "A": 14112,
+            "B": 131040,
+            "C": 3170119680,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 195,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 27,
+            "A": 13424,
+            "B": 130000,
+            "C": 3301509120,
+            "cofactor_after_removing_N_primes": 1181,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 28,
+            "A": 12736,
+            "B": 128960,
+            "C": 3343441920,
+            "cofactor_after_removing_N_primes": 23,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 29,
+            "A": 12048,
+            "B": 127920,
+            "C": 3295918080,
+            "cofactor_after_removing_N_primes": 131,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 30,
+            "A": 11360,
+            "B": 126880,
+            "C": 3158937600,
+            "cofactor_after_removing_N_primes": 113,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 31,
+            "A": 10672,
+            "B": 125840,
+            "C": 2932500480,
+            "cofactor_after_removing_N_primes": 1049,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 32,
+            "A": 9984,
+            "B": 124800,
+            "C": 2616606720,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 105,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 33,
+            "A": 21504,
+            "B": 174720,
+            "C": 3287531520,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 455,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 34,
+            "A": 20816,
+            "B": 173680,
+            "C": 3888568320,
+            "cofactor_after_removing_N_primes": 107,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 35,
+            "A": 20128,
+            "B": 172640,
+            "C": 4400148480,
+            "cofactor_after_removing_N_primes": 787,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 36,
+            "A": 19440,
+            "B": 171600,
+            "C": 4822272000,
+            "cofactor_after_removing_N_primes": 23,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 37,
+            "A": 18752,
+            "B": 170560,
+            "C": 5154938880,
+            "cofactor_after_removing_N_primes": 461,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 38,
+            "A": 18064,
+            "B": 169520,
+            "C": 5398149120,
+            "cofactor_after_removing_N_primes": 1931,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 39,
+            "A": 17376,
+            "B": 168480,
+            "C": 5551902720,
+            "cofactor_after_removing_N_primes": 331,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 40,
+            "A": 16688,
+            "B": 167440,
+            "C": 5616199680,
+            "cofactor_after_removing_N_primes": 41,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 41,
+            "A": 16000,
+            "B": 166400,
+            "C": 5591040000,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 546,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 42,
+            "A": 15312,
+            "B": 165360,
+            "C": 5476423680,
+            "cofactor_after_removing_N_primes": 653,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 43,
+            "A": 14624,
+            "B": 164320,
+            "C": 5272350720,
+            "cofactor_after_removing_N_primes": 943,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 44,
+            "A": 13936,
+            "B": 163280,
+            "C": 4978821120,
+            "cofactor_after_removing_N_primes": 137,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 45,
+            "A": 24768,
+            "B": 212160,
+            "C": 6608609280,
+            "cofactor_after_removing_N_primes": 197,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 46,
+            "A": 24080,
+            "B": 211120,
+            "C": 7142553600,
+            "cofactor_after_removing_N_primes": 73,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 47,
+            "A": 23392,
+            "B": 210080,
+            "C": 7587041280,
+            "cofactor_after_removing_N_primes": 1357,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 48,
+            "A": 22704,
+            "B": 209040,
+            "C": 7942072320,
+            "cofactor_after_removing_N_primes": 947,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 49,
+            "A": 22016,
+            "B": 208000,
+            "C": 8207646720,
+            "cofactor_after_removing_N_primes": 367,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 50,
+            "A": 21328,
+            "B": 206960,
+            "C": 8383764480,
+            "cofactor_after_removing_N_primes": 2999,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 51,
+            "A": 20640,
+            "B": 205920,
+            "C": 8470425600,
+            "cofactor_after_removing_N_primes": 101,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 52,
+            "A": 19952,
+            "B": 204880,
+            "C": 8467630080,
+            "cofactor_after_removing_N_primes": 233,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 53,
+            "A": 19264,
+            "B": 203840,
+            "C": 8375377920,
+            "cofactor_after_removing_N_primes": 107,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 54,
+            "A": 18576,
+            "B": 202800,
+            "C": 8193669120,
+            "cofactor_after_removing_N_primes": 977,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 55,
+            "A": 17888,
+            "B": 201760,
+            "C": 7922503680,
+            "cofactor_after_removing_N_primes": 109,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 56,
+            "A": 28032,
+            "B": 249600,
+            "C": 10466426880,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 105,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 57,
+            "A": 27344,
+            "B": 248560,
+            "C": 10933278720,
+            "cofactor_after_removing_N_primes": 3911,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 58,
+            "A": 26656,
+            "B": 247520,
+            "C": 11310673920,
+            "cofactor_after_removing_N_primes": 289,
+            "squarefree_class_if_dividing_N": 195,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 59,
+            "A": 25968,
+            "B": 246480,
+            "C": 11598612480,
+            "cofactor_after_removing_N_primes": 461,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 60,
+            "A": 25280,
+            "B": 245440,
+            "C": 11797094400,
+            "cofactor_after_removing_N_primes": 211,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 61,
+            "A": 24592,
+            "B": 244400,
+            "C": 11906119680,
+            "cofactor_after_removing_N_primes": 4259,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 62,
+            "A": 23904,
+            "B": 243360,
+            "C": 11925688320,
+            "cofactor_after_removing_N_primes": 79,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 63,
+            "A": 23216,
+            "B": 242320,
+            "C": 11855800320,
+            "cofactor_after_removing_N_primes": 4241,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 64,
+            "A": 22528,
+            "B": 241280,
+            "C": 11696455680,
+            "cofactor_after_removing_N_primes": 523,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 65,
+            "A": 21840,
+            "B": 240240,
+            "C": 11447654400,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 6,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 66,
+            "A": 31296,
+            "B": 287040,
+            "C": 14860984320,
+            "cofactor_after_removing_N_primes": 443,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 67,
+            "A": 30608,
+            "B": 286000,
+            "C": 15260743680,
+            "cofactor_after_removing_N_primes": 5459,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 68,
+            "A": 29920,
+            "B": 284960,
+            "C": 15571046400,
+            "cofactor_after_removing_N_primes": 557,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 69,
+            "A": 29232,
+            "B": 283920,
+            "C": 15791892480,
+            "cofactor_after_removing_N_primes": 269,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 70,
+            "A": 28544,
+            "B": 282880,
+            "C": 15923281920,
+            "cofactor_after_removing_N_primes": 89,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 71,
+            "A": 27856,
+            "B": 281840,
+            "C": 15965214720,
+            "cofactor_after_removing_N_primes": 5711,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 72,
+            "A": 27168,
+            "B": 280800,
+            "C": 15917690880,
+            "cofactor_after_removing_N_primes": 73,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 73,
+            "A": 26480,
+            "B": 279760,
+            "C": 15780710400,
+            "cofactor_after_removing_N_primes": 1129,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 74,
+            "A": 25792,
+            "B": 278720,
+            "C": 15554273280,
+            "cofactor_after_removing_N_primes": 107,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 75,
+            "A": 34560,
+            "B": 324480,
+            "C": 19792281600,
+            "cofactor_after_removing_N_primes": 59,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 76,
+            "A": 33872,
+            "B": 323440,
+            "C": 20124948480,
+            "cofactor_after_removing_N_primes": 7199,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 77,
+            "A": 33184,
+            "B": 322400,
+            "C": 20368158720,
+            "cofactor_after_removing_N_primes": 3643,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 78,
+            "A": 32496,
+            "B": 321360,
+            "C": 20521912320,
+            "cofactor_after_removing_N_primes": 2447,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 79,
+            "A": 31808,
+            "B": 320320,
+            "C": 20586209280,
+            "cofactor_after_removing_N_primes": 263,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 80,
+            "A": 31120,
+            "B": 319280,
+            "C": 20561049600,
+            "cofactor_after_removing_N_primes": 1471,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 81,
+            "A": 30432,
+            "B": 318240,
+            "C": 20446433280,
+            "cofactor_after_removing_N_primes": 1219,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 82,
+            "A": 29744,
+            "B": 317200,
+            "C": 20242360320,
+            "cofactor_after_removing_N_primes": 557,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 83,
+            "A": 37824,
+            "B": 361920,
+            "C": 25260318720,
+            "cofactor_after_removing_N_primes": 251,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 84,
+            "A": 37136,
+            "B": 360880,
+            "C": 25525893120,
+            "cofactor_after_removing_N_primes": 9131,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 85,
+            "A": 36448,
+            "B": 359840,
+            "C": 25702010880,
+            "cofactor_after_removing_N_primes": 4597,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 86,
+            "A": 35760,
+            "B": 358800,
+            "C": 25788672000,
+            "cofactor_after_removing_N_primes": 41,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 87,
+            "A": 35072,
+            "B": 357760,
+            "C": 25785876480,
+            "cofactor_after_removing_N_primes": 1153,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 88,
+            "A": 34384,
+            "B": 356720,
+            "C": 25693624320,
+            "cofactor_after_removing_N_primes": 101,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 89,
+            "A": 33696,
+            "B": 355680,
+            "C": 25511915520,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 455,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 90,
+            "A": 41088,
+            "B": 399360,
+            "C": 31265095680,
+            "cofactor_after_removing_N_primes": 233,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 91,
+            "A": 40400,
+            "B": 398320,
+            "C": 31463577600,
+            "cofactor_after_removing_N_primes": 2251,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 92,
+            "A": 39712,
+            "B": 397280,
+            "C": 31572602880,
+            "cofactor_after_removing_N_primes": 5647,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 93,
+            "A": 39024,
+            "B": 396240,
+            "C": 31592171520,
+            "cofactor_after_removing_N_primes": 3767,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 94,
+            "A": 38336,
+            "B": 395200,
+            "C": 31522283520,
+            "cofactor_after_removing_N_primes": 2819,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 95,
+            "A": 37648,
+            "B": 394160,
+            "C": 31362938880,
+            "cofactor_after_removing_N_primes": 863,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 96,
+            "A": 44352,
+            "B": 436800,
+            "C": 37806612480,
+            "cofactor_after_removing_N_primes": 23,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 97,
+            "A": 43664,
+            "B": 435760,
+            "C": 37938001920,
+            "cofactor_after_removing_N_primes": 13571,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 98,
+            "A": 42976,
+            "B": 434720,
+            "C": 37979934720,
+            "cofactor_after_removing_N_primes": 6793,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 99,
+            "A": 42288,
+            "B": 433680,
+            "C": 37932410880,
+            "cofactor_after_removing_N_primes": 4523,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 100,
+            "A": 41600,
+            "B": 432640,
+            "C": 37795430400,
+            "cofactor_after_removing_N_primes": 1,
+            "squarefree_class_if_dividing_N": 546,
+            "compatible_with_trace_divisibility": true
+          },
+          {
+            "deletion_index": 101,
+            "A": 47616,
+            "B": 474240,
+            "C": 44884869120,
+            "cofactor_after_removing_N_primes": 223,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 102,
+            "A": 46928,
+            "B": 473200,
+            "C": 44949166080,
+            "cofactor_after_removing_N_primes": 2297,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 103,
+            "A": 46240,
+            "B": 472160,
+            "C": 44924006400,
+            "cofactor_after_removing_N_primes": 1607,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 104,
+            "A": 45552,
+            "B": 471120,
+            "C": 44809390080,
+            "cofactor_after_removing_N_primes": 137,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 105,
+            "A": 50880,
+            "B": 511680,
+            "C": 52499865600,
+            "cofactor_after_removing_N_primes": 313,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 106,
+            "A": 50192,
+            "B": 510640,
+            "C": 52497070080,
+            "cofactor_after_removing_N_primes": 18779,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 107,
+            "A": 49504,
+            "B": 509600,
+            "C": 52404817920,
+            "cofactor_after_removing_N_primes": 103,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 108,
+            "A": 54144,
+            "B": 549120,
+            "C": 60651601920,
+            "cofactor_after_removing_N_primes": 113,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 109,
+            "A": 53456,
+            "B": 548080,
+            "C": 60581713920,
+            "cofactor_after_removing_N_primes": 1667,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          },
+          {
+            "deletion_index": 110,
+            "A": 57408,
+            "B": 586560,
+            "C": 69340078080,
+            "cofactor_after_removing_N_primes": 53,
+            "squarefree_class_if_dividing_N": null,
+            "compatible_with_trace_divisibility": false
+          }
+        ],
+        "possible_positive_squarefree_class": [
+          6,
+          14,
+          26,
+          105,
+          195,
+          455,
+          546
+        ]
+      }
+    ],
+    "joint_class": [
+      {
+        "squarefree_class_by_quadratic_factor": [
+          6
+        ],
+        "allowed_deletion_index": [
+          65
+        ],
+        "configuration": {
+          "status": "infeasible",
+          "certificate": [
+            9,
+            0,
+            0,
+            1,
+            -1
+          ],
+          "margin": -399,
+          "iteration": 1
+        }
+      },
+      {
+        "squarefree_class_by_quadratic_factor": [
+          14
+        ],
+        "allowed_deletion_index": [
+          5
+        ],
+        "configuration": {
+          "status": "infeasible",
+          "certificate": [
+            -1,
+            0,
+            0,
+            -2,
+            -1
+          ],
+          "margin": -215,
+          "iteration": 1
+        }
+      },
+      {
+        "squarefree_class_by_quadratic_factor": [
+          26
+        ],
+        "allowed_deletion_index": [
+          18
+        ],
+        "configuration": {
+          "status": "infeasible",
+          "certificate": [
+            -12,
+            0,
+            0,
+            12,
+            5
+          ],
+          "margin": -444,
+          "iteration": 1
+        }
+      },
+      {
+        "squarefree_class_by_quadratic_factor": [
+          105
+        ],
+        "allowed_deletion_index": [
+          32,
+          56
+        ],
+        "configuration": {
+          "status": "infeasible",
+          "certificate": [
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          "margin": -360,
+          "iteration": 2
+        }
+      },
+      {
+        "squarefree_class_by_quadratic_factor": [
+          195
+        ],
+        "allowed_deletion_index": [
+          0,
+          26,
+          58
+        ],
+        "configuration": {
+          "status": "infeasible",
+          "certificate": [
+            6,
+            0,
+            0,
+            -4,
+            -3
+          ],
+          "margin": -630,
+          "iteration": 2
+        }
+      },
+      {
+        "squarefree_class_by_quadratic_factor": [
+          455
+        ],
+        "allowed_deletion_index": [
+          2,
+          8,
+          33,
+          89
+        ],
+        "configuration": {
+          "status": "rationally feasible",
+          "witness": [
+            [
+              2,
+              "11/8"
+            ],
+            [
+              8,
+              53
+            ],
+            [
+              89,
+              "37/8"
+            ]
+          ],
+          "iteration": 4
+        }
+      },
+      {
+        "squarefree_class_by_quadratic_factor": [
+          546
+        ],
+        "allowed_deletion_index": [
+          1,
+          20,
+          41,
+          100
+        ],
+        "configuration": {
+          "status": "infeasible",
+          "certificate": [
+            79,
+            0,
+            0,
+            -7,
+            -11
+          ],
+          "margin": -925,
+          "iteration": 3
+        }
+      }
+    ],
+    "rationally_feasible_joint_class_index": [
+      5
+    ],
+    "excluded": false,
+    "deletion_index_after_local_divisibility": [
+      0,
+      1,
+      2,
+      5,
+      8,
+      18,
+      20,
+      26,
+      32,
+      33,
+      41,
+      56,
+      58,
+      65,
+      89,
+      100
+    ],
+    "deletion_index_after_feasible_joint_class_union": [
+      2,
+      8,
+      33,
+      89
+    ],
+    "uses_signed_partition_condition": false,
+    "ordinary_record_file": "spectral_deletion_resume_record/8c23e845eb18d10bfe2a9d0d1b52e76d89d1ae114aaece07542c052be262c1a3.json",
+    "ordinary_record_sha256": "8a85a010e02a130130fc6772b56e9b6122990c2d2a10c8db1edda5c9a7a74d74",
+    "elapsed_cpu_seconds": 0.002886999999999862
+  }
+}

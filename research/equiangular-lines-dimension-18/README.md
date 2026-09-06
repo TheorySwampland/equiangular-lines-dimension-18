@@ -9,11 +9,11 @@
 * 已用两套独立程序证明所重建的 57 线样本在原 18 维中不可扩展。
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
-* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经简单特征值的秩一平方类筛选剩 9 个。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举，共 1718 个形式候选；更强同根模四条件排除 504 项，通过同余的 1214 项已全部完成普通删除筛选，其中 572 项被排除；全部 289 个适用谱的秩一条件再排除 49 项，合计尚余 593 项未排除。形式候选尚未证明可实现。
+* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类筛选剩 9 个；三维谱投影与共同正交关系又排除一个完整谱，现剩 8 个。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举，共 1718 个形式候选；更强同根模四条件排除 504 项，通过同余的 1214 项已全部完成普通删除筛选，其中 572 项被排除；全部 289 个适用谱的秩一条件再排除 49 项。新的几何证明与秩二投影筛选另排除 16 项，合计尚余 577 项未排除，其中 239 项有简单整数根、338 项没有。形式候选尚未证明可实现。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
-* 已完整排除 730 边图中恰有四个度 24 顶点的条件分支。因此 730 边时度 24 顶点至多三个；其他分支仍待处理。
-* 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及三个度 26 异常点的三角形，将异常点限制为 2 或 3 个、共 7 种重数模式。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
+* 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
+* 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
 
 ## 入口
 
@@ -38,7 +38,13 @@
 | [`work/spectral_deletion_resume.md`](work/spectral_deletion_resume.md) | 完整源上的完整适用范围的删除筛选、572 份排除证书及来源迁移审计 |
 | [`work/spectral_exclusion_summary.md`](work/spectral_exclusion_summary.md) | 第十四批冻结联合审计，690 项历史存留 |
 | [`work/spectral_exclusion_summary_next.md`](work/spectral_exclusion_summary_next.md) | 第十五批 606 项历史存留及部分秩一范围审计 |
-| [`work/spectral_exclusion_summary_tail.md`](work/spectral_exclusion_summary_tail.md) | 完整普通删除及秩一尾部筛选后的联合审计 |
+| [`work/spectral_exclusion_summary_tail.md`](work/spectral_exclusion_summary_tail.md) | 第十六批完整普通删除及秩一筛选后的 593 项历史存留 |
+| [`work/spectral_exclusion_summary_projection.md`](work/spectral_exclusion_summary_projection.md) | 当前投影筛选联合审计，577 项存留 |
+| [`work/spectral_low_rank_projection_condition.md`](work/spectral_low_rank_projection_condition.md) | 简单二次因子的整数秩二投影平方类条件 |
+| [`work/spectral_low_rank_projection_screen.md`](work/spectral_low_rank_projection_screen.md) | 95 个父谱、99 个投影的完整筛选，新增排除十五项 |
+| [`work/spectral_pair_deletion.md`](work/spectral_pair_deletion.md) | 两点余子式相容性及一个非整数谱的必要分块 |
+| [`work/spectral_resultant_squareclass.md`](work/spectral_resultant_squareclass.md) | 任意次数简单不可约因子的结式平方类必要条件 |
+| [`work/spectral_rank_one_orthogonality.md`](work/spectral_rank_one_orthogonality.md) | 多个简单本征向量的联合模四相容性，暂无父谱新增排除 |
 | [`work/spectral_higher_congruence.md`](work/spectral_higher_congruence.md) | 同根模四定理与 504 个新增谱排除 |
 | [`work/spectral_integer_configuration.md`](work/spectral_integer_configuration.md) | 348 个非负整数删除配置的精确见证 |
 | [`work/spectral_configuration_fast.md`](work/spectral_configuration_fast.md) | 浮点提议、精确验收及自动回退的配置求解器 |
@@ -59,6 +65,7 @@
 | [`work/local-graph-low-rank.md`](work/local-graph-low-rank.md) | 47 个局部格的完整短向量检查与更强度数表 |
 | [`work/spectral_dense_base.md`](work/spectral_dense_base.md) | 完整排除低三阶系数子类，将可选基点边数提高至 726 |
 | [`work/local_graph_endpoint_spectrum.md`](work/local_graph_endpoint_spectrum.md) | 730 边、四个度 24 顶点端点的完整谱与删除排除 |
+| [`work/local_graph_zero_low.md`](work/local_graph_zero_low.md) | 中心化框架与旧谱证书排除730边、零个度24顶点的分支 |
 | [`work/local_graph_global.md`](work/local_graph_global.md) | Euler 图的二进制秩与规范向量全部符号和的格条件 |
 | [`work/spectral_matrix_transform.md`](work/spectral_matrix_transform.md) | 规范偶格向量满 18 维，以及两个谱变换筛选的冗余证明 |
 | [`work/local_graph_three_vertex_frame.md`](work/local_graph_three_vertex_frame.md) | 三个度 24 顶点分支的六根、异常点与初始 13 种必要模式 |
@@ -66,7 +73,9 @@
 | [`work/local_graph_pair_lattice.md`](work/local_graph_pair_lattice.md) | 280 个两顶点局部格、联合禁型与度类计数界 |
 | [`work/local_graph_four_cycle_projection.md`](work/local_graph_four_cycle_projection.md) | 八点核心的完整投影与四圈分支的严格排除 |
 | [`work/local_graph_three_projection.md`](work/local_graph_three_projection.md) | 真实根格投影与三个度 26 异常点的三角形排除 |
-| [`work/three_triangle_other.md`](work/three_triangle_other.md) | 另一异常三角形缩至八个标记方案，整体尚未排除 |
+| [`work/three_triangle_other.md`](work/three_triangle_other.md) | 另一异常三角形的初始归约与八个必要方案 |
+| [`work/three_triangle_two_high.md`](work/three_triangle_two_high.md) | 双高型分支全部排除 |
+| [`work/three_triangle_four_high.md`](work/three_triangle_four_high.md) | 四高型分支全部排除，关闭整个异常三角形模式 |
 | [`work/pillar_four_bound.md`](work/pillar_four_bound.md) | 59 条迫使负团至少四；四负团下单柱总数 14 至 38 |
 | [`work/pillar_five_frame.md`](work/pillar_five_frame.md) | 五负团下每个大柱至多十三条的完整证明 |
 | [`work/spectral_lattice_code.md`](work/spectral_lattice_code.md) | 整数关系的二元、三元码与短码字根证书 |
@@ -74,6 +83,8 @@
 | [`work/spectral_rank_one_graph.md`](work/spectral_rank_one_graph.md) | 两个整数谱的完整权重计数与行条件，暂无新增父谱排除 |
 | [`work/spectral_rank_one_graph_general.md`](work/spectral_rank_one_graph_general.md) | 其余七个整数谱的完整权重计数检查，无新增父谱排除 |
 | [`work/spectral_rank_one_core_bound.md`](work/spectral_rank_one_core_bound.md) | 排除整数谱 24 的一个联合平方类，其他类尚存 |
+| [`work/spectral_rank_one_core_remaining.md`](work/spectral_rank_one_core_remaining.md) | 整数谱 24 其余两类的完整计数加强，仍未排除 |
+| [`work/spectral_rank_one_two_core.md`](work/spectral_rank_one_two_core.md) | 三维谱投影排除整数谱 12 的全部三个联合平方类 |
 | [`work/constructive_search.md`](work/constructive_search.md) | 18 次数值构造实验及可恢复状态，未得近似候选 |
 | [`work/spectral_local_deletion.md`](work/spectral_local_deletion.md) | 已有删除列表中局部边数与整数格筛选的冗余机制 |
 
@@ -112,3 +123,5 @@
 同日第十六批完整排除最后四个普通删除候选，全部 1214 项适用谱均已结束。秩一检查另完成尾部 75 项及最终五项，新增九个排除；全部 289 个含简单整数根的普通存留谱均已覆盖，联合审计确认仍有 593 项未排除。三点高权重核心排除整数谱 24 的一个联合类；另一异常三角形缩至八个标记方案、五个对称轨道，二者均未被误记为整个父谱或模式的排除。
 
 所有计算在本地进行。未联网搜索研究文献；AI Forum 的使用遵循 Owner 明确授予的例外及论坛规则。研究文件只在本单元内新增或更新，不修改仓库的权限或人类评价文件。
+
+同日第十七批以三维投影几何完整排除一个整数谱，并完整筛选 95 个含简单二次因子的父谱，新增十五项排除，联合存留降至 577 项。局部图方面完整关闭零个度 24 顶点的分支及另一异常三角形，三顶点分支剩六种模式；同时归档共同删点、多个本征向量正交及一般结式平方类条件，保留尚未闭合的适用边界。
