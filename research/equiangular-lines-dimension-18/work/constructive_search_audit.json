@@ -1,0 +1,255 @@
+{
+  "status": "passed",
+  "scope": "independent numerical checkpoint audit of all 18 saved run bests",
+  "limitation": "Numerical state consistency only; no optimization or exact rational PSD/rank verification.",
+  "audit_source_sha256": "d913b1a697654ae06060f6a55a0a5f2057e6e03ece3fbfb3a3e09c1d9648e8ce",
+  "cpu_limit_seconds": 2.0,
+  "cpu_seconds_through_checks_including_numpy_import": 0.258378,
+  "absolute_tolerance": 1e-09,
+  "unit_gram_absolute_tolerance": 1e-12,
+  "environment": {
+    "python": "3.14.3 (main, Mar  8 2026, 09:55:32) [Clang 17.0.0 (clang-1700.6.3.2)]",
+    "numpy": "2.4.4",
+    "thread_variable": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    }
+  },
+  "run_count": 18,
+  "near_candidate_count": 0,
+  "archive": [
+    {
+      "archive": "constructive_search",
+      "status": "passed",
+      "json_sha256": "74b900832459c1a969d49626150c604c5e37789c8bb2e8eba7d277c977f448fb",
+      "checkpoint_sha256": "0eeeaedd2627ba12aa50581715c2ee2c2191f86d7b616593d9f882eaafa5243a",
+      "source_sha256": "f36bfe1601deb1d23f528bd93270befa78a08f2019517cc1f71f628b546387fb",
+      "run_count": 13,
+      "run": [
+        {
+          "key": "run_00",
+          "algorithm": "alternating_projection",
+          "status": "passed",
+          "hard_distance": 21.88323166260219,
+          "spectral_tail_squared_distance": 478.8758279991148,
+          "projection_smallest_eigenvalue": -9.500711412892993e-15,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.5336856035723985,
+          "near_candidate": false
+        },
+        {
+          "key": "run_01",
+          "algorithm": "alternating_projection",
+          "status": "passed",
+          "hard_distance": 21.810391714071688,
+          "spectral_tail_squared_distance": 475.69318672124683,
+          "projection_smallest_eigenvalue": -9.690034446604409e-15,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.799431801631853,
+          "near_candidate": false
+        },
+        {
+          "key": "run_02",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 15.182625582577584,
+          "spectral_tail_squared_distance": 230.51211958073952,
+          "projection_smallest_eigenvalue": -1.0549923177113658e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 5.0265515541045005,
+          "near_candidate": false
+        },
+        {
+          "key": "run_03",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 22.40136518879836,
+          "spectral_tail_squared_distance": 501.82116232190714,
+          "projection_smallest_eigenvalue": -1.208206782536271e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 7.2939972794429,
+          "near_candidate": false
+        },
+        {
+          "key": "run_04",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 29.91867206046113,
+          "spectral_tail_squared_distance": 895.1269378614181,
+          "projection_smallest_eigenvalue": -1.2813758293746182e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 8.835687625118826,
+          "near_candidate": false
+        },
+        {
+          "key": "run_05",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 15.148583758861685,
+          "spectral_tail_squared_distance": 229.47958989924808,
+          "projection_smallest_eigenvalue": -1.2229990906652341e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 4.9050164564269725,
+          "near_candidate": false
+        },
+        {
+          "key": "run_06",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 22.032663048769503,
+          "spectral_tail_squared_distance": 485.43824102061353,
+          "projection_smallest_eigenvalue": -1.083499444755215e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.66924674451897,
+          "near_candidate": false
+        },
+        {
+          "key": "run_07",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 29.730710778934267,
+          "spectral_tail_squared_distance": 883.9151634206381,
+          "projection_smallest_eigenvalue": -1.4117849974547289e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 8.770522976251335,
+          "near_candidate": false
+        },
+        {
+          "key": "run_08",
+          "algorithm": "sphere_lbfgs",
+          "status": "passed",
+          "hard_distance": 20.462375830450277,
+          "spectral_tail_squared_distance": 418.70882462659586,
+          "projection_smallest_eigenvalue": -1.2761433527512349e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.608955993768928,
+          "near_candidate": false
+        },
+        {
+          "key": "run_09",
+          "algorithm": "sphere_lbfgs",
+          "status": "passed",
+          "hard_distance": 19.664597211047045,
+          "spectral_tail_squared_distance": 386.6963834727193,
+          "projection_smallest_eigenvalue": -1.10700803463179e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 5.978965381574723,
+          "near_candidate": false
+        },
+        {
+          "key": "run_10",
+          "algorithm": "sphere_lbfgs",
+          "status": "passed",
+          "hard_distance": 20.478665535658653,
+          "spectral_tail_squared_distance": 419.3757421213732,
+          "projection_smallest_eigenvalue": -1.3175731308599564e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.573859751012696,
+          "near_candidate": false
+        },
+        {
+          "key": "run_11",
+          "algorithm": "sphere_lbfgs",
+          "status": "passed",
+          "hard_distance": 19.70789165193211,
+          "spectral_tail_squared_distance": 388.4009933642951,
+          "projection_smallest_eigenvalue": -1.2610178929073448e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.38731174617923,
+          "near_candidate": false
+        },
+        {
+          "key": "run_12",
+          "algorithm": "sphere_lbfgs",
+          "status": "passed",
+          "hard_distance": 20.165646025284822,
+          "spectral_tail_squared_distance": 406.653279617086,
+          "projection_smallest_eigenvalue": -1.1603708831365555e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 6.253409234658195,
+          "near_candidate": false
+        }
+      ],
+      "global_best_run": "run_05",
+      "global_best_distance": 15.148583758861687,
+      "global_unit_angle_error_rms": 0.05799041231739207,
+      "global_unit_angle_error_maximum": 0.19363257960518812
+    },
+    {
+      "archive": "constructive_search_followup",
+      "status": "passed",
+      "json_sha256": "a1cf7f06c87abd4f8a18e47702b8ebe3f7e0935a98370814a092bb11002049eb",
+      "checkpoint_sha256": "ea6833e13bfc0114305389d54f492c4298f93e76b3991680cce7f9029175419c",
+      "source_sha256": "f36bfe1601deb1d23f528bd93270befa78a08f2019517cc1f71f628b546387fb",
+      "driver_sha256": "7c7e3c33ff262e7718de032f0000e3f1708c410aee2932006cc98685e1e4171a",
+      "input_checkpoint_sha256": "0eeeaedd2627ba12aa50581715c2ee2c2191f86d7b616593d9f882eaafa5243a",
+      "input_report_sha256": "74b900832459c1a969d49626150c604c5e37789c8bb2e8eba7d277c977f448fb",
+      "run_count": 5,
+      "run": [
+        {
+          "key": "run_00",
+          "algorithm": "sphere_lbfgs",
+          "status": "passed",
+          "hard_distance": 14.986111499435633,
+          "spectral_tail_squared_distance": 224.58353787351686,
+          "projection_smallest_eigenvalue": -1.0800791190183516e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 4.784560417382645,
+          "near_candidate": false
+        },
+        {
+          "key": "run_01",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 13.742439008534983,
+          "spectral_tail_squared_distance": 188.854629903304,
+          "projection_smallest_eigenvalue": -1.43927160174648e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 4.22438347813079,
+          "near_candidate": false
+        },
+        {
+          "key": "run_02",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 13.881732483973352,
+          "spectral_tail_squared_distance": 192.70249675660085,
+          "projection_smallest_eigenvalue": -1.3547032167322686e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 5.277854341454953,
+          "near_candidate": false
+        },
+        {
+          "key": "run_03",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 14.31488363161152,
+          "spectral_tail_squared_distance": 204.9158933865793,
+          "projection_smallest_eigenvalue": -1.4057577491271711e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 4.713443589155643,
+          "near_candidate": false
+        },
+        {
+          "key": "run_04",
+          "algorithm": "douglas_rachford",
+          "status": "passed",
+          "hard_distance": 13.586833116987613,
+          "spectral_tail_squared_distance": 184.60203414887133,
+          "projection_smallest_eigenvalue": -1.1167388416502561e-14,
+          "projection_numerical_rank": 18,
+          "maximum_absolute_discarded_eigenvalue": 4.373560619734338,
+          "near_candidate": false
+        }
+      ],
+      "global_best_run": "run_04",
+      "global_best_distance": 13.586833116987613,
+      "global_unit_angle_error_rms": 0.051911648624690866,
+      "global_unit_angle_error_maximum": 0.20959561728299714
+    }
+  ]
+}
