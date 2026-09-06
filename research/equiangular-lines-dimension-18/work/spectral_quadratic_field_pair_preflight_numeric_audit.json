@@ -1,0 +1,850 @@
+{
+  "scope": "Independent B24 reconstruction of only source129's unique retained four-column leaf and its complete count/projector/capacity certificate",
+  "source_id": 129,
+  "audit_complete": true,
+  "audited_assessment_complete": true,
+  "complete_incoming_parent_coverage_verified": true,
+  "independent_standard_library_verifier": true,
+  "producer_or_helper_or_old_auditor_imported": false,
+  "new_square_decisions_run": false,
+  "linear_programs_run": false,
+  "integer_or_polynomial_factorization_run": false,
+  "global_sign_assignment_search_run": false,
+  "other_parent_arithmetic_run": false,
+  "old_exclusion_certificates_recomputed": false,
+  "budget_whole_process_cpu_seconds": 1.0,
+  "working_cpu_deadline_seconds_including_import": 0.85,
+  "completed_stage": [
+    "frozen input and sole remaining leaf coverage",
+    "independent affine and unique full count reconstruction",
+    "independent quadratic and rational projector reconstruction",
+    "complete local pair determinant reconstruction",
+    "sole retained leaf and whole-source contradiction"
+  ],
+  "failure": null,
+  "artifact_sha256": {
+    "spectral_quadratic_field_pair_preflight.py": "d05f3ec2959a21b304d7a1f4d23f15add24f6bb625be8b7920e5dae9841e0de0",
+    "spectral_quadratic_field_pair_preflight.json": "c5112601cd3b8f7d3f717d5d84cb0925f4f809027aaed883f9423bb32ae76fe0"
+  },
+  "verified_input_sha256": {
+    "spectral_quadratic_field_pair_preflight_theory_audit.md": "1df068e67039d664262e705fff8f9bbe6369f61b7652370f308e333d0aef78df",
+    "spectral_quadratic_field_extension.py": "f2245c3cfd8801864eebe4537e806db4f0f22851345ad914d30732c28a462388",
+    "spectral_quadratic_field_extension_profile.py": "81eb8daaeb9faf8e1c1de14659b23976ff5dd1e34a73270e1262132e34ca8d73",
+    "spectral_quadratic_field_extension_profile.json": "1afc7ca358bcd83ae3dc73374e45a2d21b17003079f6eedb7a376f504c91ee9f",
+    "spectral_quadratic_field_extension_frame.py": "082623572b51352355cf6e8cc9b07baded96291f69283a9085dd0b7f8348d998",
+    "spectral_quadratic_field_extension_frame.json": "75a2a64284b1c0cf9ae843a49cadda540d37d9374cd75bfd22ab6a122a589c27",
+    "spectral_quadratic_field_extension_audit.py": "f082b0b6add1bf69ab42b102ed97c94e053ae8a8ea3b3e096900d7e89b1eea26",
+    "spectral_quadratic_field_extension_audit.json": "c077025c268a466e7c3a3a049b8bceb14b0b1e63cb0c1490f28caaee7b113747",
+    "spectral_resultant_squareclass_profile.json": "23c7f2e6e20dc08bc0f379e725eec74b364dfef287b6798252252979626d76ff",
+    "spectral_rank_one_odd.json": "669c347a4946c677924161a9bf42fb6721148b7660ee5e56d9731e6886e9330e",
+    "spectral_deletion_resume_record/e6ebdfce8059b99a601c45a0231f435fea5177de90c1bad5788ee0c44b2b9162.json": "4f4b54c9b510617469296d5f73cb4b2dcd958b92eb182b95b78a38907ccc3afb"
+  },
+  "inherited_leaf_identity": {
+    "inherited_projection_identity": {
+      "inherited_branch_index": 0,
+      "support_case_index": 1,
+      "family": "rank_one",
+      "source_file": "spectral_rank_one_odd.json",
+      "source_sha256": "669c347a4946c677924161a9bf42fb6721148b7660ee5e56d9731e6886e9330e",
+      "projection_joint_class_index": 1
+    },
+    "joint_leaf_index": 1,
+    "field_class_index_by_factor": [
+      1
+    ],
+    "allowed_deletion_index": [
+      2,
+      7,
+      41,
+      60
+    ],
+    "configuration_status": "rationally feasible"
+  },
+  "inherited_total_leaf_count": 17,
+  "inherited_infeasible_leaf_count": 16,
+  "full_count_equation_count": 6,
+  "verified_count_multiplier_count": 4,
+  "ordinary_rank": 3,
+  "coefficient_rank": 4,
+  "augmented_rank": 4,
+  "unique_count": [
+    "50",
+    "5",
+    "3",
+    "1"
+  ],
+  "projector_type_diagonal_count": 16,
+  "quadratic_kernel_entry_count": 16,
+  "weighted_quadratic_kernel_entry_count": 16,
+  "all_projector_trace_and_diagonal_identities_verified": true,
+  "independent_coordinate_signs_preserved": true,
+  "local_pair_count": 9,
+  "local_sign_case_count": 28,
+  "two_by_two_determinant_count": 56,
+  "local_psd_allowed_case_count": 21,
+  "local_psd_rejected_case_count": 7,
+  "local_pair_cases_are_only_necessary_conditions": true,
+  "capacity_certificate": {
+    "type_index": 7,
+    "forced_count": "5",
+    "rational17_zero_diagonal_and_row": true,
+    "weighted_quadratic_diagonal": "15/7",
+    "scaled_eleven_diagonal": "20/7",
+    "scaled_eleven_off_diagonal_upper_bound": "-8/7",
+    "integer_capacity": 3,
+    "forced_count_exceeds_capacity": true,
+    "all_ones_scaled_quadratic_form_upper_bound": "-60/7",
+    "all_ones_unscaled_quadratic_form_upper_bound": "-15/28",
+    "bound_formula": "4*n7*(7-2*n7)/7 for 16*P11; positivity requires n7<=7/2"
+  },
+  "independent_reconstruction": {
+    "minimal_polynomial_ascending": [
+      110330,
+      -15959,
+      -2860,
+      694,
+      -46,
+      1
+    ],
+    "full_x_target_ascending": [
+      726261,
+      -302374,
+      44368,
+      -2714,
+      59
+    ],
+    "ordinary_target": [
+      "59",
+      "-59",
+      "-590",
+      "332",
+      "1260"
+    ],
+    "h_ascending": [
+      [
+        12391,
+        -5130,
+        752,
+        -46,
+        1
+      ],
+      [
+        12087,
+        -5114,
+        752,
+        -46,
+        1
+      ],
+      [
+        11671,
+        -5082,
+        752,
+        -46,
+        1
+      ],
+      [
+        11263,
+        -5058,
+        752,
+        -46,
+        1
+      ]
+    ],
+    "derivative_mod_quadratic": [
+      "-4749",
+      "237"
+    ],
+    "h_mod_quadratic": [
+      [
+        "1",
+        "-1"
+      ],
+      [
+        "-303",
+        "15"
+      ],
+      [
+        "-719",
+        "47"
+      ],
+      [
+        "-1127",
+        "71"
+      ]
+    ],
+    "reference_projection_weight": [
+      "-142/17157",
+      "47/34314"
+    ],
+    "projection_weight": [
+      [
+        "-142/17157",
+        "47/34314"
+      ],
+      [
+        "359/5719",
+        "1/5719"
+      ],
+      [
+        "4217/17157",
+        "-275/17157"
+      ],
+      [
+        "6221/17157",
+        "-365/17157"
+      ]
+    ],
+    "norm_row": [
+      "1",
+      "-12",
+      "-2",
+      "16"
+    ],
+    "ordinary_affine_particular": [
+      "49",
+      "23/4",
+      "17/4",
+      "0"
+    ],
+    "ordinary_affine_direction": [
+      "1",
+      "-3/4",
+      "-5/4",
+      1
+    ],
+    "ordinary_affine_nonnegative_interval": [
+      "0",
+      "17/5"
+    ],
+    "norm_affine_constant": "-57/2",
+    "norm_affine_slope": "57/2",
+    "unique_parameter": "1",
+    "unique_count": [
+      "50",
+      "5",
+      "3",
+      "1"
+    ],
+    "full_matrix_by_row": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -10,
+        -10,
+        -10,
+        -10
+      ],
+      [
+        5,
+        7,
+        11,
+        14
+      ],
+      [
+        23,
+        15,
+        11,
+        2
+      ],
+      [
+        "1",
+        "-12",
+        "-2",
+        "16"
+      ]
+    ],
+    "full_target": [
+      "59",
+      "-59",
+      "-590",
+      "332",
+      "1260",
+      "0"
+    ],
+    "count_multiplier": [
+      [
+        "-6/19",
+        "0",
+        "0",
+        "-1/38",
+        "7/114",
+        "2/57"
+      ],
+      [
+        "109/19",
+        "0",
+        "0",
+        "-27/76",
+        "-13/76",
+        "-1/38"
+      ],
+      [
+        "-443/57",
+        "0",
+        "0",
+        "131/228",
+        "49/228",
+        "-5/114"
+      ],
+      [
+        "191/57",
+        "0",
+        "0",
+        "-11/57",
+        "-2/19",
+        "2/57"
+      ]
+    ],
+    "weighted_gram": [
+      [
+        "2/7",
+        "29/7"
+      ],
+      [
+        "29/7",
+        "431/7"
+      ]
+    ],
+    "quadratic_projection_gram": [
+      [
+        "9/602",
+        "127/602"
+      ],
+      [
+        "127/602",
+        "1859/602"
+      ]
+    ],
+    "count_gram_matrix": [
+      [
+        "1859",
+        "-127"
+      ],
+      [
+        "-127",
+        "9"
+      ]
+    ],
+    "weighted_kernel": [
+      [
+        "2/7",
+        "-3/7",
+        "1/7",
+        "5/7"
+      ],
+      [
+        "-3/7",
+        "15/7",
+        "9/7",
+        "3/7"
+      ],
+      [
+        "1/7",
+        "9/7",
+        "11/7",
+        "13/7"
+      ],
+      [
+        "5/7",
+        "3/7",
+        "13/7",
+        "23/7"
+      ]
+    ],
+    "quadratic_projection_kernel": [
+      [
+        "9/602",
+        "-5/301",
+        "4/301",
+        "13/301"
+      ],
+      [
+        "-5/301",
+        "39/301",
+        "29/301",
+        "19/301"
+      ],
+      [
+        "4/301",
+        "29/301",
+        "37/301",
+        "45/301"
+      ],
+      [
+        "13/301",
+        "19/301",
+        "45/301",
+        "71/301"
+      ]
+    ],
+    "projection_diagonal": {
+      "-5": [
+        "1317/1892",
+        "119/172",
+        "1297/1892",
+        "643/946"
+      ],
+      "11": [
+        "23/84",
+        "5/28",
+        "11/84",
+        "1/42"
+      ],
+      "17": [
+        "1/66",
+        "0",
+        "2/33",
+        "2/33"
+      ],
+      "quadratic": [
+        "9/602",
+        "39/301",
+        "37/301",
+        "71/301"
+      ]
+    },
+    "E17_amplitude_numerator": [
+      1,
+      0,
+      2,
+      2
+    ],
+    "E17_amplitude_squared_denominator": 66,
+    "scaled_E11_diagonal": [
+      "92/21",
+      "20/7",
+      "44/21",
+      "8/21"
+    ],
+    "pair": [
+      {
+        "type_index": [
+          2,
+          2
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "-20/21",
+            "scaled_determinant": "128/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-1/66",
+            "eleven_off_diagonal": "-5/84",
+            "minus5_off_diagonal": "113/1892",
+            "minus5_two_by_two_determinant": "455/946",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-34/21",
+            "scaled_determinant": "116/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "1/66",
+            "eleven_off_diagonal": "-17/168",
+            "minus5_off_diagonal": "269/3784",
+            "minus5_two_by_two_determinant": "14515/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "22/21",
+            "scaled_determinant": "380/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-1/66",
+            "eleven_off_diagonal": "11/168",
+            "minus5_off_diagonal": "-247/3784",
+            "minus5_two_by_two_determinant": "14539/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "8/21",
+            "scaled_determinant": "400/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "1/66",
+            "eleven_off_diagonal": "1/42",
+            "minus5_off_diagonal": "-51/946",
+            "minus5_two_by_two_determinant": "3645/7568",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          2,
+          7
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "-4/7",
+            "scaled_determinant": "256/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "-1/28",
+            "minus5_off_diagonal": "9/172",
+            "minus5_two_by_two_determinant": "453/946",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "10/7",
+            "scaled_determinant": "220/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "5/56",
+            "minus5_off_diagonal": "-25/344",
+            "minus5_two_by_two_determinant": "14419/30272",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          2,
+          41
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "-10/21",
+            "scaled_determinant": "188/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-1/33",
+            "eleven_off_diagonal": "-5/168",
+            "minus5_off_diagonal": "177/3784",
+            "minus5_two_by_two_determinant": "14379/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-38/21",
+            "scaled_determinant": "124/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "1/33",
+            "eleven_off_diagonal": "-19/168",
+            "minus5_off_diagonal": "263/3784",
+            "minus5_two_by_two_determinant": "14299/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "32/21",
+            "scaled_determinant": "48/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-1/33",
+            "eleven_off_diagonal": "2/21",
+            "minus5_off_diagonal": "-37/473",
+            "minus5_two_by_two_determinant": "3565/7568",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "4/21",
+            "scaled_determinant": "64/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "1/33",
+            "eleven_off_diagonal": "1/84",
+            "minus5_off_diagonal": "-105/1892",
+            "minus5_two_by_two_determinant": "897/1892",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          2,
+          60
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "-22/21",
+            "scaled_determinant": "4/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-1/33",
+            "eleven_off_diagonal": "-11/168",
+            "minus5_off_diagonal": "199/3784",
+            "minus5_two_by_two_determinant": "14239/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-50/21",
+            "scaled_determinant": "-4",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "1/33",
+            "eleven_off_diagonal": "-25/168",
+            "minus5_off_diagonal": "285/3784",
+            "minus5_two_by_two_determinant": "14151/30272",
+            "passes_both_projector_pair_bounds": false
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "20/21",
+            "scaled_determinant": "16/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-1/33",
+            "eleven_off_diagonal": "5/84",
+            "minus5_off_diagonal": "-137/1892",
+            "minus5_two_by_two_determinant": "3541/7568",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-8/21",
+            "scaled_determinant": "32/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "1/33",
+            "eleven_off_diagonal": "-1/42",
+            "minus5_off_diagonal": "-47/946",
+            "minus5_two_by_two_determinant": "1781/3784",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          7,
+          7
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "-22/7",
+            "scaled_determinant": "-12/7",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "-11/56",
+            "minus5_off_diagonal": "23/344",
+            "minus5_two_by_two_determinant": "1305/2752",
+            "passes_both_projector_pair_bounds": false
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "-8/7",
+            "scaled_determinant": "48/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "-1/14",
+            "minus5_off_diagonal": "-5/86",
+            "minus5_two_by_two_determinant": "327/688",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          7,
+          41
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "-16/7",
+            "scaled_determinant": "16/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "-1/7",
+            "minus5_off_diagonal": "2/43",
+            "minus5_two_by_two_determinant": "3573/7568",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "-2/7",
+            "scaled_determinant": "124/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "-1/56",
+            "minus5_off_diagonal": "-27/344",
+            "minus5_two_by_two_determinant": "14171/30272",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          7,
+          60
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "-10/7",
+            "scaled_determinant": "-20/21",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "-5/56",
+            "minus5_off_diagonal": "9/344",
+            "minus5_two_by_two_determinant": "14215/30272",
+            "passes_both_projector_pair_bounds": false
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 0,
+            "scaled_E11_off_diagonal": "4/7",
+            "scaled_determinant": "16/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "0",
+            "eleven_off_diagonal": "1/28",
+            "minus5_off_diagonal": "-17/172",
+            "minus5_two_by_two_determinant": "3485/7568",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          41,
+          41
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "-26/21",
+            "scaled_determinant": "20/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-2/33",
+            "eleven_off_diagonal": "-13/168",
+            "minus5_off_diagonal": "57/3784",
+            "minus5_two_by_two_determinant": "14219/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-82/21",
+            "scaled_determinant": "-76/7",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "2/33",
+            "eleven_off_diagonal": "-41/168",
+            "minus5_off_diagonal": "229/3784",
+            "minus5_two_by_two_determinant": "14115/30272",
+            "passes_both_projector_pair_bounds": false
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "16/21",
+            "scaled_determinant": "80/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-2/33",
+            "eleven_off_diagonal": "1/21",
+            "minus5_off_diagonal": "-52/473",
+            "minus5_two_by_two_determinant": "315/688",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-40/21",
+            "scaled_determinant": "16/21",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "2/33",
+            "eleven_off_diagonal": "-5/42",
+            "minus5_off_diagonal": "-61/946",
+            "minus5_two_by_two_determinant": "3525/7568",
+            "passes_both_projector_pair_bounds": true
+          }
+        ]
+      },
+      {
+        "type_index": [
+          41,
+          60
+        ],
+        "case": [
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "-32/21",
+            "scaled_determinant": "-32/21",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "-2/33",
+            "eleven_off_diagonal": "-2/21",
+            "minus5_off_diagonal": "3/473",
+            "minus5_two_by_two_determinant": "41/88",
+            "passes_both_projector_pair_bounds": false
+          },
+          {
+            "seidel_sign": -1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-88/21",
+            "scaled_determinant": "-352/21",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "2/33",
+            "eleven_off_diagonal": "-11/42",
+            "minus5_off_diagonal": "49/946",
+            "minus5_two_by_two_determinant": "1753/3784",
+            "passes_both_projector_pair_bounds": false
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": -1,
+            "scaled_E11_off_diagonal": "10/21",
+            "scaled_determinant": "4/7",
+            "psd_allowed": true,
+            "rational17_off_diagonal": "-2/33",
+            "eleven_off_diagonal": "5/168",
+            "minus5_off_diagonal": "-449/3784",
+            "minus5_two_by_two_determinant": "13679/30272",
+            "passes_both_projector_pair_bounds": true
+          },
+          {
+            "seidel_sign": 1,
+            "amplitude_sign_product": 1,
+            "scaled_E11_off_diagonal": "-46/21",
+            "scaled_determinant": "-4",
+            "psd_allowed": false,
+            "rational17_off_diagonal": "2/33",
+            "eleven_off_diagonal": "-23/168",
+            "minus5_off_diagonal": "-277/3784",
+            "minus5_two_by_two_determinant": "13943/30272",
+            "passes_both_projector_pair_bounds": false
+          }
+        ]
+      }
+    ],
+    "type7_count": "5",
+    "type7_count_upper_bound": 3,
+    "type7_block_quadratic_upper_bound": "-60/7"
+  },
+  "excluded_source_id": [
+    129
+  ],
+  "parent_excluded": true,
+  "audit": "pass",
+  "auditor_sha256": "349377fc5917820a3e9f371d5b1278d49f4c6631d02aef37305dd8c23d3c6439",
+  "elapsed_cpu_seconds_including_import_before_output": 0.077081
+}

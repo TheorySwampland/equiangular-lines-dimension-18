@@ -1,0 +1,135 @@
+{
+  "source_id": 256,
+  "audit_complete": true,
+  "source_256_excluded_by_verified_certificate": true,
+  "computation_cpu_deadline_seconds_including_import": 1.5,
+  "total_cpu_limit_seconds_including_output": 2.0,
+  "producer_or_prior_audit_implementation_imported": false,
+  "linear_programs_run": false,
+  "count_vector_or_graph_search_run": false,
+  "mathematical_process_execution_count": 1,
+  "verified_input_sha256": {
+    "spectral_number_field_projection_frame_audit.json": "3aa5acfb600da8d740b5bf37764c9242260edeb30f564a4ab08cde7e16755e63",
+    "spectral_number_field_projection_frame.json": "fde2b4a773f4af64beb61f9f6a1638db74a005ece88416449ca23e91441f1bff",
+    "spectral_resultant_squareclass_profile.json": "23c7f2e6e20dc08bc0f379e725eec74b364dfef287b6798252252979626d76ff",
+    "spectral_number_field_last_high_source256_preflight.json": "b6b3860c650512d121ae49c360fb6ebc6fd3a2174d1c56464bb113ddef26f898",
+    "spectral_deletion_resume_record/6a5def4358271409436015f4a649f3b2218511a2f4c6baebb6486f81ed1b3920.json": "3ddadfbd7afe669cb1f77ab7ed5b719c3ab1e317f7577a14a0d3195944b83b30",
+    "spectral_number_field_last_high_source256_preflight.py": "ac98d9cc1542f19d5250ff70016c8a0698dc7ef4f84d87c99eaa8005ef1c9f48"
+  },
+  "completed_stage": [
+    "input hashes and sole complete 22-type leaf",
+    "raw h, derivative inverse, 22 field square identities, trace and weighted form",
+    "complete count matrix and target reconstructed from ordinary and frame data",
+    "full left transform, RREF structure and complete affine parametrization",
+    "raw diagonal reconstruction and every weighted-kernel and Cauchy pair certificate",
+    "all capacities and sixteen fixed rank-two triple certificates",
+    "complete source-256 leaf excluded by the verified count identity and zero-row pair obstruction"
+  ],
+  "raw_derivative_inverse_mod_quartic_ascending": [
+    "-3294030045/381160964096",
+    "1802366723/762321928192",
+    "-39086669/190580482048",
+    "4322815/762321928192"
+  ],
+  "raw_trace_weight_ascending": [
+    "1014886755/2977820032",
+    "-568642493/5955640064",
+    "12865987/1488910016",
+    "-1479937/5955640064"
+  ],
+  "positive_trace_form_ldl_diagonal": [
+    "1147/49016",
+    "243/1147",
+    "14/27",
+    "64/63"
+  ],
+  "rank_certificate": {
+    "row_rank": 11,
+    "augmented_row_rank": 11,
+    "affine_dimension": 11,
+    "left_transform_verified": true,
+    "independent_free_kernel_columns_verified": 11
+  },
+  "raw_projector_diagonal_verified_count": 22,
+  "raw_weighted_kernel_verified_pair_count": 253,
+  "exact_Cauchy_sign_certificate_verified_count": 506,
+  "complementary_zero_row_pair_verified_count": 16,
+  "within_type_capacity_verified_count": 22,
+  "fixed_rank_two_triple_certificate_verified_count": 16,
+  "closure_certificate": {
+    "identity_coefficient_by_type": {
+      "33": "1",
+      "182": "-1",
+      "522": "1",
+      "550": "1",
+      "1331": "1"
+    },
+    "identity_target": "10",
+    "identity_left_multiplier_on_full_17_count_rows": [
+      "-572691259786687/7456402348432",
+      "0",
+      "0",
+      "-3920447066299/466025146777",
+      "26670515345095/3728201174216",
+      "-12677771210161/1864100587108",
+      "11259242977369/1864100587108",
+      "414163195799/477209750299648",
+      "115628851/30775812608",
+      "8065/248096",
+      "-25/256",
+      "23883/7939072",
+      "0",
+      "-81/256",
+      "0",
+      "0",
+      "0"
+    ],
+    "required_capacity": {
+      "33": 8,
+      "522": 1,
+      "550": 1,
+      "1331": 1
+    },
+    "required_zero_residual_kernel": {
+      "33,550": "2",
+      "33,1331": "0"
+    },
+    "forced_present_type": 33,
+    "forced_present_lower_bound": 7,
+    "consequently_absent_type": [
+      550,
+      1331
+    ],
+    "final_count_identity_left_side_upper_bound": 9,
+    "final_count_identity_target": 10,
+    "proof": "The identity and singleton capacities force n33>=7. Its occurrence forbids 550 and 1331 by complementary zero rows and G=2,0. The identity then gives 10=n33-n182+n522<=8+1=9."
+  },
+  "inherited_premise": "The hash-bound prior frame audit establishes the sole complete surviving source-256 field leaf; this audit does not rerun earlier global spectral/deletion enumeration.",
+  "complete_old_leaf_coverage_verified": true,
+  "allowed_deletion_index": [
+    0,
+    3,
+    10,
+    33,
+    39,
+    40,
+    43,
+    70,
+    84,
+    149,
+    176,
+    182,
+    371,
+    380,
+    522,
+    550,
+    682,
+    1012,
+    1045,
+    1331,
+    1351,
+    1379
+  ],
+  "auditor_sha256": "9ca237762855ebacc68df21adf7f9dc3a7b760873952a41d559862b58de01165",
+  "cpu_seconds_including_import_before_output": 0.106999
+}

@@ -1,0 +1,756 @@
+{
+  "scope": "B24 source129 sole surviving quadratic leaf; four original types, six full coefficient rows, all nine occurring pair types and 28 local sign cases",
+  "source_id": 129,
+  "assessment_complete": true,
+  "independent_audit_complete": false,
+  "budget_whole_process_cpu_seconds": 1,
+  "working_cpu_deadline_seconds_including_import": 0.75,
+  "input_sha256": {
+    "spectral_quadratic_field_pair_preflight_theory_audit.md": "1df068e67039d664262e705fff8f9bbe6369f61b7652370f308e333d0aef78df",
+    "spectral_quadratic_field_extension.py": "f2245c3cfd8801864eebe4537e806db4f0f22851345ad914d30732c28a462388",
+    "spectral_quadratic_field_extension_profile.py": "81eb8daaeb9faf8e1c1de14659b23976ff5dd1e34a73270e1262132e34ca8d73",
+    "spectral_quadratic_field_extension_profile.json": "1afc7ca358bcd83ae3dc73374e45a2d21b17003079f6eedb7a376f504c91ee9f",
+    "spectral_quadratic_field_extension_frame.py": "082623572b51352355cf6e8cc9b07baded96291f69283a9085dd0b7f8348d998",
+    "spectral_quadratic_field_extension_frame.json": "75a2a64284b1c0cf9ae843a49cadda540d37d9374cd75bfd22ab6a122a589c27",
+    "spectral_quadratic_field_extension_audit.py": "f082b0b6add1bf69ab42b102ed97c94e053ae8a8ea3b3e096900d7e89b1eea26",
+    "spectral_quadratic_field_extension_audit.json": "c077025c268a466e7c3a3a049b8bceb14b0b1e63cb0c1490f28caaee7b113747",
+    "spectral_resultant_squareclass_profile.json": "23c7f2e6e20dc08bc0f379e725eec74b364dfef287b6798252252979626d76ff",
+    "spectral_rank_one_odd.json": "669c347a4946c677924161a9bf42fb6721148b7660ee5e56d9731e6886e9330e",
+    "spectral_deletion_resume_record/e6ebdfce8059b99a601c45a0231f435fea5177de90c1bad5788ee0c44b2b9162.json": "4f4b54c9b510617469296d5f73cb4b2dcd958b92eb182b95b78a38907ccc3afb"
+  },
+  "failure": null,
+  "new_square_decisions_run": false,
+  "linear_programs_run": false,
+  "integer_or_polynomial_factorization_run": false,
+  "sign_assignment_search_run": false,
+  "other_parent_arithmetic_run": false,
+  "inherited_leaf_identity": {
+    "inherited_projection_identity": {
+      "inherited_branch_index": 0,
+      "support_case_index": 1,
+      "family": "rank_one",
+      "source_file": "spectral_rank_one_odd.json",
+      "source_sha256": "669c347a4946c677924161a9bf42fb6721148b7660ee5e56d9731e6886e9330e",
+      "projection_joint_class_index": 1
+    },
+    "joint_leaf_index": 1,
+    "field_class_index_by_factor": [
+      1
+    ],
+    "allowed_deletion_index": [
+      2,
+      7,
+      41,
+      60
+    ],
+    "configuration_status": "rationally feasible"
+  },
+  "complete_incoming_parent_coverage_bound": true,
+  "count_system": {
+    "allowed_deletion_index": [
+      2,
+      7,
+      41,
+      60
+    ],
+    "full_column_by_allowed_index": [
+      [
+        "1",
+        "-1",
+        "-10",
+        "5",
+        "23",
+        "1"
+      ],
+      [
+        "1",
+        "-1",
+        "-10",
+        "7",
+        "15",
+        "-12"
+      ],
+      [
+        "1",
+        "-1",
+        "-10",
+        "11",
+        "11",
+        "-2"
+      ],
+      [
+        "1",
+        "-1",
+        "-10",
+        "14",
+        "2",
+        "16"
+      ]
+    ],
+    "full_target": [
+      "59",
+      "-59",
+      "-590",
+      "332",
+      "1260",
+      "0"
+    ],
+    "ordinary_rank": 3,
+    "coefficient_rank": 4,
+    "augmented_rank": 4,
+    "ordinary_affine_base": [
+      "49",
+      "23/4",
+      "17/4",
+      "0"
+    ],
+    "ordinary_affine_direction": [
+      "1",
+      "-3/4",
+      "-5/4",
+      "1"
+    ],
+    "parameter": "n60",
+    "norm_row_affine_constant": "-57/2",
+    "norm_row_affine_slope": "57/2",
+    "unique_count": [
+      "50",
+      "5",
+      "3",
+      "1"
+    ],
+    "row_multiplier_by_type": [
+      [
+        "-6/19",
+        "0",
+        "0",
+        "-1/38",
+        "7/114",
+        "2/57"
+      ],
+      [
+        "109/19",
+        "0",
+        "0",
+        "-27/76",
+        "-13/76",
+        "-1/38"
+      ],
+      [
+        "-443/57",
+        "0",
+        "0",
+        "131/228",
+        "49/228",
+        "-5/114"
+      ],
+      [
+        "191/57",
+        "0",
+        "0",
+        "-11/57",
+        "-2/19",
+        "2/57"
+      ]
+    ],
+    "type7_count_row_multiplier": [
+      "109/19",
+      "0",
+      "0",
+      "-27/76",
+      "-13/76",
+      "-1/38"
+    ],
+    "type7_forced_count": "5"
+  },
+  "projector": {
+    "full_minimal_polynomial_descending": [
+      "1",
+      "-46",
+      "694",
+      "-2860",
+      "-15959",
+      "110330"
+    ],
+    "characteristic_factor": [
+      {
+        "polynomial_descending": [
+          "1",
+          "5"
+        ],
+        "multiplicity": 41
+      },
+      {
+        "polynomial_descending": [
+          "1",
+          "-17"
+        ],
+        "multiplicity": 1
+      },
+      {
+        "polynomial_descending": [
+          "1",
+          "-11"
+        ],
+        "multiplicity": 15
+      },
+      {
+        "polynomial_descending": [
+          "1",
+          "-23",
+          "118"
+        ],
+        "multiplicity": 1
+      }
+    ],
+    "h_polynomial_ascending_by_type": [
+      [
+        "12391",
+        "-5130",
+        "752",
+        "-46",
+        "1"
+      ],
+      [
+        "12087",
+        "-5114",
+        "752",
+        "-46",
+        "1"
+      ],
+      [
+        "11671",
+        "-5082",
+        "752",
+        "-46",
+        "1"
+      ],
+      [
+        "11263",
+        "-5058",
+        "752",
+        "-46",
+        "1"
+      ]
+    ],
+    "quadratic_factor_descending": [
+      "1",
+      "-23",
+      "118"
+    ],
+    "beta_ascending_by_type": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "13",
+        "-1"
+      ],
+      [
+        "15",
+        "-1"
+      ],
+      [
+        "17",
+        "-1"
+      ]
+    ],
+    "reference_weight_ascending": [
+      "-142/17157",
+      "47/34314"
+    ],
+    "trace_matrix": [
+      [
+        "9/602",
+        "127/602"
+      ],
+      [
+        "127/602",
+        "1859/602"
+      ]
+    ],
+    "count_gram_matrix": [
+      [
+        "1859",
+        "-127"
+      ],
+      [
+        "-127",
+        "9"
+      ]
+    ],
+    "weighted_trace_matrix": [
+      [
+        "2/7",
+        "29/7"
+      ],
+      [
+        "29/7",
+        "431/7"
+      ]
+    ],
+    "quadratic_projector_type_kernel": [
+      [
+        "9/602",
+        "-5/301",
+        "4/301",
+        "13/301"
+      ],
+      [
+        "-5/301",
+        "39/301",
+        "29/301",
+        "19/301"
+      ],
+      [
+        "4/301",
+        "29/301",
+        "37/301",
+        "45/301"
+      ],
+      [
+        "13/301",
+        "19/301",
+        "45/301",
+        "71/301"
+      ]
+    ],
+    "weighted_quadratic_type_kernel": [
+      [
+        "2/7",
+        "-3/7",
+        "1/7",
+        "5/7"
+      ],
+      [
+        "-3/7",
+        "15/7",
+        "9/7",
+        "3/7"
+      ],
+      [
+        "1/7",
+        "9/7",
+        "11/7",
+        "13/7"
+      ],
+      [
+        "5/7",
+        "3/7",
+        "13/7",
+        "23/7"
+      ]
+    ],
+    "rational17_unnormalized_diagonal": [
+      "32",
+      "0",
+      "128",
+      "128"
+    ],
+    "rational17_normalization": "2112",
+    "rational17_amplitude_numerator": [
+      1,
+      0,
+      2,
+      2
+    ],
+    "rational17_amplitude_squared_denominator": 66,
+    "rational17_diagonal": [
+      "1/66",
+      "0",
+      "2/33",
+      "2/33"
+    ],
+    "eleven_diagonal": [
+      "23/84",
+      "5/28",
+      "11/84",
+      "1/42"
+    ],
+    "minus5_diagonal": [
+      "1317/1892",
+      "119/172",
+      "1297/1892",
+      "643/946"
+    ],
+    "common_quadratic_coordinate_switch": "One rational sign per coordinate, shared at both embeddings; beta is then fixed by type",
+    "rational17_coordinate_sign": "Independent sigma_v for every nonzero coordinate, including coordinates of the same type",
+    "rational17_zero_row_type": [
+      7
+    ]
+  },
+  "local_pair": [
+    {
+      "type_pair": [
+        2,
+        2
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-1/66",
+          "eleven_off_diagonal": "-5/84",
+          "minus5_off_diagonal": "113/1892",
+          "eleven_two_by_two_determinant": "1/14",
+          "minus5_two_by_two_determinant": "455/946",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "1/66",
+          "eleven_off_diagonal": "-17/168",
+          "minus5_off_diagonal": "269/3784",
+          "eleven_two_by_two_determinant": "29/448",
+          "minus5_two_by_two_determinant": "14515/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-1/66",
+          "eleven_off_diagonal": "11/168",
+          "minus5_off_diagonal": "-247/3784",
+          "eleven_two_by_two_determinant": "95/1344",
+          "minus5_two_by_two_determinant": "14539/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "1/66",
+          "eleven_off_diagonal": "1/42",
+          "minus5_off_diagonal": "-51/946",
+          "eleven_two_by_two_determinant": "25/336",
+          "minus5_two_by_two_determinant": "3645/7568",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        2,
+        7
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "-1/28",
+          "minus5_off_diagonal": "9/172",
+          "eleven_two_by_two_determinant": "1/21",
+          "minus5_two_by_two_determinant": "453/946",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "5/56",
+          "minus5_off_diagonal": "-25/344",
+          "eleven_two_by_two_determinant": "55/1344",
+          "minus5_two_by_two_determinant": "14419/30272",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        2,
+        41
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-1/33",
+          "eleven_off_diagonal": "-5/168",
+          "minus5_off_diagonal": "177/3784",
+          "eleven_two_by_two_determinant": "47/1344",
+          "minus5_two_by_two_determinant": "14379/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "1/33",
+          "eleven_off_diagonal": "-19/168",
+          "minus5_off_diagonal": "263/3784",
+          "eleven_two_by_two_determinant": "31/1344",
+          "minus5_two_by_two_determinant": "14299/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-1/33",
+          "eleven_off_diagonal": "2/21",
+          "minus5_off_diagonal": "-37/473",
+          "eleven_two_by_two_determinant": "3/112",
+          "minus5_two_by_two_determinant": "3565/7568",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "1/33",
+          "eleven_off_diagonal": "1/84",
+          "minus5_off_diagonal": "-105/1892",
+          "eleven_two_by_two_determinant": "1/28",
+          "minus5_two_by_two_determinant": "897/1892",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        2,
+        60
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-1/33",
+          "eleven_off_diagonal": "-11/168",
+          "minus5_off_diagonal": "199/3784",
+          "eleven_two_by_two_determinant": "1/448",
+          "minus5_two_by_two_determinant": "14239/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "1/33",
+          "eleven_off_diagonal": "-25/168",
+          "minus5_off_diagonal": "285/3784",
+          "eleven_two_by_two_determinant": "-1/64",
+          "minus5_two_by_two_determinant": "14151/30272",
+          "passes_both_projector_pair_bounds": false
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-1/33",
+          "eleven_off_diagonal": "5/84",
+          "minus5_off_diagonal": "-137/1892",
+          "eleven_two_by_two_determinant": "1/336",
+          "minus5_two_by_two_determinant": "3541/7568",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "1/33",
+          "eleven_off_diagonal": "-1/42",
+          "minus5_off_diagonal": "-47/946",
+          "eleven_two_by_two_determinant": "1/168",
+          "minus5_two_by_two_determinant": "1781/3784",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        7,
+        7
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "-11/56",
+          "minus5_off_diagonal": "23/344",
+          "eleven_two_by_two_determinant": "-3/448",
+          "minus5_two_by_two_determinant": "1305/2752",
+          "passes_both_projector_pair_bounds": false
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "-1/14",
+          "minus5_off_diagonal": "-5/86",
+          "eleven_two_by_two_determinant": "3/112",
+          "minus5_two_by_two_determinant": "327/688",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        7,
+        41
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "-1/7",
+          "minus5_off_diagonal": "2/43",
+          "eleven_two_by_two_determinant": "1/336",
+          "minus5_two_by_two_determinant": "3573/7568",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "-1/56",
+          "minus5_off_diagonal": "-27/344",
+          "eleven_two_by_two_determinant": "31/1344",
+          "minus5_two_by_two_determinant": "14171/30272",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        7,
+        60
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "-5/56",
+          "minus5_off_diagonal": "9/344",
+          "eleven_two_by_two_determinant": "-5/1344",
+          "minus5_two_by_two_determinant": "14215/30272",
+          "passes_both_projector_pair_bounds": false
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": null,
+          "rational17_off_diagonal": "0",
+          "eleven_off_diagonal": "1/28",
+          "minus5_off_diagonal": "-17/172",
+          "eleven_two_by_two_determinant": "1/336",
+          "minus5_two_by_two_determinant": "3485/7568",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        41,
+        41
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-2/33",
+          "eleven_off_diagonal": "-13/168",
+          "minus5_off_diagonal": "57/3784",
+          "eleven_two_by_two_determinant": "5/448",
+          "minus5_two_by_two_determinant": "14219/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "2/33",
+          "eleven_off_diagonal": "-41/168",
+          "minus5_off_diagonal": "229/3784",
+          "eleven_two_by_two_determinant": "-19/448",
+          "minus5_two_by_two_determinant": "14115/30272",
+          "passes_both_projector_pair_bounds": false
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-2/33",
+          "eleven_off_diagonal": "1/21",
+          "minus5_off_diagonal": "-52/473",
+          "eleven_two_by_two_determinant": "5/336",
+          "minus5_two_by_two_determinant": "315/688",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "2/33",
+          "eleven_off_diagonal": "-5/42",
+          "minus5_off_diagonal": "-61/946",
+          "eleven_two_by_two_determinant": "1/336",
+          "minus5_two_by_two_determinant": "3525/7568",
+          "passes_both_projector_pair_bounds": true
+        }
+      ]
+    },
+    {
+      "type_pair": [
+        41,
+        60
+      ],
+      "case": [
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-2/33",
+          "eleven_off_diagonal": "-2/21",
+          "minus5_off_diagonal": "3/473",
+          "eleven_two_by_two_determinant": "-1/168",
+          "minus5_two_by_two_determinant": "41/88",
+          "passes_both_projector_pair_bounds": false
+        },
+        {
+          "seidel_entry": -1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "2/33",
+          "eleven_off_diagonal": "-11/42",
+          "minus5_off_diagonal": "49/946",
+          "eleven_two_by_two_determinant": "-11/168",
+          "minus5_two_by_two_determinant": "1753/3784",
+          "passes_both_projector_pair_bounds": false
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": -1,
+          "rational17_off_diagonal": "-2/33",
+          "eleven_off_diagonal": "5/168",
+          "minus5_off_diagonal": "-449/3784",
+          "eleven_two_by_two_determinant": "1/448",
+          "minus5_two_by_two_determinant": "13679/30272",
+          "passes_both_projector_pair_bounds": true
+        },
+        {
+          "seidel_entry": 1,
+          "rational_sign_product": 1,
+          "rational17_off_diagonal": "2/33",
+          "eleven_off_diagonal": "-23/168",
+          "minus5_off_diagonal": "-277/3784",
+          "eleven_two_by_two_determinant": "-1/64",
+          "minus5_two_by_two_determinant": "13943/30272",
+          "passes_both_projector_pair_bounds": false
+        }
+      ]
+    }
+  ],
+  "local_pair_count": 9,
+  "local_sign_case_count": 28,
+  "capacity_certificate": {
+    "type_index": 7,
+    "forced_count": "5",
+    "rational17_zero_diagonal_and_row": true,
+    "weighted_quadratic_diagonal": "15/7",
+    "scaled_eleven_diagonal": "20/7",
+    "scaled_eleven_off_diagonal_upper_bound": "-8/7",
+    "integer_capacity": 3,
+    "forced_count_exceeds_capacity": true,
+    "all_ones_scaled_quadratic_form_upper_bound": "-60/7",
+    "all_ones_unscaled_quadratic_form_upper_bound": "-15/28",
+    "bound_formula": "4*n7*(7-2*n7)/7 for 16*P11; positivity requires n7<=7/2"
+  },
+  "retained_leaf_contradiction_verified": true,
+  "parent_exclusion_follows_conditional_on_independent_audit": true,
+  "producer_sha256": "d05f3ec2959a21b304d7a1f4d23f15add24f6bb625be8b7920e5dae9841e0de0",
+  "elapsed_cpu_seconds_including_import_before_output": 0.083103
+}

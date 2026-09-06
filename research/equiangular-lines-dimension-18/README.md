@@ -10,7 +10,7 @@
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
 * 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类筛选剩 9 个；三维谱投影与共同正交关系又排除一个完整谱，通用投影支撑再排除两个，现剩 6 个。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1682 项，现余 36 项，其中 26 项有简单整数根、10 项没有。最新一批在十五个秩一父谱上加入二次域平方类与共轭帧条件，排除十三个；另以投影容量至多二而必需人数为四的矛盾排除候选 120。形式候选尚未证明可实现。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1688 项，现余 30 项，其中 21 项有简单整数根、9 项没有。最新一批用二次域帧证书排除 673、712，用投影零行和人数容量排除 129、235、256，再以四维格结构及秩矛盾排除 676。形式候选尚未证明可实现。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
 * 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
 * 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
@@ -46,7 +46,13 @@
 | [`work/spectral_exclusion_summary_frame.md`](work/spectral_exclusion_summary_frame.md) | 第二十批联合审计，78 项历史存留 |
 | [`work/spectral_exclusion_summary_frame_extension.md`](work/spectral_exclusion_summary_frame_extension.md) | 第二十一批联合审计，54 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic.md](work/spectral_exclusion_summary_quadratic.md) | 第二十二批联合审计，50 项历史存留 |
-| [work/spectral_exclusion_summary_quadratic_extension.md](work/spectral_exclusion_summary_quadratic_extension.md) | 当前联合审计，累计排除 1682 项、存留 36 项 |
+| [work/spectral_exclusion_summary_quadratic_extension.md](work/spectral_exclusion_summary_quadratic_extension.md) | 第二十三批联合审计，36 项历史存留 |
+| [work/spectral_exclusion_summary_pair_capacity.md](work/spectral_exclusion_summary_pair_capacity.md) | 当前联合审计，累计排除 1688 项、存留 30 项 |
+| [work/spectral_quadratic_field_remaining_profile.md](work/spectral_quadratic_field_remaining_profile.md) | 五个秩一余项的二次域分类与完整帧检查，排除 673、712 |
+| [work/spectral_quadratic_field_pair_preflight.md](work/spectral_quadratic_field_pair_preflight.md) | 必需五点违反投影容量三，完整排除 129 |
+| [work/spectral_number_field_pair_support_extension.md](work/spectral_number_field_pair_support_extension.md) | 谱投影零行迫使非对角元为二，完整排除 235 |
+| [work/spectral_number_field_last_high_source256.md](work/spectral_number_field_last_high_source256.md) | 零行禁对与投影容量矛盾，排除最后一个纯高次候选 256 |
+| [work/spectral_number_field_pair_support_146_preflight.md](work/spectral_number_field_pair_support_146_preflight.md) | 源 146 的另一分支缩至三个必要计数，父谱仍未排除 |
 | [work/spectral_quadratic_field_extension_profile.md](work/spectral_quadratic_field_extension_profile.md) | 十五个秩一父谱的二次域分片，完整排除十三个；另十三个尚未分类 |
 | [work/spectral_number_field_pair_support_preflight.md](work/spectral_number_field_pair_support_preflight.md) | 投影两点条件将类型容量限制为二，完整排除候选 120 |
 | [work/spectral_number_field_cross_factor.md](work/spectral_number_field_cross_factor.md) | 跨因子正交保留源 120，计数整性仅排除源 146 的一个分支 |
@@ -116,7 +122,11 @@
 | [work/local_graph_three_double_k2_initial.md](work/local_graph_three_double_k2_initial.md) | 双边二计数的十一标签与完整双锚点投影表，保留原始存留状态 |
 | [work/local_graph_three_double_k2_short_b.md](work/local_graph_three_double_k2_short_b.md) | 六个秩九标签的短 B 型点均不可出现 |
 | [work/local_graph_three_double_k2_axis_preflight.md](work/local_graph_three_double_k2_axis_preflight.md) | 八个半旋量点与两轴迫使 E7 矛盾，完整排除六标签；其余五标签尚存 |
+| [work/local_graph_three_double_k2_remaining_preflight.md](work/local_graph_three_double_k2_remaining_preflight.md) | 其余五标签的真实根扩张；179 条旧必要计数仍保留 |
 | [work/spectral_source676_preflight.md](work/spectral_source676_preflight.md) | 谱 676 的两种权重计数、四维偶格判别式及主要投影至多三个位置 |
+| [work/spectral_source676_fiber.md](work/spectral_source676_fiber.md) | 重复投影的正核与框架能量排除权重五分支 |
+| [work/spectral_source676_pair_lattice.md](work/spectral_source676_pair_lattice.md) | 两个主要位置确定完整四维格与剩余删除类型 |
+| [work/spectral_source676_closure.md](work/spectral_source676_closure.md) | 四十四点被限制在十六维而违反迹界，完整排除 676 |
 | [`work/pillar_four_bound.md`](work/pillar_four_bound.md) | 59 条迫使负团至少四；四负团下单柱总数 14 至 38 |
 | [`work/pillar_five_frame.md`](work/pillar_five_frame.md) | 五负团下每个大柱至多十三条的完整证明 |
 | [`work/spectral_lattice_code.md`](work/spectral_lattice_code.md) | 整数关系的二元、三元码与短码字根证书 |
@@ -182,3 +192,5 @@
 同日第二十二批完成十二个二次域父谱的精确平方类及共轭帧检查，新增排除源 27、259、1190；另由候选 69 的两个谱投影零行推出非法的零 Seidel 元，关闭其最后分支。联合审计固定累计排除 1668 项、存留 50 项。聚合行对称条件的无排除结果原样归档，并完成双边二计数十一种实际锚点标签的 396 个单点投影检查；该局部几何分支仍未排除。
 
 同日第二十三批在十五个秩一父谱上完成二次域分类及完整共轭帧检查，568 个联合叶的 566 份 Farkas 证书与两份有理见证全部通过独审，新增排除十三个谱。候选 120 的投影正半定性又要求四个必需顶点两两有相反符号，给出第十四个新增排除；联合存留为 36 项。局部双边二计数分支以纯理论完整排除六个秩九标签，另五标签尚存。跨因子条件的无父谱排除结果及谱 676 的联合格结构一并归档，原问题仍未解决。
+
+同日第二十四批完整处理五个秩一二次域余项，以 626 份完整帧 Farkas 证书及三份有理见证新增排除 673、712；投影零行与容量短证明另排除 129、235、256。谱 676 的重复投影、四维格基与框架能量形成完整解析排除链，最终得到四十四点的十六维秩矛盾。六项新增互不重叠，联合存留降至 30 项；没有简单整数根的九项均含简单二次因子。源 146 与局部双边二计数剩余标签的部分结构加强一并归档，原问题仍未解决。

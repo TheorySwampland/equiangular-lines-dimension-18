@@ -1,0 +1,9 @@
+# Source-256 execution record
+
+The producer was executed once through `uv run python`, with `/usr/bin/time -lp` as a timing wrapper. The mathematical process completed successfully and wrote a complete [preflight result](spectral_number_field_last_high_source256_preflight.json), followed by the completion line in [the run log](spectral_number_field_last_high_source256_preflight_run.log).
+
+The producer reported 0.053840 process CPU seconds before JSON output and 0.054615 process CPU seconds including imports and writing the JSON output. The latter is a checkpoint immediately before the final completion-line formatting, hashing and terminal output; those final operations are outside that measured checkpoint. A profiling timer remained active through final output with a two-second total process CPU limit. The computation deadline was 1.5 seconds to reserve time for output. The result was complete, with no deadline exception.
+
+The timing wrapper wrote `real 0.07`, `user 0.05`, and `sys 0.00` to [its time record](spectral_number_field_last_high_source256_preflight_time.txt). These values are rounded and include launcher overhead. After the child completed, the wrapper emitted `time: sysctl kern.clockrate: Operation not permitted` and returned exit status 1. This wrapper failure did not cause a second mathematical run. The producer's completion and output are recorded independently of the wrapper's exit status.
+
+The completed JSON SHA-256 is `b6b3860c650512d121ae49c360fb6ebc6fd3a2174d1c56464bb113ddef26f898`. The producer and its JSON are preserved as preflight artifacts: the JSON's `parent_excluded` and `independent_numerical_audit_complete` fields remain false. A later source exclusion must be recorded by a separate completed proof and audit, rather than changing these historical fields.
