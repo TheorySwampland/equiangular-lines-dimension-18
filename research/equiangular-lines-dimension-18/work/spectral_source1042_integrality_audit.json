@@ -1,0 +1,226 @@
+{
+  "scope": "Independent scalar audit of source 1042's sole B26 leaf and B27 certificate",
+  "batch": "B27",
+  "source_id": 1042,
+  "selected_source_id": [
+    1042
+  ],
+  "completed_source_id": [
+    1042
+  ],
+  "excluded_source_id": [
+    1042
+  ],
+  "pending_source_id": [],
+  "budget_whole_process_cpu_seconds": 1,
+  "working_cpu_deadline_seconds_including_import": 0.75,
+  "complete": true,
+  "audit": "pass",
+  "excluded": true,
+  "failure": null,
+  "input_sha256": {
+    "spectral_source1042_integrality.py": "23c36dbe8aea865f638fcc868af5697da4705d3ed3212ef034501514320aed71",
+    "spectral_source1042_integrality.json": "1ade35b68bdbc89afe08d8951bdbcc5a02f1cf471416487891f38ba793f052c6",
+    "spectral_quadratic_field_last_input.json": "0ac1128d56211d955a88587310cdd44eebbc94cb0969304b942c5cc2f532f2dd",
+    "spectral_quadratic_field_last_audit.json": "0a228e3115e38489cb8cfc0c078f0a1feafbe04d13e384f8829a3ff1721c4daf",
+    "spectral_quadratic_field_last_frame.json": "96d93ac8cd3f81095270807144fd2aa2c107ed454d9831b4a9c422659e115cae",
+    "spectral_deletion_resume_record/129e815f4849c1a1ef24b3285ad957ea56bfe5dc993455d912c9522c9afee78d.json": "b1882b180524eca9237f59f3f723d86541eb6efd65f80f21bca29259d8b3a1f6"
+  },
+  "completed_stage": [
+    "frozen bytes and exact sole-leaf identity independently bound",
+    "all emitted fields independently rebuilt from ordinary data and frozen leaf"
+  ],
+  "producer_or_helper_imported": false,
+  "old_mathematical_certificates_replayed": false,
+  "classification_run": false,
+  "enumeration_run": false,
+  "linear_programs_run": false,
+  "factorization_run": false,
+  "independent_binomial_normalization_used": true,
+  "independent_discriminant_norm_formula_used": true,
+  "inherited_coverage": {
+    "frozen_batch": "B26",
+    "verified_leaf_count": 599,
+    "previously_excluded_leaf_count": 598,
+    "retained_leaf_count": 1,
+    "inherited_leaf": {
+      "inherited_projection_identity": {
+        "inherited_branch_index": 0,
+        "support_case_index": 1,
+        "family": "rank_one",
+        "source_file": "spectral_rank_one_odd.json",
+        "source_sha256": "669c347a4946c677924161a9bf42fb6721148b7660ee5e56d9731e6886e9330e",
+        "projection_joint_class_index": 0
+      },
+      "joint_leaf_index": 2,
+      "field_class_index_by_factor": [
+        2
+      ],
+      "allowed_deletion_index": [
+        6,
+        13,
+        21,
+        22,
+        77,
+        82,
+        124,
+        170,
+        195,
+        257,
+        330,
+        381,
+        385,
+        458,
+        545,
+        605
+      ],
+      "configuration_status": "rationally feasible"
+    },
+    "scope_and_complete_flags_verified": true,
+    "prior_certificates_mathematically_replayed": false
+  },
+  "leaf_identity": {
+    "inherited_projection_identity": {
+      "inherited_branch_index": 0,
+      "support_case_index": 1,
+      "family": "rank_one",
+      "source_file": "spectral_rank_one_odd.json",
+      "source_sha256": "669c347a4946c677924161a9bf42fb6721148b7660ee5e56d9731e6886e9330e",
+      "projection_joint_class_index": 0
+    },
+    "joint_leaf_index": 2,
+    "field_class_index_by_factor": [
+      2
+    ],
+    "allowed_deletion_index": [
+      6,
+      13,
+      21,
+      22,
+      77,
+      82,
+      124,
+      170,
+      195,
+      257,
+      330,
+      381,
+      385,
+      458,
+      545,
+      605
+    ]
+  },
+  "full_matrix_entry_count_checked": 128,
+  "norm_value_count_checked": 16,
+  "raw_h_polynomial_count_checked": 16,
+  "projector_diagonal_count_checked": 16,
+  "all_producer_output_fields_checked": true,
+  "parity_certificate": {
+    "modulus": 2,
+    "row_multiplier": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "column_product": [
+      0,
+      -10,
+      -40,
+      -8,
+      34,
+      24,
+      -24,
+      -16,
+      -54,
+      30,
+      -22,
+      112,
+      -76,
+      102,
+      -156,
+      224
+    ],
+    "target_product": -209,
+    "column_residue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "target_residue": 1,
+    "no_integer_solution": true
+  },
+  "support_certificate": {
+    "eigenvalue": 13,
+    "minimal_derivative_at_eigenvalue": 2304,
+    "unnormalized_diagonal_by_allowed_index": [
+      0,
+      0,
+      256,
+      256,
+      0,
+      256,
+      0,
+      0,
+      0,
+      0,
+      256,
+      256,
+      0,
+      0,
+      0,
+      0
+    ],
+    "projector_diagonal_by_allowed_index": [
+      "0",
+      "0",
+      "1/9",
+      "1/9",
+      "0",
+      "1/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/9",
+      "1/9",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "projector_trace": 1,
+    "positive_deletion_index": [
+      21,
+      22,
+      82,
+      330,
+      381
+    ],
+    "positive_projector_diagonal": "1/9",
+    "forced_actual_support_count": 9,
+    "principal_seidel_absolute_row_sum_bound": 8,
+    "eigenvalue_exceeds_row_sum_bound": true,
+    "applies_only_after_new_leaf_restriction": true
+  },
+  "auditor_sha256": "a61199fc121a4f72f1c4654c68d23a5bda2004ac678f4971f6e3bbfc14b66bb9",
+  "elapsed_cpu_seconds_including_import_before_output": 0.121835
+}
