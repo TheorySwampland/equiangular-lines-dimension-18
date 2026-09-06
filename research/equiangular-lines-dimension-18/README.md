@@ -9,12 +9,12 @@
 * 已用两套独立程序证明所重建的 57 线样本在原 18 维中不可扩展。
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
-* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类、投影支撑与几何条件逐步排除。最新的两个简单特征向量正交矛盾排除一般源 24（旧整数编号 27），现剩 4 个整数谱。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1711 项，现余 7 项：3、16、23、36、38、55、891，其中 5 项有简单整数根、2 项没有。最新一批以完整计数、特征向量行方程、投影容量与实际根格证明排除八项。全部适用的 28 个秩一二次域父谱均已分类，剩余形式谱的矩阵实现性仍未解决。
+* 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类、投影支撑与几何条件逐步排除。最新的整数投影与核心几何证明排除一般源 3、36，现剩两个整数谱 38、55。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1716 项，现余 2 项：38、55，均为整数谱且有简单整数根。最新一批以整数投影、完整计数及正交几何证明排除 3、16、23、36、891，至此所有非整数谱均已排除。全部适用的 28 个秩一二次域父谱均已分类，两个剩余谱的矩阵实现性仍未解决。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
 * 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
 * 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
-* 双边模式中，高型与中型点总数为三的整个分支已经排除。总数二时，实际根格为 \(D_6\oplus A_3\) 的六个锚点标签也已排除：点数与轴容量迫使二十四个满四面体残量，再由七维 \(E_7\) 对偶范数矛盾闭合。其余五个标签仍未排除。整数谱 8 的两个重点只可能有 1 或 2 个共同负邻点，该父谱仍未排除。
+* 双边模式中，高型与中型点总数为三的整个分支已经排除。总数二时，实际根格为 \(D_6\oplus A_3\) 的六个锚点标签也已排除：点数与轴容量迫使二十四个满四面体残量，再由七维 \(E_7\) 对偶范数矛盾闭合。其余五个标签仍未排除。旧整数谱 8 的局部支撑结果现已由一般源 36 的完整排除加强。
 
 ## 入口
 
@@ -47,7 +47,18 @@
 | [`work/spectral_exclusion_summary_frame_extension.md`](work/spectral_exclusion_summary_frame_extension.md) | 第二十一批联合审计，54 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic.md](work/spectral_exclusion_summary_quadratic.md) | 第二十二批联合审计，50 项历史存留 |
 | [work/spectral_exclusion_summary_quadratic_extension.md](work/spectral_exclusion_summary_quadratic_extension.md) | 第二十三批联合审计，36 项历史存留 |
-| [work/spectral_exclusion_summary_projector_geometry.md](work/spectral_exclusion_summary_projector_geometry.md) | 当前联合审计，累计排除 1711 项、存留 7 项 |
+| [work/spectral_exclusion_summary_integral_projection.md](work/spectral_exclusion_summary_integral_projection.md) | 当前联合审计，累计排除 1716 项、仅存整数谱 38、55 |
+| [work/spectral_integer_source3_rank_seven_projection.md](work/spectral_integer_source3_rank_seven_projection.md) | 完整四型的框架界与整数投影模五界矛盾，排除 3 |
+| [work/spectral_quadratic_field_source16_closure.md](work/spectral_quadratic_field_source16_closure.md) | 整数投影的一行平方和与完整计数矛盾，排除 16 |
+| [work/spectral_quadratic_field_source23_terminal_closure.md](work/spectral_quadratic_field_source23_terminal_closure.md) | 最后两种计数均违反正交投影容量，排除 23 |
+| [work/spectral_integer_source36_closure.md](work/spectral_integer_source36_closure.md) | 三点与四点核心的投影矛盾，排除 36 |
+| [work/spectral_quadratic_field_no_integer_source891_geometry.md](work/spectral_quadratic_field_no_integer_source891_geometry.md) | 十八型计数与局部判别式迫出的人数下界矛盾，排除 891 |
+| [work/spectral_integer_source38_branch0_hand.md](work/spectral_integer_source38_branch0_hand.md) | 源 38 的联合类 0 排除，联合类 7 仍存留 |
+| [work/spectral_integer_source38_hand.md](work/spectral_integer_source38_hand.md) | 源 38 的完整七型计数及五纤维结构，父谱仍未排除 |
+| [work/spectral_integer_source55_hand_extension.md](work/spectral_integer_source55_hand_extension.md) | 源 55 的重点容量与共同正交见证，父谱仍未排除 |
+| [work/spectral_integer_source55_pair_parity_hand.md](work/spectral_integer_source55_pair_parity_hand.md) | 源 55 联合类 2 的类型 322 容量至多二 |
+| [work/spectral_integer_source55_type22_hand.md](work/spectral_integer_source55_type22_hand.md) | 源 55 联合类 0 的类型 22 容量至多十七，排除旧代表计数 |
+| [work/spectral_exclusion_summary_projector_geometry.md](work/spectral_exclusion_summary_projector_geometry.md) | 第二十七批历史联合审计，存留 7 项 |
 | [work/spectral_integer_source24_hand.md](work/spectral_integer_source24_hand.md) | 完整计数强制两个简单特征向量内积为奇数，排除一般源 24 |
 | [work/spectral_quadratic_field_no_integer_preflight_source25.md](work/spectral_quadratic_field_no_integer_preflight_source25.md) | 混合投影分母与两种根格矩矛盾，排除 25 |
 | [work/spectral_source75_rank_one_capacity_hand.md](work/spectral_source75_rank_one_capacity_hand.md) | 特征向量绝对值总和过小，排除 75 |
@@ -56,9 +67,9 @@
 | [work/spectral_quadratic_field_source263.md](work/spectral_quadratic_field_source263.md) | 完整计数、同型秩界与正交奇偶矛盾，排除 263 |
 | [work/spectral_source1042_integrality_hand.md](work/spectral_source1042_integrality_hand.md) | 完整八行计数的奇偶矛盾，排除 1042 |
 | [work/spectral_quadratic_field_no_integer_source1105_hand.md](work/spectral_quadratic_field_no_integer_source1105_hand.md) | 二次域本征向量逐行界与完整计数矛盾，排除 1105 |
-| [work/spectral_quadratic_field_source23_hand_refinement.md](work/spectral_quadratic_field_source23_hand_refinement.md) | 源 23 只剩一个受限叶，父谱仍未排除 |
-| [work/spectral_integer_source3_preflight.md](work/spectral_integer_source3_preflight.md) | 源 3 的唯一计数与秩二投影结构，仍未排除 |
-| [work/spectral_quadratic_field_no_integer_source891_hand.md](work/spectral_quadratic_field_no_integer_source891_hand.md) | 源 891 的整数计数和独立单行见证，尚无对称矩阵实现 |
+| [work/spectral_quadratic_field_source23_hand_refinement.md](work/spectral_quadratic_field_source23_hand_refinement.md) | 源 23 的历史受限叶归约，现由终局证明闭合 |
+| [work/spectral_integer_source3_preflight.md](work/spectral_integer_source3_preflight.md) | 源 3 的历史唯一计数与秩二投影结构 |
+| [work/spectral_quadratic_field_no_integer_source891_hand.md](work/spectral_quadratic_field_no_integer_source891_hand.md) | 源 891 的历史整数计数和独立单行见证 |
 | [work/spectral_exclusion_summary_last_quadratic.md](work/spectral_exclusion_summary_last_quadratic.md) | 第二十六批历史联合审计，存留 15 项 |
 | [work/spectral_quadratic_field_last_profile.md](work/spectral_quadratic_field_last_profile.md) | 最后四个秩一二次域父谱的完整分类与帧检查，排除 296、586、778 |
 | [work/spectral_integer_source4_preflight.md](work/spectral_integer_source4_preflight.md) | 七个零投影坐标的秩矛盾，排除一般谱 4、整数谱 28 |

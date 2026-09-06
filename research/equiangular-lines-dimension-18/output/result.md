@@ -1,6 +1,6 @@
 # 当前研究结果
 
-截至 2026-09-06，本单元**尚未判断 59 条等角线在 \(\mathbb R^{18}\) 中是否存在**。下列结果是可独立复验的部分进展，不构成最终解答。
+截至 2026-09-07，本单元**尚未判断 59 条等角线在 \(\mathbb R^{18}\) 中是否存在**。全部一般形式谱仅剩两个整数谱未排除。下列结果是可独立复验的部分进展，不构成最终解答。
 
 ## 已确立的结果
 
@@ -16,9 +16,9 @@
 
 6. **全局上界。** 已完整独立重建 \(N(18)\le59\)：精确枚举全部 44 个 60 阶候选，重建一次及二次删除数据并排除 39 个表格谱和四个例外，最后一个谱以初等正交投影与五点匹配矛盾排除。完整证明链见 [`upper-bound.md`](upper-bound.md)。因此本单元独立确立 \(57\le N(18)\le59\)。
 
-7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书先排除 16 个，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。简单特征值的 [`秩一平方类筛选`](../work/spectral_rank_one.md) 再排除其中三个；[三维特征投影](../work/spectral_rank_one_two_core.md) 又以完整三个联合平方类的正交矛盾排除整数谱 12（一般谱 689），[谱投影支撑检查](../work/spectral_projection_support.md) 又排除整数谱 6、18；[七点零投影秩矛盾](../work/spectral_integer_source4_preflight.md)排除整数谱 28（一般谱 4），最新[奇整数内积证明](../work/spectral_integer_source24_hand.md)再排除整数谱 27（一般谱 24）。现剩四个整数谱，仅通过必要条件。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
+7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书先排除 16 个，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。简单特征值的 [`秩一平方类筛选`](../work/spectral_rank_one.md) 再排除其中三个；[三维特征投影](../work/spectral_rank_one_two_core.md) 又以完整三个联合平方类的正交矛盾排除整数谱 12（一般谱 689），[谱投影支撑检查](../work/spectral_projection_support.md) 又排除整数谱 6、18；[七点零投影秩矛盾](../work/spectral_integer_source4_preflight.md)排除整数谱 28（一般谱 4），[奇整数内积证明](../work/spectral_integer_source24_hand.md)再排除整数谱 27（一般谱 24）。本批的[整数投影模五矛盾](../work/spectral_integer_source3_rank_seven_projection.md)与[核心投影证明](../work/spectral_integer_source36_closure.md)又完整排除一般源 3、36。现剩两个整数谱 38、55，仅通过必要条件。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般谱枚举与当前存留。** 一般必要谱条件已完整枚举为 **1718 个形式多项式**。所有已审计的条件合计排除 1711 项，现余 **7 个未排除谱**：3、16、23、36、38、55、891。其中五项具有简单整数根，两项没有。统一编号、每项的证明来源与重叠去重见 [当前联合审计](../work/spectral_exclusion_summary_projector_geometry.md)。这些形式谱均未证明可由 Seidel 矩阵实现。
+8. **一般谱枚举与当前存留。** 一般必要谱条件已完整枚举为 **1718 个形式多项式**。所有已审计的条件合计排除 1716 项，现余 **2 个未排除谱：38、55**。两者均为整数谱且具有简单整数根，所有非整数谱均已排除。统一编号、每项的证明来源与重叠去重见 [当前联合审计](../work/spectral_exclusion_summary_integral_projection.md)。这两个形式谱均未证明可由 Seidel 矩阵实现。
 
     置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足模四与 Euler 必要条件；去除 \(0,\pm1\) 后的因子次数至多为 11。全部枚举分块已经结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验，见 [完整枚举证明](../work/spectral-general-enumeration.md)。完整源永久保持 1718 项，后续排除另行保存。
 
@@ -44,7 +44,9 @@
 
     第二十七批新增八项完整排除。源 [24](../work/spectral_integer_source24_hand.md) 的完整计数使两个简单特征向量的内积成为四十五个奇数之和，与正交性矛盾；源 [75](../work/spectral_source75_rank_one_capacity_hand.md) 的计数迫使特征向量绝对值总和至多 44，却必须有幅度为 3 的坐标，行方程要求 \(45\le41\)。源 [102](../work/spectral_quadratic_field_source102_hand.md) 与 [1042](../work/spectral_source1042_integrality_hand.md) 的完整计数均有奇偶矛盾，另各有简单特征投影支持过小的独立排除。源 [80](../work/spectral_quadratic_field_pair_support_80_preflight_closure.md) 的三类人数之和必须为五，但共同投影容量至多为四；源 [263](../work/spectral_quadratic_field_source263.md) 由完整计数、同类型秩界及最后计数的正交奇偶矛盾排除。源 [1105](../work/spectral_quadratic_field_no_integer_source1105_hand.md) 的二次域本征向量逐行界与非负计数矛盾；源 [25](../work/spectral_quadratic_field_no_integer_preflight_source25.md) 先以投影分母排除混合邻接，再以两种穷尽根格的矩条件关闭最后计数。每项均保留完整允许域、上游分支覆盖和独立审查，八项互不重叠，联合存留降至七项。无简单整数根的余项是 16、891；含简单整数根的非整数谱只剩 23；全整数余项为 3、36、38、55。
 
-    尚存谱也有经过手审的进一步限制：[源 3](../work/spectral_integer_source3_preflight.md) 的计数唯一，秩二投影迫使三个七点组；[源 23](../work/spectral_quadratic_field_source23_hand_refinement.md) 排除三个保留叶中的两个，并在最后一叶排除类型 295、464，限制类型 22 的人数为十七至二十。[源 891](../work/spectral_quadratic_field_no_integer_source891_hand.md) 则存在满足完整计数和独立单行符号条件的整数见证，各行尚不能拼成共同对称矩阵。这些部分结果不计入新增父谱排除。
+    第二十八批新增五项完整排除。[源 3](../work/spectral_integer_source3_rank_seven_projection.md) 的完整四型计数使一类人数小于二十九，整数谱投影的模五约束却要求至少三十。[源 16](../work/spectral_quadratic_field_source16_closure.md) 先由秩二整数投影确定完整剩余类型，再由另一整数投影的一行平方和迫使整数参数等于 \(3/2\)。[源 23](../work/spectral_quadratic_field_source23_terminal_closure.md) 的最后两种计数分别违反十二点的投影容量十和至少四点的投影容量二。[源 36](../work/spectral_integer_source36_closure.md) 的完整五个必要计数均被三点或四点核心的正交投影矛盾排除。[源 891](../work/spectral_quadratic_field_no_integer_source891_geometry.md) 的十八型计数要求类型 15 至多出现三次，整数投影与素数五处的判别式关系却要求至少六次。每项覆盖完整继承域及旧分支，主证明与独立审查均经全文核对；本批所有新数学推导均为手算。五项互不重叠，联合存留由七项降至两个整数谱。
+
+    两个尚存谱也有经过手审的进一步限制。[源 38 的联合类 0](../work/spectral_integer_source38_branch0_hand.md) 已由完整计数与投影零行矛盾排除；其[联合类 7](../work/spectral_integer_source38_hand.md) 的完整七型计数迫出五个正交纤维，只剩两个参数值。[源 55](../work/spectral_integer_source55_hand_extension.md) 的两个继承分支原有完整计数与共同正交见证；新的[两点奇偶证明](../work/spectral_integer_source55_pair_parity_hand.md)将联合类 2 的类型 322 容量降至二，[类型 22 的投影证明](../work/spectral_integer_source55_type22_hand.md)将联合类 0 的该类型容量降至十七，并排除旧代表计数。较弱必要条件的见证保留其原有含义，两个父谱均未排除。
 
     普通删除阶段冻结的 348 项全部具有 [精确非负整数删除计数](../work/spectral_integer_configuration.md)，所以不能仅凭一次删除计数整性排除它们。对最初 22 个范数存留谱的 [24 个分支整数列格检查](../work/spectral_resultant_integer_lattice.md) 也没有新增排除；所给有符号整数列组合允许负数。新筛选中留下的有理见证只对应其各自的必要条件，不能据此断言非负整数计数、共同谱投影或完整矩阵可实现。
 

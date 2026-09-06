@@ -1,0 +1,936 @@
+{
+  "format": 1,
+  "scope": "Metadata-only binding of the source 891 hand geometry exclusion and its independent audit",
+  "source_id": 891,
+  "proof_method": "Pure hand proof: full-count bound, integral spectral projector, local determinant parity at 5, and one projector row-square identity",
+  "proof_artifact_sha256": {
+    "spectral_quadratic_field_no_integer_source891_geometry.md": "8a87066da973abc7452951f2a72790bebf5f7a5d2ee69e3c6e809baf49cc3035",
+    "spectral_quadratic_field_no_integer_source891_geometry_audit.md": "9ab71b51e9719b58cf6e3f06c78dc2348c39a22359cc8c5629bbc971672649b6"
+  },
+  "frozen_previous_partial_artifact_sha256": {
+    "spectral_quadratic_field_no_integer_source891_hand.md": "0f0f63653cf1c28c94b44f057475fed872e331376ccdb8b8649016e958cb0d87"
+  },
+  "direct_input_sha256": {
+    "spectral_quadratic_field_frame.json": "a4ebd099284b8c711ff8c1a39360dfb738f5ee9f4a5a41b366cd9968469f61c0",
+    "spectral_quadratic_field_profile.json": "8b9d54ec4ce517de4e17906bd9e2e545db8510792d2c68fc6da64ed094743ce4",
+    "spectral_quadratic_field_audit.json": "9f4465bbdd6f21a3b14cc1ca485846180f8d5aebbb49e8ecd79f6cf6d2ef4158",
+    "spectral_resultant_squareclass_profile.json": "23c7f2e6e20dc08bc0f379e725eec74b364dfef287b6798252252979626d76ff",
+    "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json": "5f4340cc0ab273f34e2e76f895d979de99f2425cf4c3d8a3924675f910bb1af5",
+    "spectral_low_rank_projection_screen_record/source-891.json": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897"
+  },
+  "ordinary_record_identity": {
+    "file": "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json",
+    "sha256": "5f4340cc0ab273f34e2e76f895d979de99f2425cf4c3d8a3924675f910bb1af5",
+    "complete": true,
+    "spectrum_key": "1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c",
+    "origin": {
+      "kind": "enumerated_complete",
+      "source_file": "spectral_checkpoint/strong-1620.json",
+      "source_sha256": "f699044ff326fb370880176844fad4f790327dd7cc4cc39efd34388a417378c1",
+      "source_id_at_enumeration": [
+        891
+      ]
+    },
+    "deck_size": 174,
+    "distinct_eigenvalue_count": 7,
+    "eleven_multiplicity": 10,
+    "squarefree": [
+      1,
+      "11/2",
+      "-45/2",
+      -13,
+      57,
+      4,
+      -32,
+      0
+    ],
+    "target": [
+      59,
+      0,
+      -472,
+      78,
+      784,
+      -84,
+      -320
+    ],
+    "F_coefficient": [
+      2,
+      -7,
+      -4,
+      33,
+      -12,
+      -48,
+      32,
+      20,
+      -16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "frozen_factor_identity": {
+    "source_id": 891,
+    "distinct_eigenvalue_count": 7,
+    "minimal_polynomial_descending": [
+      1,
+      -66,
+      1725,
+      -21774,
+      116203,
+      126122,
+      -3937001,
+      11796070
+    ],
+    "factor": [
+      {
+        "polynomial_descending": [
+          1,
+          -13
+        ],
+        "degree": 1,
+        "multiplicity": 2,
+        "simple": false
+      },
+      {
+        "polynomial_descending": [
+          1,
+          -11
+        ],
+        "degree": 1,
+        "multiplicity": 10,
+        "simple": false
+      },
+      {
+        "polynomial_descending": [
+          1,
+          -25,
+          146
+        ],
+        "degree": 2,
+        "multiplicity": 1,
+        "simple": true,
+        "derivative_resultant": 69903360,
+        "absolute_derivative_resultant_bit_length": 27
+      },
+      {
+        "polynomial_descending": [
+          1,
+          -22,
+          113
+        ],
+        "degree": 2,
+        "multiplicity": 2,
+        "simple": false
+      }
+    ],
+    "simple_factor_count": 1,
+    "simple_factor_degree": [
+      2
+    ],
+    "has_simple_integer_root": false,
+    "has_simple_quadratic_factor": true,
+    "has_simple_factor_of_degree_at_least_three": false,
+    "high_degree_only": false,
+    "deletion_deck_size": 174,
+    "ordinary_record_file": "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json",
+    "ordinary_record_sha256": "5f4340cc0ab273f34e2e76f895d979de99f2425cf4c3d8a3924675f910bb1af5"
+  },
+  "frozen_minimal_polynomial_descending": [
+    1,
+    -66,
+    1725,
+    -21774,
+    116203,
+    126122,
+    -3937001,
+    11796070
+  ],
+  "frozen_quadratic_factor": [
+    {
+      "factor_index_in_metadata": 2,
+      "polynomial_descending": [
+        1,
+        -25,
+        146
+      ],
+      "degree": 2,
+      "multiplicity": 1,
+      "simple": true,
+      "derivative_resultant": 69903360,
+      "absolute_derivative_resultant_bit_length": 27,
+      "t": 25,
+      "p": 146,
+      "discriminant": 41
+    }
+  ],
+  "frozen_rebuilt_full_ordinary_target_descending": [
+    "59",
+    "0",
+    "-472",
+    "78",
+    "784",
+    "-84",
+    "-320"
+  ],
+  "complete_inherited_scope": {
+    "inherited_projection_identity": {
+      "inherited_branch_index": 0,
+      "support_case_index": 1,
+      "family": "rank_two",
+      "source_file": "spectral_low_rank_projection_screen_record/source-891.json",
+      "source_sha256": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+      "projection_joint_class_index": 5
+    },
+    "before_field_allowed_deletion_index": [
+      0,
+      3,
+      12,
+      15,
+      17,
+      27,
+      31,
+      38,
+      54,
+      60,
+      73,
+      88,
+      89,
+      102,
+      103,
+      129,
+      134,
+      142,
+      152,
+      164
+    ],
+    "omitted_all_zero_joint_class": [],
+    "leaf": [
+      {
+        "joint_leaf_index": 0,
+        "field_class_index_by_factor": [
+          0
+        ],
+        "allowed_deletion_index": [
+          0,
+          3,
+          12,
+          15,
+          17,
+          27,
+          38,
+          54,
+          60,
+          73,
+          88,
+          89,
+          102,
+          103,
+          129,
+          142,
+          152,
+          164
+        ],
+        "full_column_by_allowed_index": [
+          [
+            1,
+            0,
+            -8,
+            0,
+            15,
+            0,
+            -7,
+            1
+          ],
+          [
+            1,
+            0,
+            -8,
+            1,
+            13,
+            -2,
+            -4,
+            10
+          ],
+          [
+            1,
+            0,
+            -8,
+            1,
+            15,
+            -2,
+            -7,
+            25
+          ],
+          [
+            1,
+            0,
+            -8,
+            2,
+            9,
+            0,
+            0,
+            -4
+          ],
+          [
+            1,
+            0,
+            -8,
+            2,
+            10,
+            -1,
+            -3,
+            1
+          ],
+          [
+            1,
+            0,
+            -8,
+            2,
+            11,
+            -2,
+            -4,
+            -10
+          ],
+          [
+            1,
+            0,
+            -8,
+            2,
+            12,
+            -3,
+            -3,
+            -37
+          ],
+          [
+            1,
+            0,
+            -8,
+            3,
+            8,
+            -3,
+            0,
+            10
+          ],
+          [
+            1,
+            0,
+            -8,
+            3,
+            9,
+            -4,
+            0,
+            32
+          ],
+          [
+            1,
+            0,
+            -8,
+            3,
+            10,
+            -3,
+            -3,
+            25
+          ],
+          [
+            1,
+            0,
+            -8,
+            3,
+            11,
+            -3,
+            -3,
+            -41
+          ],
+          [
+            1,
+            0,
+            -8,
+            3,
+            11,
+            -2,
+            -4,
+            2
+          ],
+          [
+            1,
+            0,
+            -8,
+            3,
+            14,
+            -6,
+            -4,
+            -90
+          ],
+          [
+            1,
+            0,
+            -8,
+            4,
+            6,
+            -3,
+            0,
+            -10
+          ],
+          [
+            1,
+            0,
+            -8,
+            4,
+            11,
+            -8,
+            0,
+            100
+          ],
+          [
+            1,
+            0,
+            -8,
+            5,
+            6,
+            -3,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            -8,
+            5,
+            9,
+            -7,
+            0,
+            -90
+          ],
+          [
+            1,
+            0,
+            -8,
+            6,
+            6,
+            -4,
+            0,
+            20
+          ]
+        ],
+        "full_target": [
+          "59",
+          "0",
+          "-472",
+          "78",
+          "784",
+          "-84",
+          "-320",
+          "0"
+        ],
+        "factor_frame": [
+          {
+            "factor_position": 0,
+            "factor_index_in_metadata": 2,
+            "factor_polynomial_descending": [
+              1,
+              -25,
+              146
+            ],
+            "field_class_index": 0,
+            "representative_deletion_index": 0,
+            "beta_ascending": {
+              "0": [
+                "1",
+                "0"
+              ],
+              "3": [
+                "17",
+                "-1"
+              ],
+              "12": [
+                "5",
+                "0"
+              ],
+              "15": [
+                "15",
+                "-1"
+              ],
+              "17": [
+                "1",
+                "0"
+              ],
+              "27": [
+                "13",
+                "-1"
+              ],
+              "38": [
+                "27",
+                "-2"
+              ],
+              "54": [
+                "17",
+                "-1"
+              ],
+              "60": [
+                "19",
+                "-1"
+              ],
+              "73": [
+                "5",
+                "0"
+              ],
+              "88": [
+                "-25",
+                "2"
+              ],
+              "89": [
+                "-9",
+                "1"
+              ],
+              "102": [
+                "39",
+                "-3"
+              ],
+              "103": [
+                "13",
+                "-1"
+              ],
+              "129": [
+                "23",
+                "-1"
+              ],
+              "142": [
+                "-9",
+                "1"
+              ],
+              "152": [
+                "39",
+                "-3"
+              ],
+              "164": [
+                "-7",
+                "1"
+              ]
+            },
+            "norm_by_allowed_index": [
+              "1",
+              "10",
+              "25",
+              "-4",
+              "1",
+              "-10",
+              "-37",
+              "10",
+              "32",
+              "25",
+              "-41",
+              "2",
+              "-90",
+              "-10",
+              "100",
+              "2",
+              "-90",
+              "20"
+            ],
+            "positive_row_scale": 1,
+            "scaled_norm_by_allowed_index": [
+              1,
+              10,
+              25,
+              -4,
+              1,
+              -10,
+              -37,
+              10,
+              32,
+              25,
+              -41,
+              2,
+              -90,
+              -10,
+              100,
+              2,
+              -90,
+              20
+            ],
+            "target": 0
+          }
+        ],
+        "frozen_configuration_status": "rationally feasible"
+      },
+      {
+        "joint_leaf_index": 1,
+        "field_class_index_by_factor": [
+          1
+        ],
+        "allowed_deletion_index": [
+          31
+        ],
+        "full_column_by_allowed_index": [
+          [
+            1,
+            0,
+            -8,
+            2,
+            11,
+            -1,
+            -3,
+            1
+          ]
+        ],
+        "full_target": [
+          "59",
+          "0",
+          "-472",
+          "78",
+          "784",
+          "-84",
+          "-320",
+          "0"
+        ],
+        "factor_frame": [
+          {
+            "factor_position": 0,
+            "factor_index_in_metadata": 2,
+            "factor_polynomial_descending": [
+              1,
+              -25,
+              146
+            ],
+            "field_class_index": 1,
+            "representative_deletion_index": 31,
+            "beta_ascending": {
+              "31": [
+                "1",
+                "0"
+              ]
+            },
+            "norm_by_allowed_index": [
+              "1"
+            ],
+            "positive_row_scale": 1,
+            "scaled_norm_by_allowed_index": [
+              1
+            ],
+            "target": 0
+          }
+        ],
+        "frozen_configuration_status": "infeasible"
+      },
+      {
+        "joint_leaf_index": 2,
+        "field_class_index_by_factor": [
+          2
+        ],
+        "allowed_deletion_index": [
+          134
+        ],
+        "full_column_by_allowed_index": [
+          [
+            1,
+            0,
+            -8,
+            4,
+            11,
+            -5,
+            -3,
+            1
+          ]
+        ],
+        "full_target": [
+          "59",
+          "0",
+          "-472",
+          "78",
+          "784",
+          "-84",
+          "-320",
+          "0"
+        ],
+        "factor_frame": [
+          {
+            "factor_position": 0,
+            "factor_index_in_metadata": 2,
+            "factor_polynomial_descending": [
+              1,
+              -25,
+              146
+            ],
+            "field_class_index": 2,
+            "representative_deletion_index": 134,
+            "beta_ascending": {
+              "134": [
+                "1",
+                "0"
+              ]
+            },
+            "norm_by_allowed_index": [
+              "1"
+            ],
+            "positive_row_scale": 1,
+            "scaled_norm_by_allowed_index": [
+              1
+            ],
+            "target": 0
+          }
+        ],
+        "frozen_configuration_status": "infeasible"
+      }
+    ],
+    "frozen_retained_union_deletion_index": [
+      0,
+      3,
+      12,
+      15,
+      17,
+      27,
+      38,
+      54,
+      60,
+      73,
+      88,
+      89,
+      102,
+      103,
+      129,
+      142,
+      152,
+      164
+    ],
+    "frozen_audit_verified_leaf_identity": [
+      {
+        "inherited_projection_identity": {
+          "inherited_branch_index": 0,
+          "support_case_index": 1,
+          "family": "rank_two",
+          "source_file": "spectral_low_rank_projection_screen_record/source-891.json",
+          "source_sha256": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+          "projection_joint_class_index": 5
+        },
+        "joint_leaf_index": 0,
+        "field_class_index_by_factor": [
+          0
+        ],
+        "allowed_deletion_index": [
+          0,
+          3,
+          12,
+          15,
+          17,
+          27,
+          38,
+          54,
+          60,
+          73,
+          88,
+          89,
+          102,
+          103,
+          129,
+          142,
+          152,
+          164
+        ],
+        "configuration_status": "rationally feasible"
+      },
+      {
+        "inherited_projection_identity": {
+          "inherited_branch_index": 0,
+          "support_case_index": 1,
+          "family": "rank_two",
+          "source_file": "spectral_low_rank_projection_screen_record/source-891.json",
+          "source_sha256": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+          "projection_joint_class_index": 5
+        },
+        "joint_leaf_index": 1,
+        "field_class_index_by_factor": [
+          1
+        ],
+        "allowed_deletion_index": [
+          31
+        ],
+        "configuration_status": "infeasible"
+      },
+      {
+        "inherited_projection_identity": {
+          "inherited_branch_index": 0,
+          "support_case_index": 1,
+          "family": "rank_two",
+          "source_file": "spectral_low_rank_projection_screen_record/source-891.json",
+          "source_sha256": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+          "projection_joint_class_index": 5
+        },
+        "joint_leaf_index": 2,
+        "field_class_index_by_factor": [
+          2
+        ],
+        "allowed_deletion_index": [
+          134
+        ],
+        "configuration_status": "infeasible"
+      }
+    ],
+    "frozen_audit_verified_inherited_branch": [
+      {
+        "inherited_projection_identity": {
+          "inherited_branch_index": 0,
+          "support_case_index": 1,
+          "family": "rank_two",
+          "source_file": "spectral_low_rank_projection_screen_record/source-891.json",
+          "source_sha256": "be0144288bb433cc55f6b36f5446cfe06871bf657535e8cdbfe809832a11e897",
+          "projection_joint_class_index": 5
+        },
+        "before_field_allowed_deletion_index": [
+          0,
+          3,
+          12,
+          15,
+          17,
+          27,
+          31,
+          38,
+          54,
+          60,
+          73,
+          88,
+          89,
+          102,
+          103,
+          129,
+          134,
+          142,
+          152,
+          164
+        ],
+        "omitted_all_zero_joint_class": [],
+        "verified_joint_leaf_count": 3,
+        "excluded": false
+      }
+    ],
+    "frozen_audit_inherited_support_rejected_branch": []
+  },
+  "copied_column_order": "For each leaf, full_column_by_allowed_index and each factor_frame norm list use the exact allowed_deletion_index order; beta_ascending is copied from the same frozen factor_frame without arithmetic",
+  "hand_proof_coverage": {
+    "newly_excluded_joint_leaf_index": [
+      0
+    ],
+    "previously_excluded_joint_leaf_index": [
+      1,
+      2
+    ],
+    "complete_source_exclusion": true,
+    "mathematical_review": "Independent hand audit PASS; root full-text and scalar hand review PASS",
+    "conditional_input_boundary": "Frozen B22 type completeness, factor identity, and inherited exclusion audit chain"
+  },
+  "execution_boundary": {
+    "metadata_cpu_budget_seconds": 1,
+    "metadata_cpu_seconds_before_manifest_serialization": 0.040657,
+    "new_mathematical_cpu_seconds": 0,
+    "mathematical_program_run": false,
+    "enumeration_run": false,
+    "linear_program_run": false,
+    "old_mathematical_program_replayed": false,
+    "new_square_or_factorization_decisions_run": false,
+    "frozen_document_or_input_modified": false,
+    "operations": [
+      "Read frozen metadata and three Markdown documents",
+      "Select and copy source 891 metadata fields",
+      "Compute byte SHA-256",
+      "Check local Markdown link targets",
+      "Write this metadata manifest"
+    ]
+  },
+  "document_link_check": [
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_quadratic_field_no_integer_source891_geometry_audit.md",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_quadratic_field_frame.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_quadratic_field_profile.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_quadratic_field_audit.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_resultant_squareclass_profile.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_low_rank_projection_screen_record/source-891.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "target": "spectral_quadratic_field_no_integer_source891_geometry_audit.md",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry_audit.md",
+      "target": "spectral_quadratic_field_no_integer_source891_geometry.md",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry_audit.md",
+      "target": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_geometry_audit.md",
+      "target": "spectral_quadratic_field_frame.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "target": "spectral_quadratic_field_frame.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "target": "spectral_quadratic_field_profile.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "target": "spectral_quadratic_field_audit.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "target": "spectral_resultant_squareclass_profile.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "target": "spectral_deletion_resume_record/1a7978efb3083dd85e1b47fc04c40feff1f2eeeea79b558ac5bbd59fa7bdac5c.json",
+      "exists": true
+    },
+    {
+      "document": "spectral_quadratic_field_no_integer_source891_hand.md",
+      "target": "spectral_low_rank_projection_screen_record/source-891.json",
+      "exists": true
+    }
+  ]
+}
