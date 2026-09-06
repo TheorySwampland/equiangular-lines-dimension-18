@@ -16,13 +16,13 @@
 * `deletion_complete=false`：原始 1718 项尚未全部拥有完整删除列表；同余跳过不会把该字段设为真。
 * `congruence_excluded_unique_count=504`：逐项检查必要条件 $F(t)\equiv(1+2t)h(t)^2\pmod4$ 后，无需删除枚举即可排除的谱。
 * `admissible_unique_count=1214`、`admissible_full_spectrum_coverage=true`：通过同余条件的范围仍包含所有可能实现的 Seidel 谱。
-* `admissible_deletion_complete=false`、`remaining_to_enumerate=620`：上述 1214 项中尚有 620 项没有完整删除列表。
+* `admissible_deletion_complete=false`、`remaining_to_enumerate=289`：上述 1214 项中尚有 289 项没有完整删除列表。
 
-当前已完成 594 项，其中 195 项有严格删除配置排除证书，399 项通过有理配置条件。旧 `unprocessed_source_id` 仍列出全部 1124 项无删除记录的谱；新 `admissible_pending_source_id` 只列出需要继续枚举的 620 项。每个候选分别保存 `complete`、`congruence_admissible` 和 `pending_enumeration`，最后一个字段恰为前者为假且同余通过。
+当前已完成 925 项，其中 349 项有严格删除配置排除证书，576 项通过有理配置条件。`unprocessed_source_id` 仍列出全部 793 项无删除记录的谱；`admissible_pending_source_id` 只列出需要继续枚举的 289 项。每个候选分别保存 `complete`、`congruence_admissible` 和 `pending_enumeration`，最后一个字段恰为前者为假且同余通过。
 
-504 项同余排除均未拥有旧删除记录，与原 195 项删除排除不交。因此合计严格排除 699 项，剩余 1019 项由 399 项有理配置存留与 620 项未枚举组成。不能把输入完整性解释成删除筛选完整性，也不能把有理配置存留解释成矩阵存在。
+504 项同余排除均没有删除记录，与 349 项普通删除排除不交。因此本驱动合计严格排除 853 项，剩余 865 项由 576 项有理配置存留与 289 项未枚举组成。其它结构路线的排除不混入这些普通删除配置计数。不能把输入完整性解释成删除筛选完整性，也不能把有理配置存留解释成矩阵存在。
 
-此前从旧输入迁移到完整输入时，只执行 `--initialize-only`，得到 491 项完整记录；随后在提交 `1fb5dac` 冻结的状态上执行一次单写者 300 秒扩展，新增完成 103 项、排除 52 项，没有重新枚举原 491 项。本次格式 3 迁移只执行初始化，原始 1718 项来源和全部 594 份完整记录的字节及来源元数据保持不变，没有新增删除枚举。
+此前从旧输入迁移到完整输入时，只执行 `--initialize-only`，得到 491 项完整记录；随后在提交 `1fb5dac` 冻结的状态上执行一次单写者 300 秒扩展，新增完成 103 项、排除 52 项，没有重新枚举原 491 项。格式 3 与快速配置接入阶段只初始化，得到提交 `48b3d9c` 冻结的 594 项状态。本轮在该状态上只执行一次单线程、单写入者 300 秒扩展，新增完整记录 331 项、普通删除排除 154 项；原始 1718 项来源及原有 594 份记录的字节和来源元数据全部保持不变。
 
 ## 同余筛选与枚举引擎
 
@@ -98,21 +98,35 @@ da7e867348e9a45f9d2c3d985ef0acb16b0f79639dccc985fc33ff247276b75b
 | 5 | 28 | 28 | 9 | 19 | 0 | 0 |
 | 6 | 103 | 103 | 33 | 70 | 0 | 0 |
 | 7 | 308 | 308 | 90 | 218 | 0 | 0 |
-| 8 | 485 | 154 | 62 | 92 | 134 | 197 |
-| 9 | 561 | 0 | 0 | 0 | 231 | 330 |
+| 8 | 485 | 351 | 145 | 206 | 134 | 0 |
+| 9 | 561 | 134 | 71 | 63 | 231 | 196 |
 | 10 | 217 | 0 | 0 | 0 | 131 | 86 |
 | 11 | 15 | 0 | 0 | 0 | 8 | 7 |
-| 合计 | 1718 | 594 | 195 | 399 | 504 | 620 |
+| 合计 | 1718 | 925 | 349 | 576 | 504 | 289 |
 
-完整源新增 20 个谱中的 1 个不同特征值数为 6 的谱和 5 个不同特征值数为 7 的谱，在上一轮扩展中全部排除。因此，目前完整 1718 项输入中不同特征值数不超过 7 的全部 440 项均已完成删除检查；其中 133 项排除，307 项有理配置存留。
+完整源新增 20 个谱中的 1 个不同特征值数为 6 的谱和 5 个不同特征值数为 7 的谱，在上一轮扩展中全部排除。目前不同特征值数不超过 8 且通过同余条件的全部 791 项都已完成删除检查；其中 278 项普通删除排除，513 项有理配置存留。另有 134 个 $e=8$ 谱被同余条件排除，无需生成删除列表。
 
-当前共保存 243701 个删除多项式。此前未完成的编号 243 已完成，上一轮扩展截止于编号 500，后者标记 `retry_from_start`，系数键为：
+当前共保存 545654 个删除多项式。上轮未完成的编号 500 已完成，普通配置为有理可行。本轮截止于编号 964，后者标记 `retry_from_start`，系数键为：
 
 ~~~text
-e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
+dac5846d454292ba5b75e94fdcbc1e47fb3c9caf19fd88d7b7ade521c34237aa
 ~~~
 
-编号 500 没有完整记录，也没有从其部分搜索得出排除。下一轮同源续算将从该项重新开始。重算标记作为独立状态集合继承，不会因为只初始化而丢失。
+编号 964 没有完整记录，也没有从其部分搜索得出排除。下一轮同源续算将从该项重新开始。重算标记作为独立状态集合继承，不会因为只初始化而丢失。
+
+## 当前片段的耗时
+
+本轮从提交 `48b3d9c` 的已审计状态出发，于 2026-09-06 00:00:04 UTC 启动唯一一次 `interval/verified` 扩展，墙钟约 300.0004 秒，进程正常退出。数学调用耗时为每条新完整记录的 `enumeration_seconds`，包含完整列表生成及配置求解，不包括随后的驱动验收和落盘。
+
+| 不同特征值数 | 新完成 | 新普通排除 | 新有理存留 | 新删除多项式 | 数学调用合计 | 中位调用 |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 8 | 197 | 83 | 114 | 182073 | 98.922 秒 | 0.528 秒 |
+| 9 | 134 | 71 | 63 | 119880 | 193.225 秒 | 1.405 秒 |
+| 合计 | 331 | 154 | 177 | 301953 | 292.147 秒 | 0.626 秒 |
+
+$e=8$ 的最长完整调用为编号 500，耗时 1.217 秒；$e=9$ 的最长完整调用为编号 870，耗时 3.795 秒。新增列表的最大长度为 3509，对应 $e=9$ 编号 432；$e=8$ 最大长度为 2870，对应编号 584。墙钟与完整调用之和相差约 7.854 秒，其中包含证据验收、原子写入及截止时未完成的调用，不能把该差值全部解释为 I/O。
+
+全部 331 条新记录都采用 `interval/verified`。其中 177 条通过 `primal` 快速路径，154 条通过 `dual` 快速路径，没有使用精确回退；每份证据仍由驱动及独立审计在全部原始系数上精确核验。当前剩余适用谱为 $e=9$ 的 196 项、$e=10$ 的 86 项和 $e=11$ 的 7 项。没有启动第二段扩展，也没有修改已审查的求解器实现。
 
 ## 上一轮扩展的耗时与瓶颈
 
@@ -152,7 +166,7 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 旧 1698 项源文件及全部 490 个记录保持不变。历史审计保存了每个记录的字节指纹，支持独立检查迁移没有篡改旧证据。
 
-上一轮扩展前把提交 `1fb5dac` 中的 491 项状态归档，当前 `prior_run_checkpoint` 仍指向：
+上一轮扩展前把提交 `1fb5dac` 中的 491 项状态归档，保留以下固定历史锚点：
 
 * [491 项扩展前检查点](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491.json)，SHA-256 为 `dab08fabf65f3e706766e78e095647094a726fe6929c5ecd58f74d97d8f7b6de`。
 * [491 项扩展前审计](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-491-audit.json)，SHA-256 为 `abd0efc1d5812316ae8ad1b09ed5e3a19994d2b5b89f4ef8eeabb7a7e11015f5`。
@@ -164,6 +178,13 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 * [594 项格式 2 检查点](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2.json)，SHA-256 为 `4c7519b9acc19d7ae83e804b5945745629a8e7225a4b5d14d36671fb221141c3`。
 * [594 项格式 2 审计](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-format2-audit.json)，SHA-256 为 `c754a6eca743517a3d9eb8fd63e4e908971f9ea064897caa6ff6c95e3bd7f79d`。
 
+本轮在启动唯一写入进程前，又自动逐字归档提交 `48b3d9c` 中的 594 项格式 3 状态。当前 `prior_run_checkpoint` 引用以下文件，其对象明确保存 `format_version=3`：
+
+* [594 项格式 3 扩展前检查点](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594.json)，SHA-256 为 `7bf1918d53c7860ef5cfe9a6e1347caf1b7b155cbb2948201b54516ec7bbfae6`。
+* [594 项格式 3 扩展前审计](spectral_deletion_resume_checkpoint/source-6dbe5caf043b-594-audit.json)，SHA-256 为 `d2c1fd8b65a3558c7482d0e37238310c27b75d698937c7fc0f9063d1dc496daf`。
+
+该档已包含同余分账和 `interval/verified` 配置选择，与用于格式迁移的 594 项格式 2 历史档分别保留。
+
 ## 独立审计
 
 [spectral_deletion_resume_audit.py](spectral_deletion_resume_audit.py) 在写入者退出后取得共享锁，独立核对完整来源、旧来源、种子、端点数据、历史归档、检查点及全部记录。各记录按其真实历史来源的 $F$ 系数匹配，不假设历史编号等于新编号。
@@ -172,11 +193,13 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 
 上一轮扩展后的独立静态审计耗时约 0.946 秒，全部通过：1718 项来源、594 个完整记录中的 195 份排除证书和 399 份有理见证、1124 项未处理清单及编号 500 的重算状态均一致。历史归档指纹和旧 491 份记录的字节指纹全部保持不变，C7 的普通有理可行状态未被条件性结果覆盖。
 
-格式 3 审计另固定上述 594 项迁移基线，并逐字节验证所有旧记录。它通过独立 Sage 多项式乘法检查 $(1-2t)F-h^2$ 的全部 19 个系数，不导入生产同余函数；同时重建 504 项同余排除、1214 项适用谱和 620 项仍需枚举状态。旧 490、491 项锚点保持固定，后续 `prior_run_checkpoint` 则按归档及匹配审计的哈希链核验，不再要求每轮手改 491 项基线。
+格式 3 审计另固定上述 594 项迁移基线，并逐字节验证所有旧记录。它通过独立 Sage 多项式乘法检查 $(1-2t)F-h^2$ 的全部 19 个系数，不导入生产同余函数；同时重建 504 项同余排除、1214 项适用谱及每轮剩余待枚举状态。旧 490、491 项锚点保持固定，后续 `prior_run_checkpoint` 则按归档及匹配审计的哈希链核验，不再要求每轮手改 491 项基线。
 
 本次只初始化的格式迁移于 2026-09-05 23:44:37 UTC 首次生成新状态，新增完成数为零。迁移后的独立审计耗时约 1.094 秒，全部通过；594 份旧记录逐字节不变，同余分类、两个完整性标志、1124 项无记录清单、620 项适用待枚举清单及编号 500 的重试状态均一致。驱动集成与中断收尾修复也经过独立代码审查。
 
 快速配置接入经过两路增量代码审查后，于 2026-09-05 23:55:35 UTC 再执行一次只初始化，显式记录 `enumeration_engine=interval` 和 `configuration_engine=verified`；新增完成数仍为零。随后独立静态审计约 1.095 秒，全部通过。旧 594 条记录和原始 1718 项来源继续保持原字节。
+
+本轮 300 秒扩展退出后，独立静态审计耗时约 1.668 秒，全部通过。它核验了 925 份完整记录中的 349 份普通排除证书和 576 份有理见证、全部 331 份新记录的 `interval/verified` 来源，以及所有原有 594 份记录的字节指纹。当前与历史归档、504 项同余排除、289 项适用待枚举和唯一重试编号 964 均一致。另一路只读统计独立重算了新增数量、按 $e$ 的调用耗时及快速路径计数。
 
 每轮扩展之前应先保存与当前检查点匹配的静态审计。审计器要求 `prior_run_checkpoint` 同时绑定检查点与匹配审计，以支持“上一轮已有记录逐字节保留”的结论；连续扩展而不审计中间状态不会满足这一归档核验。
 
@@ -190,10 +213,10 @@ e4e949fd3b0ad292983656b7bcd91398b465d7be8fb2d0442f6d6a05c7ab7b34
 UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --initialize-only --engine interval --configuration verified
 ~~~
 
-执行一次最多 300 秒的扩展；重复命令会跳过全部完整记录及同余排除项。本次迁移尚未执行此命令：
+执行一次最多 300 秒的扩展；重复命令会跳过全部完整记录及同余排除项。本轮只执行了以下命令一次：
 
 ~~~sh
-UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --seconds 300 --engine interval --configuration verified
+UV_CACHE_DIR=/private/tmp/equiangular-uv-cache DOT_SAGE=/private/tmp/equiangular-sage-interval-driver PYTHONDONTWRITEBYTECODE=1 SAGE_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 uv run --no-project /usr/local/bin/sage -python research/equiangular-lines-dimension-18/work/spectral_deletion_resume.py --seconds 300 --engine interval --configuration verified
 ~~~
 
 写入进程退出后执行独立静态审计：
