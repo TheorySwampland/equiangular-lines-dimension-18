@@ -18,7 +18,7 @@
 
 7. **59 线的进一步限制。** 全部 28 个整数谱候选中，父矩阵同余与删除证书先排除 16 个，见 [`integer-spectrum-filter.md`](../work/integer-spectrum-filter.md)。简单特征值的 [`秩一平方类筛选`](../work/spectral_rank_one.md) 再排除其中三个；[三维特征投影](../work/spectral_rank_one_two_core.md) 又以完整三个联合平方类的正交矛盾排除整数谱 12（一般谱 689），新的 [谱投影支撑检查](../work/spectral_projection_support.md) 又排除整数谱 6、18，现剩 6 个，仅通过必要条件。若候选含负六团，十柱满足 \(\sum n_i=53\)、\(\sum n_i^2\le345\)，至少九柱非空；其仿射整数格不能含范数平方为 1 的向量，见 [`pillar-route.md`](../work/pillar-route.md) 及独立审查。
 
-8. **一般谱枚举与当前存留。** 一般必要谱条件已完整枚举为 **1718 个形式多项式**。所有已审计的条件合计排除 1605 项，现余 **113 个未排除谱**：74 项具有简单整数根、39 项没有。统一编号、每项的证明来源与重叠去重见 [当前联合审计](../work/spectral_exclusion_summary_extension.md)。这些形式谱均未证明可由 Seidel 矩阵实现。
+8. **一般谱枚举与当前存留。** 一般必要谱条件已完整枚举为 **1718 个形式多项式**。所有已审计的条件合计排除 1640 项，现余 **78 个未排除谱**：59 项具有简单整数根、19 项没有。统一编号、每项的证明来源与重叠去重见 [当前联合审计](../work/spectral_exclusion_summary_frame.md)。这些形式谱均未证明可由 Seidel 矩阵实现。
 
     置 \(F(t)=q(2t+11)/(2^{17}t)\)，其中 \(\chi_S(x)=(x+5)^{41}q(x)\)。已证 \(F=2t^{17}-7t^{16}-4t^{15}+\cdots\) 为全实根整数多项式，满足模四与 Euler 必要条件；去除 \(0,\pm1\) 后的因子次数至多为 11。全部枚举分块已经结束，前沿为空，输出逐项通过独立有理 Sturm 和同余核验，见 [完整枚举证明](../work/spectral-general-enumeration.md)。完整源永久保持 1718 项，后续排除另行保存。
 
@@ -26,7 +26,9 @@
 
     [一般结式平方类筛选](../work/spectral_resultant_squareclass_screen.md) 完整检查其中 258 个只有简单高次因子的父谱、271 个因子、224695 个精确结式，新增排除 236 项。全部 1867 个联合分支均有完整证书或有理见证，并独立核验省略分支的覆盖。另一 [谱投影支撑检查](../work/spectral_projection_support.md) 完整检查 577 谱的 1910 个因子及全部旧秩一、秩二分支，排除 28 个父谱，其中两项与结式排除重叠。[第十八批汇总](../work/spectral_exclusion_summary_resultant.md) 因此固定新增 262 项排除及 315 项历史存留。源编号 [9](../work/spectral_pair_projection.md) 和 [7](../work/spectral_pair_next.md) 另有独立短证明，但都已在这 28 项中，不重复计数。
 
-    最新的 [旧投影分支扩展](../work/spectral_resultant_squareclass_extension.md) 完整处理 246 个同时具有简单低次及高次因子的谱。434 个未被旧支撑条件拒绝的投影分支分别加入全部 247 个高次因子的范数条件；236803 个结式及全部新分支覆盖经过独审，2553 份 Farkas 证书与 63 份有理见证再排除 196 个父谱。另一条路线对前述 22 个纯高次存留谱作 [真实数域平方类筛选](../work/spectral_number_field_squareclass_screen.md)，以有理平方根和有限域非平方证书细分所有旧分支，排除 266、324、1191；在留下的 19 谱上重新施加 [投影支撑条件](../work/spectral_number_field_support.md)，又排除 82、447、510。三组排除互不重叠，本批新增 202 项，得到当前 113 项存留。
+    第十九批的 [旧投影分支扩展](../work/spectral_resultant_squareclass_extension.md) 完整处理 246 个同时具有简单低次及高次因子的谱。434 个未被旧支撑条件拒绝的投影分支分别加入全部 247 个高次因子的范数条件；236803 个结式及全部新分支覆盖经过独审，2553 份 Farkas 证书与 63 份有理见证再排除 196 个父谱。另一条路线对前述 22 个纯高次存留谱作 [真实数域平方类筛选](../work/spectral_number_field_squareclass_screen.md)，以有理平方根和有限域非平方证书细分所有旧分支，排除 266、324、1191；在留下的 19 谱上重新施加 [投影支撑条件](../work/spectral_number_field_support.md)，又排除 82、447、510。三组排除互不重叠，该批新增 202 项，得到 113 项历史存留。
+
+    第二十批在其中 50 个混合次数范数存留谱上完成 [数域细分](../work/spectral_number_field_squareclass_extension.md) 与 [支撑加强](../work/spectral_resultant_extension_support.md)，分别排除 13 与 12 个父谱，其中四个重复。新证明的 [完整投影帧恒等式](../work/spectral_number_field_projection_frame.md) 则把共轭特征向量的正交性转成删除计数的有理矩阵等式，完整排除原纯高次范围 19 个父谱中的 17 个，其中三个为历史重复，余下 69 与 256。源 126 另有可手算的二次式矛盾：全部允许类型使其为零，帧恒等式却要求总和为 5。三组证据去重后新增 35 项，得到当前 78 项存留；无简单整数根的 19 项分为两个纯高次谱和 17 个含简单二次因子的谱。另有 [1938 对模四核查](../work/spectral_number_field_pair_mod4_profile.md)，全部通过，没有新增排除。
 
     普通删除阶段冻结的 348 项全部具有 [精确非负整数删除计数](../work/spectral_integer_configuration.md)，所以不能仅凭一次删除计数整性排除它们。对最初 22 个范数存留谱的 [24 个分支整数列格检查](../work/spectral_resultant_integer_lattice.md) 也没有新增排除；所给有符号整数列组合允许负数。新筛选中留下的有理见证只对应其各自的必要条件，不能据此断言非负整数计数、共同谱投影或完整矩阵可实现。
 

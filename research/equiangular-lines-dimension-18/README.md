@@ -10,7 +10,7 @@
 * 已证明任意完整六阶 Latin 36 线核心在 18 维中都至多扩展到 57 条线；完整覆盖 12 个 Latin 等价类，并以静态着色证书核验所有残量图上界。
 * 已完整独立重建全局上界 \(N(18)\le59\)，包括 44 个候选的穷尽、39 个证书、四个例外及最后谱的初等排除。因此当前独立确立 \(57\le N(18)\le59\)。
 * 59 线的 28 个整数谱候选先经父同余和删除证书剩 12 个，再经秩一平方类筛选剩 9 个；三维谱投影与共同正交关系又排除一个完整谱，通用投影支撑再排除两个，现剩 6 个。
-* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1605 项，现余 113 项，其中 74 项有简单整数根、39 项没有。最新一批在旧投影分支中加入高次结式条件，并进一步使用数域平方类及投影支撑，新增排除 202 项。形式候选尚未证明可实现。
+* 已覆盖整数与非整数谱，证明任一 59 线候选的特征值 11 重数至少为 5。一般必要谱条件已完整枚举为 1718 个形式候选；同余、完整普通删除及后续投影条件累计排除 1640 项，现余 78 项，其中 59 项有简单整数根、19 项没有。最新一批联合数域细分、支撑与完整投影帧恒等式，去重后新增排除 35 项。形式候选尚未证明可实现。
 * 已独立审查并加强并发任务的局部图证明：可选择有 726 至 730 条边、度数为 21 至 30 的连通基点图，其邻接特征值 2 的重数恰为 40；相应的显式偶格向量中至少一个的范数平方至多为 10。
 * 已完整排除 730 边图中恰有四个度 24 顶点的条件分支；中心化框架又排除没有度 24 顶点的情形。因此 730 边时度 24 顶点有一至三个；其他分支仍待处理。
 * 三个度 24 顶点的分支已构造六个正交根，并进一步排除四圈及两种异常三角形，将异常点限制为 2 或 3 个、共 6 种重数模式。三角形的完整排除链明确包含 ADE 根系分类。另已自足证明 Seidel 特征值 12 不可能出现，所以 59 个规范偶格向量实际张成完整 18 维；尚未证明根子格满秩。
@@ -42,7 +42,13 @@
 | [`work/spectral_exclusion_summary_tail.md`](work/spectral_exclusion_summary_tail.md) | 第十六批完整普通删除及秩一筛选后的 593 项历史存留 |
 | [`work/spectral_exclusion_summary_projection.md`](work/spectral_exclusion_summary_projection.md) | 第十七批投影筛选联合审计，577 项历史存留 |
 | [`work/spectral_exclusion_summary_resultant.md`](work/spectral_exclusion_summary_resultant.md) | 第十八批高次结式与支撑联合审计，315 项历史存留 |
-| [`work/spectral_exclusion_summary_extension.md`](work/spectral_exclusion_summary_extension.md) | 当前联合审计，累计排除 1605 项、存留 113 项 |
+| [`work/spectral_exclusion_summary_extension.md`](work/spectral_exclusion_summary_extension.md) | 第十九批联合审计，113 项历史存留 |
+| [`work/spectral_exclusion_summary_frame.md`](work/spectral_exclusion_summary_frame.md) | 当前联合审计，累计排除 1640 项、存留 78 项 |
+| [`work/spectral_number_field_projection_frame.md`](work/spectral_number_field_projection_frame.md) | 共轭投影的完整帧恒等式，14 个新增排除及手算矛盾 |
+| [`work/spectral_number_field_squareclass_extension.md`](work/spectral_number_field_squareclass_extension.md) | 50 个混合次数父谱的数域细分，13 个原始排除 |
+| [`work/spectral_resultant_extension_support.md`](work/spectral_resultant_extension_support.md) | 同一混合范围的支撑加强，12 个原始排除 |
+| [`work/spectral_number_field_pair_mod4_profile.md`](work/spectral_number_field_pair_mod4_profile.md) | 全部 1938 个已存配对均通过模四条件 |
+| [`work/spectral_number_field_two_block_profile.md`](work/spectral_number_field_two_block_profile.md) | 尚未执行的二块配对草稿，两个目标已由帧条件排除 |
 | [`work/spectral_resultant_squareclass_extension.md`](work/spectral_resultant_squareclass_extension.md) | 完整扩展 246 个谱的旧投影分支，新增排除 196 项 |
 | [`work/spectral_number_field_squareclass_screen.md`](work/spectral_number_field_squareclass_screen.md) | 22 个纯高次存留谱的精确数域筛选，再排除 3 项 |
 | [`work/spectral_number_field_support.md`](work/spectral_number_field_support.md) | 在数域存留分支上重用支撑条件，再排除 3 项 |
@@ -149,3 +155,7 @@
 同日第十七批以三维投影几何完整排除一个整数谱，并完整筛选 95 个含简单二次因子的父谱，新增十五项排除，联合存留降至 577 项。局部图方面完整关闭零个度 24 顶点的分支及另一异常三角形，三顶点分支剩六种模式；同时归档共同删点、多个本征向量正交及一般结式平方类条件，保留尚未闭合的适用边界。
 
 同日第十八批完整筛选 258 个仅有简单高次因子的谱，新增 236 个排除；全部 577 谱的支撑检查另给 28 个排除，去重后本批共新增 262 项，统一存留 315 项。局部几何继续收紧一个度 24 顶点的分支、三异常双边模式及整数谱 8 的共同邻点数，均明确保留未闭合部分。论坛 Issue 8 已恢复可读，原有局部图评论与先前已审查输入一致。
+
+同日第十九批把高次范数条件加入全部旧低秩投影分支，完整处理 246 个混合次数谱并排除 196 个；纯高次数域与支撑条件另排除六个，统一存留降至 113 项。根轴论证同时把双边模式的三计数分支缩至 24 项，整数谱 8 的共同负邻点数进一步限于一或二；两者仍未整体排除。
+
+同日第二十批在 50 个混合次数谱上完成真实数域细分和支撑加强，分别给出 13 与 12 个父谱排除，其中四个重复。新的数域迹型帧恒等式完整处理原纯高次范围的 19 个存留谱，排除 17 个，其中三个已被历史支撑条件排除。三组去重后新增 35 项，统一存留为 78 项。全部数学证书独立核验；1938 个模四配对通过、未执行的二块草稿及其适用边界也已归档。
