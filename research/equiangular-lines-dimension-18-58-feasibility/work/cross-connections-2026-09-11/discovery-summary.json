@@ -1,0 +1,29 @@
+{
+  "scope": "Full eight-point orbit/PSD coverage; bounded norm-one coefficient search; marginal LP is numerical until rationalized",
+  "order": 8,
+  "class_count": 243,
+  "psd_count": 215,
+  "inherited_unit_forbidden": 1,
+  "new_unit_forbidden_count": 1,
+  "admissible_count": 213,
+  "coefficient_radius": 2,
+  "coefficient_vectors_per_matrix": 97656,
+  "tested_quadratic_forms": 20898384,
+  "seconds": 2.257392326999991,
+  "numeric_marginal_statuses": {
+    "base_integer": {
+      "numeric_success": false,
+      "numeric_status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    "hybrid_integer": {
+      "numeric_success": true,
+      "numeric_status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "max_equality_error": 3.3306690738754696e-16
+    }
+  },
+  "exact_rational_certificate": "eight-point-extension.json",
+  "raw_sha256": "9660cff61d729c43783961f346c148763213b5c20b72ba1ea88b4d01b956bbde",
+  "storage": "Full local rows retained compactly in eight-point-table.json; complete raw JSON and logs included in the session material archive."
+}

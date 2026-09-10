@@ -1,0 +1,153 @@
+{
+  "verified": true,
+  "scope": "General gcd theorem and exact complete norm-one obstruction classification through eight points; not all possible extension obstructions",
+  "examples": [
+    {
+      "cycles": [
+        3,
+        4
+      ],
+      "isolates": 0,
+      "order": 7,
+      "class_index": 39,
+      "representative": 1775,
+      "unit_coefficients": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coefficient_sum": 1,
+      "norm_square": 1,
+      "gram_rank": 6,
+      "gram_polynomial": "lambda*(lambda - 8)*(lambda - 7)*(lambda - 6)**2*(lambda - 4)**2",
+      "dimension18_extension_bound": 25
+    },
+    {
+      "cycles": [
+        3,
+        4
+      ],
+      "isolates": 1,
+      "order": 8,
+      "class_index": 148,
+      "representative": 39902,
+      "unit_coefficients": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "coefficient_sum": 1,
+      "norm_square": 1,
+      "gram_rank": 7,
+      "gram_polynomial": "lambda*(lambda - 8)*(lambda - 6)**2*(lambda - 4)**2*(lambda**2 - 12*lambda + 28)",
+      "dimension18_extension_bound": 25
+    },
+    {
+      "cycles": [
+        3,
+        5
+      ],
+      "isolates": 0,
+      "order": 8,
+      "class_index": 238,
+      "representative": 375932,
+      "unit_coefficients": [
+        2,
+        2,
+        2,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "coefficient_sum": 1,
+      "norm_square": 1,
+      "gram_rank": 7,
+      "gram_polynomial": "lambda*(lambda - 8)*(lambda - 6)**2*(lambda**2 - 10*lambda + 20)**2",
+      "dimension18_extension_bound": 24
+    }
+  ],
+  "small_critical_components": [
+    {
+      "type": "C3",
+      "vertices": 3,
+      "primitive_kernel_sum": 3
+    },
+    {
+      "type": "C4",
+      "vertices": 4,
+      "primitive_kernel_sum": 4
+    },
+    {
+      "type": "C5",
+      "vertices": 5,
+      "primitive_kernel_sum": 5
+    },
+    {
+      "type": "K1,4",
+      "vertices": 5,
+      "primitive_kernel_sum": 6
+    }
+  ],
+  "two_component_patterns": [
+    {
+      "types": [
+        "C3",
+        "C3"
+      ],
+      "vertices": 6,
+      "gcd": 3
+    },
+    {
+      "types": [
+        "C3",
+        "C4"
+      ],
+      "vertices": 7,
+      "gcd": 1
+    },
+    {
+      "types": [
+        "C3",
+        "C5"
+      ],
+      "vertices": 8,
+      "gcd": 1
+    },
+    {
+      "types": [
+        "C3",
+        "K1,4"
+      ],
+      "vertices": 8,
+      "gcd": 3
+    },
+    {
+      "types": [
+        "C4",
+        "C4"
+      ],
+      "vertices": 8,
+      "gcd": 4
+    }
+  ],
+  "independent_small_graph_controls": {
+    "all_labeled_graphs_tested": 1096,
+    "connected_PSD_singular_counts": {
+      "C3": 1,
+      "C4": 3,
+      "K1,4": 5,
+      "C5": 12
+    }
+  }
+}

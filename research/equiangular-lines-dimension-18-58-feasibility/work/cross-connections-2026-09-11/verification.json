@@ -1,0 +1,267 @@
+{
+  "verified": true,
+  "base_commit": "acb6f457a7bbf1cce3f8309a0b655ebe0498a836",
+  "source_count_sha256": "8a3e3f086fd0622f275e58e8a9535bae44e1c2f24b2aed7a6a3a8e10cd9cb126",
+  "inherited_model_fresh_check": {
+    "verified": true,
+    "PSD_blocks": 141,
+    "integer_inequalities": 279502
+  },
+  "atomic_trace": {
+    "verified": true,
+    "scope": "Specified seven moments cannot be traces of powers of any real symmetric matrix; not a complete 59-line nonexistence proof",
+    "moments": [
+      18,
+      7,
+      65,
+      -5,
+      1649,
+      -253,
+      46841,
+      -6853
+    ],
+    "polynomial_ascending": [
+      0,
+      -1,
+      5,
+      1
+    ],
+    "threshold": "16/3",
+    "shifted_polynomial_ascending": [
+      "7792/27",
+      "413/3",
+      "21",
+      "1"
+    ],
+    "Q": "82353",
+    "B": "439243",
+    "q_at_threshold": "7792/27",
+    "threshold_square": "60715264/729",
+    "square_gap": "679927/729",
+    "weighted_tail_gap": "27",
+    "necessary_disjunction": {
+      "Q_at_least": "60715264/729",
+      "or_3B_minus_16Q_at_most": 0
+    },
+    "equal_weight_quadrature_lower_bound_for_normalized_moments": "121430528/6670593",
+    "equal_weight_node_lower_integer": 19,
+    "rational_spectrum_controls": 200,
+    "uses_characteristic_polynomial_integrality": false,
+    "uses_root_isolation": false
+  },
+  "positive_mass_contrast": {
+    "positive_weight_representation_exists": true,
+    "meaning": "Arbitrary positive masses do realize these moments; unit masses cannot",
+    "exact_moments_checked": 8,
+    "moment_gram_determinant": "4461718528",
+    "compressed_multiplication": [
+      [
+        "0",
+        "0",
+        "0",
+        "-38291192/4357147"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "-38310323/4357147"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "250746789/8714294"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "2768609/8714294"
+      ]
+    ],
+    "orthogonal_polynomial": "(8714294*x**4 - 2768609*x**3 - 250746789*x**2 + 76620646*x + 76582384)/8714294",
+    "approximate_nodes": [
+      -5.33109117005534,
+      -0.42227763707833127,
+      0.7310341780091945,
+      5.340043556548778
+    ],
+    "approximate_masses": [
+      1.0490288539747463,
+      3.7480497434122957,
+      12.221495919722674,
+      0.9814254828902859
+    ],
+    "approximate_Bernstein_equal_weight_node_lower_bound": 18.340669071471655
+  },
+  "coprime_cycles": {
+    "verified": true,
+    "scope": "General gcd theorem and exact complete norm-one obstruction classification through eight points; not all possible extension obstructions",
+    "examples": [
+      {
+        "cycles": [
+          3,
+          4
+        ],
+        "isolates": 0,
+        "order": 7,
+        "class_index": 39,
+        "representative": 1775,
+        "unit_coefficients": [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coefficient_sum": 1,
+        "norm_square": 1,
+        "gram_rank": 6,
+        "gram_polynomial": "lambda*(lambda - 8)*(lambda - 7)*(lambda - 6)**2*(lambda - 4)**2",
+        "dimension18_extension_bound": 25
+      },
+      {
+        "cycles": [
+          3,
+          4
+        ],
+        "isolates": 1,
+        "order": 8,
+        "class_index": 148,
+        "representative": 39902,
+        "unit_coefficients": [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient_sum": 1,
+        "norm_square": 1,
+        "gram_rank": 7,
+        "gram_polynomial": "lambda*(lambda - 8)*(lambda - 6)**2*(lambda - 4)**2*(lambda**2 - 12*lambda + 28)",
+        "dimension18_extension_bound": 25
+      },
+      {
+        "cycles": [
+          3,
+          5
+        ],
+        "isolates": 0,
+        "order": 8,
+        "class_index": 238,
+        "representative": 375932,
+        "unit_coefficients": [
+          2,
+          2,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coefficient_sum": 1,
+        "norm_square": 1,
+        "gram_rank": 7,
+        "gram_polynomial": "lambda*(lambda - 8)*(lambda - 6)**2*(lambda**2 - 10*lambda + 20)**2",
+        "dimension18_extension_bound": 24
+      }
+    ],
+    "small_critical_components": [
+      {
+        "type": "C3",
+        "vertices": 3,
+        "primitive_kernel_sum": 3
+      },
+      {
+        "type": "C4",
+        "vertices": 4,
+        "primitive_kernel_sum": 4
+      },
+      {
+        "type": "C5",
+        "vertices": 5,
+        "primitive_kernel_sum": 5
+      },
+      {
+        "type": "K1,4",
+        "vertices": 5,
+        "primitive_kernel_sum": 6
+      }
+    ],
+    "two_component_patterns": [
+      {
+        "types": [
+          "C3",
+          "C3"
+        ],
+        "vertices": 6,
+        "gcd": 3
+      },
+      {
+        "types": [
+          "C3",
+          "C4"
+        ],
+        "vertices": 7,
+        "gcd": 1
+      },
+      {
+        "types": [
+          "C3",
+          "C5"
+        ],
+        "vertices": 8,
+        "gcd": 1
+      },
+      {
+        "types": [
+          "C3",
+          "K1,4"
+        ],
+        "vertices": 8,
+        "gcd": 3
+      },
+      {
+        "types": [
+          "C4",
+          "C4"
+        ],
+        "vertices": 8,
+        "gcd": 4
+      }
+    ],
+    "independent_small_graph_controls": {
+      "all_labeled_graphs_tested": 1096,
+      "connected_PSD_singular_counts": {
+        "C3": 1,
+        "C4": 3,
+        "K1,4": 5,
+        "C5": 12
+      }
+    }
+  },
+  "eight_point_check": {
+    "full_switching_class_count": 243,
+    "PSD_classes": 215,
+    "complete_odd_unit_forbidden_classes": [
+      148,
+      238
+    ],
+    "remaining_projective_hypermetric_classes": 213,
+    "seven_point_marginal_extension_exact": true,
+    "extension_support_size": 50,
+    "extension_count_sum": "2217471399",
+    "eight_point_integer_extension_known": false,
+    "scope": "Marginals with all signed eight-point hypermetric tests, not full eight-point SDP or a line construction"
+  },
+  "source_table_sha256": "4ef5ab18b6cf08ba97581a52624ae54dbede387b643ae671b6191129975fcfdb",
+  "seconds": 12.119646387000103
+}
