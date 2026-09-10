@@ -1,0 +1,59 @@
+{
+  "verified": true,
+  "scope": "Compact summary of exact replay; specified finite relaxations only, not line configurations or a 59-line nonexistence proof",
+  "input_sha256": "c497e1f4b0fa3ba8d187d2969cd9e2b2853a719dc2855682dab217cc9c063ca7",
+  "N": 59,
+  "dimension": 18,
+  "max_points": 7,
+  "harmonic_degree": 8,
+  "class_counts": [1,1,2,3,7,16,54],
+  "witnesses": {
+    "local": {
+      "local_verified": true,
+      "local_psd_blocks": 130,
+      "population_groups": 5170,
+      "integer_inequalities_checked": 279502,
+      "triangle_variance": "-94923580502727926227701/21816420597760000000000000000",
+      "triangle_covariance_psd": false,
+      "global_harmonic2_psd": false,
+      "global_harmonic4_psd": false
+    },
+    "joint2": {
+      "local_verified": true,
+      "local_psd_blocks": 130,
+      "population_groups": 5170,
+      "integer_inequalities_checked": 279502,
+      "triangle_variance": "5111621507783296949642638219/872656823910400000000000000000000",
+      "triangle_covariance_psd": true,
+      "global_harmonic2_psd": true,
+      "global_harmonic2_rank": 4,
+      "global_harmonic4_psd": false
+    },
+    "joint4": {
+      "local_verified": true,
+      "local_psd_blocks": 130,
+      "total_psd_blocks": 133,
+      "population_groups": 5170,
+      "integer_inequalities_checked": 279502,
+      "triangle_variance": "213386417232543134029495001028531/8726568239104000000000000000000000000",
+      "triangle_covariance_psd": true,
+      "global_harmonic2_psd": true,
+      "global_harmonic2_rank": 4,
+      "global_harmonic4_psd": true,
+      "global_harmonic4_rank": 8
+    }
+  },
+  "triangle_count_outer_range": {"min":18171,"max":18258,"count":88,"all_tested":false},
+  "independent_controls": {
+    "passed":true,
+    "canonical_masks_checked_all_permutations":76,
+    "fourth_tensor_inner_products_checked":75,
+    "actual_configuration_masks":[0,1],
+    "actual_configuration_triangle_variances":["0","0"],
+    "actual_configurations_passed_all_specified_local_and_joint_constraints":true
+  },
+  "environment":{"python":"3.13.5","numpy":"2.3.5","scipy":"1.17.0","sympy":"1.14.0"},
+  "first_full_replay_seconds":18.315135783000187,
+  "publication_replay_seconds":29.422528059999877,
+  "timing_note":"The report's 18.3 seconds describes the first frozen full replay. A subsequent byte-identity publication audit repeated all mathematical checks in 29.4 seconds. Timings are not hardware guarantees."
+}
