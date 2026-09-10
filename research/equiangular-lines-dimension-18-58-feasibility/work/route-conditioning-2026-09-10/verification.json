@@ -1,0 +1,160 @@
+{
+  "verified": true,
+  "integer_arithmetic": {
+    "verified": true,
+    "scope": "d=18 kernels used in the frozen proof; control tensor dot products use additional dynamic bounds",
+    "signed_int64_limit": 9223372036854775807,
+    "conservative_absolute_bounds": {
+      "mixed_fourth_histogram": 292874142597120000,
+      "symmetric_sixth_histogram": 9394652160000000,
+      "frame_histogram": 1101463552000,
+      "unused_fourth_power": 1500625
+    }
+  },
+  "base_commit": "75bac2af05c3e632632ab0245ffd1b0fa8c5d2e6",
+  "baseline_hashes_checked": 8,
+  "final_witness": {
+    "verified": true,
+    "additional_checks": {
+      "triangle_localizing": {
+        "triangle_count": 18214,
+        "covariance_triangle_four_point_orbit": [
+          "0",
+          "0",
+          "0"
+        ],
+        "passed": true
+      },
+      "mixed_tensor4": {
+        "rank": 28,
+        "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+      },
+      "symmetric_tensor6": {
+        "rank": 14,
+        "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+      },
+      "frame_localizing": [
+        {
+          "rank": 2,
+          "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+        },
+        {
+          "rank": 4,
+          "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+        },
+        {
+          "rank": 7,
+          "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+        },
+        {
+          "rank": 7,
+          "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+        }
+      ]
+    },
+    "input_sha256": "ddf5308652dc570ff6efeece875bec7cb3cf001ff7ac3e987e2f03ea17c9c4b0",
+    "scope": "Exact feasible pseudo-moments for the specified seven-point model, fixed T and scalar localizers, fourth-order mixed tensors, sixth-order symmetric tensors, and four frame localizers; NOT an actual line system.",
+    "triangle_count": 18214,
+    "exact_triangle_variance": "0",
+    "triangle_mean": "18214/32509",
+    "local_psd_blocks": 130,
+    "total_psd_blocks": 139,
+    "population_groups": 5170,
+    "integer_inequalities_checked": 279502,
+    "global_harmonic2": {
+      "rank": 4,
+      "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+    },
+    "global_harmonic4": {
+      "rank": 8,
+      "pivot_signs": "all strictly positive; zero-pivot rows verified zero"
+    },
+    "seconds": 8.46962072100041
+  },
+  "strict_strengthening_examples": {
+    "fourth_mixed_tensor_rejects_earlier_fixed_T_witness": {
+      "negative_pivot": 7,
+      "pivot": "-2568831828244805006157988440524695128568805231798708120517802278254667/373230005420214778708092215913286536767047258434020756656000000000000000000"
+    },
+    "triangle_localization_rejects_intermediate_witness": {
+      "triangle_count": 18214,
+      "covariance_triangle_four_point_orbit": [
+        "44197020207347293/10652549120000000000000",
+        "-44197020207347293/5326274560000000000000",
+        "44197020207347293/10652549120000000000000"
+      ],
+      "passed": false
+    }
+  },
+  "independent_controls": {
+    "passed": true,
+    "mixed_tensor_controls": [
+      {
+        "dimension": 4,
+        "exact_inner_products": 25,
+        "all_six_traces_zero": true,
+        "independent_least_squares_projector": true
+      },
+      {
+        "dimension": 12,
+        "exact_inner_products": 25,
+        "all_six_traces_zero": true,
+        "independent_least_squares_projector": false
+      }
+    ],
+    "sixth_tensor_controls": [
+      {
+        "dimension": 4,
+        "exact_inner_products": 49,
+        "trace_zero": true
+      }
+    ],
+    "actual_configurations": [
+      {
+        "mask": 0,
+        "N": 7,
+        "dimension": 18,
+        "triangle_count": 35,
+        "mixed4_psd": true,
+        "sym6_psd": true,
+        "frame_psd": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "fixed_triangle_localizing": true,
+        "direct_frame_entries_match": true
+      },
+      {
+        "mask": 1,
+        "N": 7,
+        "dimension": 18,
+        "triangle_count": 30,
+        "mixed4_psd": true,
+        "sym6_psd": true,
+        "frame_psd": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "fixed_triangle_localizing": true,
+        "direct_frame_entries_match": true
+      }
+    ],
+    "sharp_triangle_range": {
+      "min": 18184,
+      "max": 18258,
+      "count": 75
+    },
+    "seconds": 1.21096845799957
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "seconds": 9.740714339999613
+}
