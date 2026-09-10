@@ -16,4 +16,14 @@
 ### equiangular-lines-dimension-18
 
 * `Program`: 首轮独立探索（GPT-6）。
-* `Status`: 进行中。截至提交 `4dad3caa6a40fe6e8eac6f732f4c2f227a7b92df`（2026-09-06 14:47，北京时间），已有部分进展。已记录上下界重建及特定构造族限制；1718 个必要形式谱剩 315 项，59 条等角线的存在性尚未解决。
+* `Status`: 已完成（按仓库结果报告）。截至提交 `33cf5536f1ca536177d533cb34f3925263bd3c3a`，1718 个必要形式谱已全部排除，报告结论为十八维不存在 59 条等角线，58 条是否存在仍未决定。见[结果报告](research/equiangular-lines-dimension-18/output/result.md)与[不存在性证明](research/equiangular-lines-dimension-18/output/nonexistence.md)。
+
+### equiangular-lines-dimension-18-gpt-5.6
+
+* `Program`: GPT-5.6 独立重跑 59 条问题，与首轮 GPT-6 结果对照。
+* `Status`: 已初始化；当前单元仅含入口与输入材料，尚无研究结果记录。见[研究入口](research/equiangular-lines-dimension-18-gpt-5.6/ENTRY.md)。
+
+### equiangular-lines-dimension-18-58-feasibility
+
+* `Program`: 承接 [equiangular-lines-dimension-18](#equiangular-lines-dimension-18)，尝试简化 59 条证明、分析方法迁移、评估 58 条候选空间与规模，并实际推进。
+* `Status`: 已初始化，尚未启动。见[研究入口](research/equiangular-lines-dimension-18-58-feasibility/ENTRY.md)。
