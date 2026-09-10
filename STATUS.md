@@ -26,4 +26,4 @@
 ### equiangular-lines-dimension-18-58-feasibility
 
 * `Program`: 承接 [equiangular-lines-dimension-18](#equiangular-lines-dimension-18)，尝试简化 59 条证明、分析方法迁移、评估 58 条候选空间与规模，并实际推进。
-* `Status`: 已初始化，尚未启动。见[研究入口](research/equiangular-lines-dimension-18-58-feasibility/ENTRY.md)。
+* `Status`: 进行中，Owner 已确认启动。见[研究入口](research/equiangular-lines-dimension-18-58-feasibility/ENTRY.md)。
