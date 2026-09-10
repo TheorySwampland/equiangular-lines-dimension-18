@@ -1,19 +1,17 @@
 # 58 条等角线研究
 
-目标与权限见 [ENTRY.md](ENTRY.md)。**2026-09-11 起，当前主任务转向 58 条问题（`active`）；59 条不存在性证明的优化任务为 `pending`。** 转向依据、启动范围和恢复入口见 [STATUS.md](STATUS.md)。
+目标与权限见 [ENTRY.md](ENTRY.md)。**58 条问题为 active；59 条不存在性证明优化为 pending。** 状态与恢复入口见 [STATUS.md](STATUS.md)。
 
-## 当前主线：58 条问题
+## 当前进展
 
-先恢复并核验已有 58 条候选与证书，再从整数谱的结构分组、低秩投影及格几何入手，寻找成族排除机制、较小的结构分类或可精确检验的构造候选。保留构造方向；不将某个 57 线样本不可扩展当作一般不存在性结论，也不默认启动完整谱域硬算。
+[十四点核心继续报告](output/58-cycle-extension.md)：针对整数父谱 `(-5)^40,7^3,9,11^6,13^8`，建立秩三整数投影的正交轴定理，将参数从1至15压到 `{1,3,5,7,9,11}`；并排除 `k=11` 的 `C14` 核心。k=13、15的全部原始核心分支都已关闭。
 
-旧 59 条证明和本单元已有引理作为参考与对照，迁移时重新检查阶数、奇偶性、重数及计数条件。当前转向记录不包含新的数学排除或构造；先前对话中的候选数量须与原始材料和验证范围对照后再用于研究。
+本轮未新增整谱排除，该父谱仍存留。此前附件阶段的24个整数父谱及110个平方类/整数计数分支数量不变。剩余至多23个粗参数—核心拓扑组合仅描述本轮固定父谱，不表示一般58问题的全部候选。
 
-## 暂停任务：59 条证明优化（pending）
+[自足精确回放](work/cycle-extension-2026-09-11/README.md) · [正交轴证明](work/cycle-extension-2026-09-11/proof-axis.md) · [大参数及单圈排除](work/cycle-extension-2026-09-11/proof-large-k.md) · [验证摘要](work/cycle-extension-2026-09-11/verification.json) · [前轮附件与基线说明](input/58-cycle-extension-source.md)
 
-本任务暂停独立推进，未宣称完成替代性短证明。暂停时仍未关闭整个固定三角计数分支；既有推导、代码、证书及失败记录全部保留，不因转向改写为新的数学结论。
+## 暂停任务：59 优化
 
-最后报告：[等权求积与 Delaunay 几何](output/59-cross-connections.md)。该阶段材料包含短矩排除证书、仿射分量本原核系数和的 gcd 判据，以及八点以内范数一障碍的分类；更早的混合路线见 [59-hybrid.md](output/59-hybrid.md)。
+59优化未完成且暂停独立投入。此前短矩证书、gcd判据与局部障碍保留在 [59-cross-connections.md](output/59-cross-connections.md)，较早材料见 [59-hybrid.md](output/59-hybrid.md)、[59-conditioning.md](output/59-conditioning.md)、[59-route-reset.md](output/59-route-reset.md)。
 
-[59 优化精确回放](work/cross-connections-2026-09-11/README.md) · [验证摘要](work/cross-connections-2026-09-11/verification.json) · [固定计数研究](output/59-conditioning.md) · [路线重构](output/59-route-reset.md)
-
-原 59 条研究单元保持只读。伪矩、边缘计数和一般正权谱表示均不作为线系构造。恢复 59 条独立优化前，明确记录恢复决定并更新本页和任务状态。
+原59研究单元只读；没有将旧不存在性定理用于推断58不存在。新必要条件的可行性、计数见证和核标签均不等同于真实线系构造。恢复59独立优化前须明确更新任务状态。

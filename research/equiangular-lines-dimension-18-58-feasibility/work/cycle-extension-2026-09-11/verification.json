@@ -1,0 +1,242 @@
+{
+  "verified": true,
+  "remote_read_baseline": "9dc912adff7c3a8fe365c295a93c00f40662a21a",
+  "task_status": {
+    "58": "active",
+    "59_optimization": "pending"
+  },
+  "parent_spectrum": {
+    "-5": 40,
+    "7": 3,
+    "9": 1,
+    "11": 6,
+    "13": 8
+  },
+  "scope": "Complete indicated parameter exclusions inside one integer parent; NOT full parent exclusion or general 58 nonexistence",
+  "foundation_box_points": 81,
+  "foundation_types": 4,
+  "analytic_axis_result": "All D directions are on mutually orthogonal axes; each core cycle has even B and D counts",
+  "excluded_k": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15
+  ],
+  "remaining_k": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+  ],
+  "additional_excluded_case": {
+    "k": 11,
+    "core": [
+      14
+    ]
+  },
+  "coarse_remaining_parameter_topology_pairs": [
+    {
+      "k": 1,
+      "cycles": [
+        14
+      ]
+    },
+    {
+      "k": 1,
+      "cycles": [
+        10,
+        4
+      ]
+    },
+    {
+      "k": 1,
+      "cycles": [
+        8,
+        6
+      ]
+    },
+    {
+      "k": 1,
+      "cycles": [
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "k": 3,
+      "cycles": [
+        14
+      ]
+    },
+    {
+      "k": 3,
+      "cycles": [
+        10,
+        4
+      ]
+    },
+    {
+      "k": 3,
+      "cycles": [
+        8,
+        6
+      ]
+    },
+    {
+      "k": 3,
+      "cycles": [
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "k": 5,
+      "cycles": [
+        14
+      ]
+    },
+    {
+      "k": 5,
+      "cycles": [
+        10,
+        4
+      ]
+    },
+    {
+      "k": 5,
+      "cycles": [
+        8,
+        6
+      ]
+    },
+    {
+      "k": 5,
+      "cycles": [
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "k": 7,
+      "cycles": [
+        14
+      ]
+    },
+    {
+      "k": 7,
+      "cycles": [
+        10,
+        4
+      ]
+    },
+    {
+      "k": 7,
+      "cycles": [
+        8,
+        6
+      ]
+    },
+    {
+      "k": 7,
+      "cycles": [
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "k": 9,
+      "cycles": [
+        14
+      ]
+    },
+    {
+      "k": 9,
+      "cycles": [
+        10,
+        4
+      ]
+    },
+    {
+      "k": 9,
+      "cycles": [
+        8,
+        6
+      ]
+    },
+    {
+      "k": 9,
+      "cycles": [
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "k": 11,
+      "cycles": [
+        10,
+        4
+      ]
+    },
+    {
+      "k": 11,
+      "cycles": [
+        8,
+        6
+      ]
+    },
+    {
+      "k": 11,
+      "cycles": [
+        6,
+        4,
+        4
+      ]
+    }
+  ],
+  "k13_energy_cases": 19,
+  "k13_external_A_tests": 10800,
+  "k13_required_norm_min": "11/6",
+  "k13_actual_norm": "4/3",
+  "k15_trace_upper": "17/4",
+  "k15_required_trace": "9/2",
+  "k11_C14_placement_orbits": 47,
+  "k11_C14_balanced_labels": 55110132,
+  "k11_C14_rank_surviving_placements": 16,
+  "k11_C14_range_survivors": 0,
+  "rank_gate_controls": {
+    "verified": true,
+    "rational_range_controls": 48,
+    "positive": 24,
+    "negative": 24,
+    "singular_rank_boundaries": 24,
+    "scope": "Independent exact controls of the rank and cross-block identities, not line systems"
+  },
+  "new_whole_parent_exclusions": 0,
+  "prior_integer_parent_survivors_unchanged": 24,
+  "prior_count_scope": "24 comes from the separately replayed previous stage archive; this self-contained checker only recovers the fixed parent above",
+  "source_sha256": {
+    "replay.py": "2be1cabe9a39b7978a5069fe06468f78276c8fef8da7d48c17f44b679e7b1c57",
+    "verify_cycle_extension.py": "69867928ed228fcd3637596f8e65630be712e6330e2b27a84ae9de263d1dce8b",
+    "verify_foundation.py": "d292fae8f176add2d2a3abdbbf69b57c1d7b7ca92a30c552419d5b8b4e4f26b9",
+    "verify_k11_C14.py": "43860485b00de2443315cdebd63d0d59f1dcd0fd150585a6f2d3d91c7a9ba61e",
+    "verify_rank_gate.py": "e6fb7174dbea0a7e4945fc039373cb26396dde2208b7baa08891347a67260aae"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "elapsed_seconds": 32.23197637199996
+}
