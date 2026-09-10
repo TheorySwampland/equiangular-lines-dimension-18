@@ -1,0 +1,289 @@
+{
+  "verified": true,
+  "scope": "Finite-model feasibility and independent local/prefix obstructions; no new complete 59-line proof",
+  "base_commit": "31f0244c4724c8b6aed570901d132e57eb6eca85",
+  "input_sha256": "8a3e3f086fd0622f275e58e8a9535bae44e1c2f24b2aed7a6a3a8e10cd9cb126",
+  "integer_amgm_check": true,
+  "witnesses": {
+    "base_integer": {
+      "global_counts_nonnegative_integers": true,
+      "global_count_variables": 84,
+      "base_model_verified": true,
+      "base_psd_blocks": 139,
+      "integer_inequalities_checked": 279502,
+      "exact_triangle_variance": "0",
+      "forbidden_7_point_count": 504,
+      "frame_support_passes": false,
+      "moments": [
+        "18",
+        "7",
+        "65",
+        "-5",
+        "1649",
+        "-253",
+        "45689",
+        "-15840069"
+      ],
+      "simple_support_plus_slack": "-15428868",
+      "F_prefix": [
+        2,
+        -7,
+        -4,
+        43,
+        -74,
+        59,
+        -8,
+        35294
+      ],
+      "mod4_prefix_completions": 0
+    },
+    "hybrid_integer": {
+      "global_counts_nonnegative_integers": true,
+      "global_count_variables": 84,
+      "base_model_verified": true,
+      "base_psd_blocks": 139,
+      "integer_inequalities_checked": 279502,
+      "exact_triangle_variance": "0",
+      "forbidden_7_point_count": 0,
+      "frame_support_passes": true,
+      "moments": [
+        "18",
+        "7",
+        "65",
+        "-5",
+        "1649",
+        "-253",
+        "46841",
+        "-6853"
+      ],
+      "simple_support_plus_slack": "414716",
+      "F_prefix": [
+        2,
+        -7,
+        -4,
+        43,
+        -74,
+        59,
+        -14,
+        -27
+      ],
+      "mod4_prefix_completions": 4,
+      "total_psd_blocks": 141,
+      "short_prefix_obstruction": {
+        "verified": true,
+        "prefix": [
+          2,
+          -7,
+          -4,
+          43,
+          -74,
+          59
+        ],
+        "next_integer_coefficient_impossible": true,
+        "necessary_open_interval": [
+          -16,
+          -15
+        ],
+        "U_coefficients": [
+          24752,
+          -30576,
+          -5460,
+          15652,
+          -5772,
+          708,
+          0
+        ],
+        "critical_checks": [
+          {
+            "critical_interval": [
+              "2901787/10000000",
+              "725447/2500000"
+            ],
+            "derivative_endpoint_signs": [
+              -1,
+              1
+            ],
+            "U_lower": "14669865911813201269230796670068235302743/976562500000000000000000000000000000000",
+            "U_upper": "14670084930205911584487799957997312802743/976562500000000000000000000000000000000"
+          },
+          {
+            "critical_interval": [
+              "3234933/10000000",
+              "1617467/5000000"
+            ],
+            "derivative_endpoint_signs": [
+              1,
+              -1
+            ],
+            "U_lower": "118157033856821021078618898827451641555757/7812500000000000000000000000000000000000",
+            "U_upper": "118159128226624725000464422824244796555757/7812500000000000000000000000000000000000"
+          }
+        ]
+      }
+    }
+  },
+  "odd_unit_obstruction": {
+    "verified": true,
+    "points": 7,
+    "class_index": 39,
+    "mask": 1775,
+    "unit_coefficients": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "gram": [
+      [
+        5,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        5,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        5,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        5,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        5,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        5
+      ]
+    ],
+    "gram_eigenvalues": [
+      0,
+      4,
+      4,
+      6,
+      6,
+      7,
+      8
+    ],
+    "dimension18_extension_bound": 25
+  },
+  "rational_only_prefix_certificate": {
+    "verified": true,
+    "prefix": [
+      2,
+      -7,
+      -4,
+      43,
+      -74,
+      59
+    ],
+    "U_coefficients": [
+      24752,
+      -30576,
+      -5460,
+      15652,
+      -5772,
+      708,
+      0
+    ],
+    "substitution": "t=2/7+s/21, 0<=s<=1",
+    "bernstein_coefficients": [
+      "252568/16807",
+      "108098/7203",
+      "25784/1715",
+      "11089/735",
+      "60080/3969",
+      "25772/1701",
+      "11000/729"
+    ],
+    "U_lower": "108098/7203",
+    "U_upper": "25772/1701",
+    "derivative_points": [
+      "2/7",
+      "3/10",
+      "1/3"
+    ],
+    "derivative_values": [
+      "-6108/2401",
+      "11613/3125",
+      "-632/81"
+    ],
+    "next_coefficient_must_be_integer_in_open_interval": [
+      -16,
+      -15
+    ],
+    "root_isolation_used": false,
+    "scope": "Excludes every real-rooted integer completion of the stated prefix, not all T=18214 candidates."
+  },
+  "independent_trace_controls": [
+    {
+      "N": 8,
+      "mask": 0,
+      "exact_trace_identities": 8,
+      "support_bound_not_applied_to_this_smaller_N": true
+    },
+    {
+      "N": 8,
+      "mask": 1,
+      "exact_trace_identities": 8,
+      "support_bound_not_applied_to_this_smaller_N": true
+    },
+    {
+      "N": 9,
+      "mask": 1,
+      "exact_trace_identities": 8,
+      "support_bound_not_applied_to_this_smaller_N": true
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "seconds": 27.631844552000075
+}
