@@ -1,19 +1,21 @@
-# 58 条等角线：全局覆盖与方法迁移
+# 58 条等角线：全局覆盖与结构约束
 
-目标与权限见 [ENTRY.md](ENTRY.md)。**58 存在性为 active；59 证明优化为 pending。** 当前主线已从逐项清理整数谱转为一般候选的全局覆盖，决定和执行边界见 [STATUS.md](STATUS.md)。
+核心目标是决定十八维58条是否存在。**58为active；59证明优化为pending。** 清空剩余十个整数谱不再作为默认主线；方向与覆盖边界见 [STATUS.md](STATUS.md)、[ENTRY.md](ENTRY.md)。
 
-## 最新结果
+## 当前阶段
 
-[58-global-transfer.md](output/58-global-transfer.md) 给出三个有明确范围的结果：任意基础矩候选的不可约因子次数至多十一，次数大于四的因子总次数也至多十一；完整排除非整数谱 `(-5)^40,11^16,12±sqrt(41)`；结合三个已有整数排除，关闭至多四个不同Seidel特征值的整个层。
+[单位余因子与两高次前沿](output/58-unit-cofactor.md)给出不要求整数特征值的统一投影约束。两个高次不可约因子同时出现的完整基础层共369项，本轮排除306项，仍留63项。十一阶不可约因子的可能实现进一步限为P=t⁷R、R迹一、平方迹二十一、常数项绝对值二或三；该边界尚未完整枚举。
 
-[完整证明](work/global-transfer-2026-09-11/proof.md) · [标准库回放](work/global-transfer-2026-09-11/README.md) · [验证摘要](work/global-transfer-2026-09-11/verification.json) · [来源及继承边界](input/58-global-transfer-source.md)。
+这些都是一般候选路线中的明确分层结果，不能作为整个58问题的分母或完成比例。当前没有58条构造，也没有一般不存在性证明。
 
-十一阶圆分因子给出了基础矩域内的紧例，说明高次非整数部分不能仅靠前三个多项式系数删去。这不是线系构造。新两点余因子接口完全在整数或有理多项式系数中工作，不再要求全部谱根为整数；一般系数盒仍可能很大。
+[完整证明](work/high-factor-frontier-2026-09-11/proof.md) · [全部层的状态](work/high-factor-frontier-2026-09-11/frontier-status.json) · [369项索引](work/high-factor-frontier-2026-09-11/frontier.json) · [从头回放](work/high-factor-frontier-2026-09-11/README.md) · [验证摘要](work/high-factor-frontier-2026-09-11/verification.json)。
 
-一般58存在性尚未判定，非整数高次层未全部枚举。已经交付的“十个整数谱存留”只描述整数子域，不能作为总进度或结束标准。当前读取基线仍有此前附件阶段尚未完全归档的证据，详见STATUS；本轮新回放不依赖这些附件。
+本轮完整再生130个五次因子、30个六次因子，两套实现与两种补部组合均核对一致。新规则来自单位余因子的谱留数、模四与整数投影几何；它对全部满足条件的因子有效，不按方便的非整数例子逐个推进。
 
-## 既有研究
+## 保留成果和未处理范围
 
-[支撑容量](output/58-support-capacity.md)、[dyadic框架](output/58-dyadic-frame.md)、[ID20框架奇偶证明](work/frame-parity-2026-09-11/)、[Kron归约](output/58-k11-kron.md)均保留。已经关闭的整数谱不再投入其局部扩展。
+[上轮全局因子界与非整数迁移](output/58-global-transfer.md)仍是输入。所有因子次数至四的层、单一高次因子各层和本轮剩余63项均未整体解决。此前整数谱成果保留，远端与附件的同步差异在STATUS中单列。
 
-59优化的最后研究入口仍为 [跨领域连接](output/59-cross-connections.md)。pending 不表示完成或取消；不得静默恢复为独立主任务。原59研究单元及既有数学文件不修改。
+59优化仍未取得替代性完整证明，暂停不撤回旧定理。恢复入口：[跨领域连接](output/59-cross-connections.md)、[混合研究](output/59-hybrid.md)、[固定计数](output/59-conditioning.md)。未经明确决定不恢复其独立投入。
+
+原59单元、已入库历史证明、ENTRY与AGENTS均不修改。本轮来源见 [输入记录](input/58-unit-cofactor-source.md)。
