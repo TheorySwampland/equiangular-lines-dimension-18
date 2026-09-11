@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "date": "2026-09-12",
+  "scope": "Two new uniform multiplicity theorems and their exact four-layer impact; not general 58-line nonexistence",
+  "base_commit": "94ba632f5d7a03aff18cda851e019d08089a57be",
+  "new_theorems": {
+    "norm_two_odd_multiplicity_must_equal": 3,
+    "norm_two_even_multiplicities_at_least_ten_excluded": true,
+    "combined_with_inherited_m8_allowed_multiplicities": [2,3,4,6]
+  },
+  "finite_checks": {
+    "complete_class_norm_cases": 47920,
+    "integer_trace_cases": 6810,
+    "full_even_necessary_ranks": [3,4,8],
+    "binary_rank_two_matrices": 849,
+    "ordered_half_integral_type_pairs": 61,
+    "allowed_signed_entries": 173,
+    "even_h8_candidates": [[12,30,10,18],[14,14,26,18]],
+    "core_rank_lower_bound": 14,
+    "rank14_middle_type_required": 14,
+    "rank14_middle_type_capacity": 8
+  },
+  "independent_audit": {
+    "verified": true,
+    "rank_first_class_cases": 6810,
+    "necessary_patterns": 6,
+    "type_pair_tables_recomputed": 61,
+    "actual_even_cycle_core_partitions": 8,
+    "actual_small_Seidel_matrices": 24,
+    "rational_spectral_projectors": 44,
+    "exact_row_identities": 336
+  },
+  "four_layer_impact": {
+    "old_remaining": 145380,
+    "new_exclusions": 45216,
+    "remaining": 100164,
+    "basic_covered": 65800,
+    "layers": {
+      "low-ledger": {"basic":44475,"old_remaining":24781,"basic_covered_by_combined_norm_two_rule":8817,"new_exclusions":4567,"remaining":20214},
+      "single-high-5-ledger": {"basic":50992,"old_remaining":25968,"basic_covered_by_combined_norm_two_rule":11234,"new_exclusions":7048,"remaining":18920},
+      "single-high-6-ledger": {"basic":88652,"old_remaining":44523,"basic_covered_by_combined_norm_two_rule":19105,"new_exclusions":13405,"remaining":31118},
+      "single-high-7-ledger": {"basic":123030,"old_remaining":50108,"basic_covered_by_combined_norm_two_rule":26644,"new_exclusions":20196,"remaining":29912}
+    },
+    "independent_factor_count": {
+      "verified": true,
+      "basic_covered_counts": {"low-ledger":8817,"single-high-5-ledger":11234,"single-high-6-ledger":19105,"single-high-7-ledger":26644},
+      "unit_groups": 260,
+      "norm_two_low_factors": 692,
+      "no_parent_ledger_used": true,
+      "high_library_sha256": "2e82e9e3f9ce3a1c0b6c2a3f93f0d02418ddda7b1300b0ec4877863267b2ade3"
+    }
+  },
+  "old_complete_deletion_domains_rebuilt": 946,
+  "newly_closed_unfinished_high_headers": 0,
+  "unfinished_high_headers": 23,
+  "projection_only_countercontrol": {"rank":3,"frame_constant":16,"nonzero_root_points":24,"zero_points":34,"binary_class_sizes":[8,8,8],"not_a_58_line_configuration":true},
+  "general_58_decided": false,
+  "no_Lean_formalization": true,
+  "verification_scope_note": "Default replay regenerates finite checks only. The full-ledger option requires the hash-identified prior source archive."
+}
