@@ -1,17 +1,17 @@
 # 58 条等角线研究
 
-目标与权限见 [ENTRY.md](ENTRY.md)。当前主任务为 **58 条问题（active）**；**59 条不存在性证明优化为 pending**。状态与恢复入口见 [STATUS.md](STATUS.md)。
+目标与权限见 [ENTRY.md](ENTRY.md)。当前主任务为 58 条存在性研究（`active`）；59 条证明优化保持 `pending`，没有恢复独立投入。详见 [STATUS.md](STATUS.md)。
 
 ## 当前结果
 
-最新报告：[Kron 消元与 k=11 完整排除](output/58-k11-kron.md)。固定整数谱 `(-5)^40,7^3,9,11^6,13^8` 的 k=11 四种核心全部关闭，现余 k=1,3,5,7,9。整个父谱未排除，整数父谱存留总数仍为24，一般58条存在性未判定。
+[最新报告：两个整数谱的整体排除](output/58-dyadic-frame.md)。本轮新增排除 ID4 与 ID18，并补入此前附件阶段的 ID20 整谱证明。28 项整数谱基础域累计排除七项，余 21 项；一般非整数谱及 58 的存在性仍未决定。
 
-本轮先处理四个 B 点的整数根 Gram，再做网络 Schur 补与三维轴检验。C14 子案已有短解析秩证明；多圈的25个投影核心因外部 A 点范数不能等于4/3全部排除。同一间距引理把 k=9 的 B 位置轨道从241个压到60个，未将其解释为完整配置数量。
+ID18 由十三维支撑与相对界直接排除。ID4 由二幂判别式、奇素数饱和障碍和 A3 根框架迫出六组四面体，最终出现整数轴能量与 58/3 的矛盾；另有外部点至多三十的独立终局。
 
-[完整证明](work/cycle-k11-2026-09-11/proof-k11.md) · [短网络证明](work/cycle-k11-2026-09-11/proof-kron.md) · [精确回放](work/cycle-k11-2026-09-11/README.md) · [摘要](work/cycle-k11-2026-09-11/summary.json) · [上一阶段](output/58-cycle-extension.md)
+[完整证明](work/dyadic-frame-2026-09-11/proof.md) · [有限精确核验](work/dyadic-frame-2026-09-11/verify.py) · [验证摘要](work/dyadic-frame-2026-09-11/verification.json) · [此前 ID20 整谱证明](work/frame-parity-2026-09-11/proof.md)
 
-## 暂停的 59 优化
+远端已有的 [Kron 边界消元](output/58-k11-kron.md) 和[偶圈扩展](output/58-cycle-extension.md)作为历史成果保留；ID20 已完整关闭，当前不再继续其 k=9 等子分支。下一阶段比较余下父谱的投影支撑维数和低秩投影格，保留构造方向，不默认全域硬算。
 
-59优化尚未得到替代性完整证明；暂停状态不等于完成或取消。最后入口为 [跨领域连接](output/59-cross-connections.md)，其短证书与已证引理可作为58研究的参考。恢复独立59优化前须明确更新任务状态。
+## 59 优化（pending）
 
-原59研究单元和历史证明保持只读。伪矩、形式谱和计数见证不作为线系构造。
+恢复入口仍为 [跨领域连接](output/59-cross-connections.md)、[混合研究](output/59-hybrid.md)、[固定计数](output/59-conditioning.md)、[路线重构](output/59-route-reset.md)。尚无新的替代性完整 59 证明；原 59 单元保持只读。恢复独立优化须显式更新任务状态。
