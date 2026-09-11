@@ -1,17 +1,21 @@
 # 58 条等角线研究
 
-目标与权限见 [ENTRY.md](ENTRY.md)。当前主任务为 58 条存在性研究（`active`）；59 条证明优化保持 `pending`，没有恢复独立投入。详见 [STATUS.md](STATUS.md)。
+目标与权限见 [ENTRY.md](ENTRY.md)。**58 条存在性为 active；59 条不存在性证明优化为 pending。** 当前状态和恢复入口见 [STATUS.md](STATUS.md)。
 
 ## 当前结果
 
-[最新报告：两个整数谱的整体排除](output/58-dyadic-frame.md)。本轮新增排除 ID4 与 ID18，并补入此前附件阶段的 ID20 整谱证明。28 项整数谱基础域累计排除七项，余 21 项；一般非整数谱及 58 的存在性仍未决定。
+已合并远端 dyadic-frame 阶段与此前附件的支撑容量阶段，完整整数谱排除 ID 为 `{3,4,5,6,12,18,20,27}`。28 项整数谱基础域剩 20 项；这不是一般 58 条问题的全部候选域，仍无 58 条构造或一般不存在性证明。
 
-ID18 由十三维支撑与相对界直接排除。ID4 由二幂判别式、奇素数饱和障碍和 A3 根框架迫出六组四面体，最终出现整数轴能量与 58/3 的矛盾；另有外部点至多三十的独立终局。
+本次同步新增到远端的是 ID3 的投影能量排除。ID18 与远端已有证明去重；ID4 的完整排除继续采用 dyadic-frame 证明。ID20 已完整关闭，不再以其小 k 圈扩展为独立研究任务。
 
-[完整证明](work/dyadic-frame-2026-09-11/proof.md) · [有限精确核验](work/dyadic-frame-2026-09-11/verify.py) · [验证摘要](work/dyadic-frame-2026-09-11/verification.json) · [此前 ID20 整谱证明](work/frame-parity-2026-09-11/proof.md)
+* [支撑容量报告（含同步说明）](output/58-support-capacity.md)、[精确回放](work/support-capacity-2026-09-11/README.md)、[验证摘要](work/support-capacity-2026-09-11/verification.json)。历史 109 分支的完整证书输入已入库，39 排除与 70 有理存留保持原范围。
+* [Dyadic 框架与四面体刚性](output/58-dyadic-frame.md)、[完整证明与回放](work/dyadic-frame-2026-09-11/README.md)。保留 ID4、ID18 的远端证明及早期基线恢复。
+* [ID20 框架奇偶性证明](work/frame-parity-2026-09-11/)、[Kron 历史归约](output/58-k11-kron.md)、[偶圈历史研究](output/58-cycle-extension.md)。
 
-远端已有的 [Kron 边界消元](output/58-k11-kron.md) 和[偶圈扩展](output/58-cycle-extension.md)作为历史成果保留；ID20 已完整关闭，当前不再继续其 k=9 等子分支。下一阶段比较余下父谱的投影支撑维数和低秩投影格，保留构造方向，不默认全域硬算。
+后续优先比较余下父谱的投影支撑维数、整体框架能量及取等结构；只有这些条件不能直接处理时，再投入根格分类或扩展搜索。保留构造方向，不默认全域硬算。
 
-## 59 优化（pending）
+## 暂停的 59 优化
 
-恢复入口仍为 [跨领域连接](output/59-cross-connections.md)、[混合研究](output/59-hybrid.md)、[固定计数](output/59-conditioning.md)、[路线重构](output/59-route-reset.md)。尚无新的替代性完整 59 证明；原 59 单元保持只读。恢复独立优化须显式更新任务状态。
+59 优化没有取得新的替代性完整证明，暂停不等于完成或撤回旧定理。最后入口为 [跨领域连接](output/59-cross-connections.md)，更早材料见 [混合研究](output/59-hybrid.md)、[固定计数](output/59-conditioning.md) 和 [路线重构](output/59-route-reset.md)。恢复前必须明确记录决定。
+
+原 59 研究单元及已有数学文件保持不变。本次同步范围与原始载荷见 [来源记录](input/58-support-capacity-source.md)。
