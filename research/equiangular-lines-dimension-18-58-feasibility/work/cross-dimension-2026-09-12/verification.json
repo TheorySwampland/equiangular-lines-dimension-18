@@ -1,0 +1,122 @@
+{
+  "verified_finite_checks": true,
+  "scope": "Elementary consequences of external dimension bounds and exact positive controls; not a new full-spectrum exclusion.",
+  "external_dimension_bounds": {
+    "14": 28,
+    "15": 36,
+    "16": 40,
+    "17": 48
+  },
+  "support_bounds": [
+    {
+      "projection_dimension": 1,
+      "orthogonal_complement_dimension": 17,
+      "external_upper_bound": 48,
+      "support_at_least_for_58": 10,
+      "relative_bound_only_support": 7
+    },
+    {
+      "projection_dimension": 2,
+      "orthogonal_complement_dimension": 16,
+      "external_upper_bound": 40,
+      "support_at_least_for_58": 18,
+      "relative_bound_only_support": 16
+    },
+    {
+      "projection_dimension": 3,
+      "orthogonal_complement_dimension": 15,
+      "external_upper_bound": 36,
+      "support_at_least_for_58": 22,
+      "relative_bound_only_support": 22
+    },
+    {
+      "projection_dimension": 4,
+      "orthogonal_complement_dimension": 14,
+      "external_upper_bound": 28,
+      "support_at_least_for_58": 30,
+      "relative_bound_only_support": 28
+    }
+  ],
+  "universal_58_pair_constraint": {
+    "different_sign_count_min": 8,
+    "different_sign_count_max": 48,
+    "off_diagonal_abs_S_squared_max": 40
+  },
+  "anchor_projection_inner_products": [
+    "1/6",
+    "-1/4"
+  ],
+  "frame_defects": [
+    {
+      "dimension": 16,
+      "line_count": 40,
+      "frame_defect_squared": "60",
+      "relative_bound_for_cosine_one_fifth": "128/3"
+    },
+    {
+      "dimension": 17,
+      "line_count": 48,
+      "frame_defect_squared": "1152/17",
+      "relative_bound_for_cosine_one_fifth": "51"
+    },
+    {
+      "dimension": 18,
+      "line_count": 58,
+      "frame_defect_squared": "754/9",
+      "relative_bound_for_cosine_one_fifth": "432/7"
+    },
+    {
+      "dimension": 21,
+      "line_count": 126,
+      "frame_defect_squared": "0",
+      "relative_bound_for_cosine_one_fifth": "126"
+    },
+    {
+      "dimension": 22,
+      "line_count": 176,
+      "frame_defect_squared": "0",
+      "relative_bound_for_cosine_one_fifth": "176"
+    },
+    {
+      "dimension": 23,
+      "line_count": 276,
+      "frame_defect_squared": "0",
+      "relative_bound_for_cosine_one_fifth": "276"
+    }
+  ],
+  "positive_control": {
+    "seed_lines": 57,
+    "rank": 18,
+    "pairs": 1596,
+    "signed_sum_difference_tests": 3192,
+    "minimum_tested_support": 23,
+    "maximum_off_diagonal_abs_S_squared": 13,
+    "support_histogram": {
+      "23": 36,
+      "24": 126,
+      "25": 324,
+      "26": 432,
+      "27": 444,
+      "28": 198,
+      "29": 36,
+      "30": 36,
+      "31": 198,
+      "32": 444,
+      "33": 432,
+      "34": 324,
+      "35": 126,
+      "36": 36
+    }
+  },
+  "seed_source_sha256": {
+    "construction.py": "d5eaaf49ad6aad7c6e2a090e8ec0faa6edff6f48618d2402a3be464d869f1768",
+    "exact.py": "6a7991f10afd3f0fa09a6872046b577d7d16df0231944b40be9b7b8ebf84832f"
+  },
+  "not_executed": [
+    "Complete 16/17-dimensional benchmark search",
+    "Global application of these support cuts to the 58 candidate ledger",
+    "Construction by lifting a 17-dimensional extremal system"
+  ],
+  "new_complete_parent_spectra_excluded": 0,
+  "general_58_decided": false
+}
