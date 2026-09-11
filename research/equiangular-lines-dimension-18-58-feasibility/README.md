@@ -1,19 +1,23 @@
-# 58 条等角线：一般候选与全局结构
+# 58 条等角线：全局覆盖与共同投影几何
 
-核心目标是决定十八维58条是否存在。**58为active，59证明优化为pending。** 清空整数谱子域不作为默认主线。任务边界见 [ENTRY.md](ENTRY.md)，统一状态见 [STATUS.md](STATUS.md)。
+核心目标是决定十八维58条是否存在。**58为active；59证明优化为pending。** 清空整数谱子域不作为默认主线。当前仍无58条完整构造或一般不存在性证明。
 
-## 最新结果
+## 当前结果
 
-[小范数投影与模三秩一](output/58-small-norm.md)将单位余因子的必要端点压为(m,R(0))=(2,−1)，并证明奇数m、|R(0)|=3时只能m=1。由此完整关闭十一阶因子层的范数三边界：该层只可能P=t⁷R、R迹一、平方迹二十一、常数项绝对值二，其完整候选数和实现性仍未知。
+最新报告：[偶重数八与范数三余因子](output/58-even-three.md)。对任意规范候选P=t⁸R、R(0)≠0，本轮证明|R(0)|≠3，不要求其他特征值为整数。证明同时使用有限域低秩、E7对偶格、子空间框架和跨块等式；全部四组类型支撑均已关闭。
 
-完整两高次层由63项余域减到60项，分别为57个(5,5)和3个(5,6)。全部不可约因子次数≤4的基础域独立恢复为44475项；只施加本轮两规则，排除9965+2687项，余31823项。这个余数没有合并全部旧条件，不等于现行全部Seidel候选数，更不是整个58问题的分母。
+此前未同步的prime-cofactor阶段已经补入并重新回放：可实现候选的高次不可约部分总次数至多十，十一阶层和(5,6)层已整体排除。这是旧成果同步；远端small-norm的更强单位规则和奇重数范数三定理保留不变。
 
-[完整证明](work/small-norm-2026-09-11/proof.md) · [标准库回放](work/small-norm-2026-09-11/README.md) · [精确验证](work/small-norm-2026-09-11/verification.json) · [全局前沿状态](work/small-norm-2026-09-11/frontier-status.json)
+完整369项两高次基础层中，合并旧规则排除314项，本轮新增21项，剩34项，均为(5,5)。其中32项余因子范数二，四、五各一项。这不是一般58的全部候选数。
 
-## 尚未闭合
+[新证明](work/even-three-2026-09-11/proof.md) · [回放与审计](work/even-three-2026-09-11/README.md) · [验证](work/even-three-2026-09-11/verification.json) · [完整两高次记录](work/even-three-2026-09-11/frontier-update.json) · [全局状态](STATUS.md)。
 
-一般58仍无完整构造或不存在性证明。低次余域、单一五至十次高因子加补部、十一阶范数二边界和60项双高次余域均未关闭。新的范数二投影子模型通过了整性、紧框架、逐行对角关系与两点Cauchy，却不满足共同矩阵的非对角关系，不能作为构造，也表明不应只重复同类低阶约束。
+## 保留成果
 
-优先比较非对角谱投影相容性和整数格陪集对整个范数二族的作用，同时维护全部结构层的覆盖账目。旧单位定理及高次生成记录见 [58-unit-cofactor.md](output/58-unit-cofactor.md)，全局次数界见 [58-global-transfer.md](output/58-global-transfer.md)。
+* [Small-norm阶段](output/58-small-norm.md)：更强单位规则、奇重数范数三及低次域44475的独立恢复。保留其子模型，新增审计说明它不满足prime阶段的混合子式整除。
+* [补入的prime-cofactor证明](work/prime-cofactor-2026-09-11/proof.md)：范数二/三奇重数排除与高次总次数十界；[回放](work/prime-cofactor-2026-09-11/README.md)。
+* [单位余因子与高次库](output/58-unit-cofactor.md)、[全局因子界与迁移](output/58-global-transfer.md)：历史范围与证据保留，当前计数以STATUS为准。
 
-59优化暂停入口仍为 [跨领域连接](output/59-cross-connections.md)。pending不表示完成或撤回旧定理；未经明确决定不恢复独立投入。原59单元、ENTRY、AGENTS与已有数学源文件保持不变。本轮来源见 [58-small-norm-source.md](input/58-small-norm-source.md)。
+低次层和单一五至十次高因子层仍未整体解决。下一步按混合子式、格陪集或跨行符号约束的全局作用比较路线，不默认逐项清理34项。
+
+59优化仍为pending；恢复入口为[跨领域连接](output/59-cross-connections.md)、[混合研究](output/59-hybrid.md)、[固定计数](output/59-conditioning.md)。暂停不等于完成或撤回既有定理。原59、ENTRY、AGENTS及历史数学文件保持不变。
