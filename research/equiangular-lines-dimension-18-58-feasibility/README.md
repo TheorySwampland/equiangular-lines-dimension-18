@@ -1,21 +1,19 @@
-# 58 条等角线研究
+# 58 条等角线：全局覆盖与方法迁移
 
-目标与权限见 [ENTRY.md](ENTRY.md)。**58 条存在性为 active；59 条不存在性证明优化为 pending。** 当前状态和恢复入口见 [STATUS.md](STATUS.md)。
+目标与权限见 [ENTRY.md](ENTRY.md)。**58 存在性为 active；59 证明优化为 pending。** 当前主线已从逐项清理整数谱转为一般候选的全局覆盖，决定和执行边界见 [STATUS.md](STATUS.md)。
 
-## 当前结果
+## 最新结果
 
-已合并远端 dyadic-frame 阶段与此前附件的支撑容量阶段，完整整数谱排除 ID 为 `{3,4,5,6,12,18,20,27}`。28 项整数谱基础域剩 20 项；这不是一般 58 条问题的全部候选域，仍无 58 条构造或一般不存在性证明。
+[58-global-transfer.md](output/58-global-transfer.md) 给出三个有明确范围的结果：任意基础矩候选的不可约因子次数至多十一，次数大于四的因子总次数也至多十一；完整排除非整数谱 `(-5)^40,11^16,12±sqrt(41)`；结合三个已有整数排除，关闭至多四个不同Seidel特征值的整个层。
 
-本次同步新增到远端的是 ID3 的投影能量排除。ID18 与远端已有证明去重；ID4 的完整排除继续采用 dyadic-frame 证明。ID20 已完整关闭，不再以其小 k 圈扩展为独立研究任务。
+[完整证明](work/global-transfer-2026-09-11/proof.md) · [标准库回放](work/global-transfer-2026-09-11/README.md) · [验证摘要](work/global-transfer-2026-09-11/verification.json) · [来源及继承边界](input/58-global-transfer-source.md)。
 
-* [支撑容量报告（含同步说明）](output/58-support-capacity.md)、[精确回放](work/support-capacity-2026-09-11/README.md)、[验证摘要](work/support-capacity-2026-09-11/verification.json)。历史 109 分支的完整证书输入已入库，39 排除与 70 有理存留保持原范围。
-* [Dyadic 框架与四面体刚性](output/58-dyadic-frame.md)、[完整证明与回放](work/dyadic-frame-2026-09-11/README.md)。保留 ID4、ID18 的远端证明及早期基线恢复。
-* [ID20 框架奇偶性证明](work/frame-parity-2026-09-11/)、[Kron 历史归约](output/58-k11-kron.md)、[偶圈历史研究](output/58-cycle-extension.md)。
+十一阶圆分因子给出了基础矩域内的紧例，说明高次非整数部分不能仅靠前三个多项式系数删去。这不是线系构造。新两点余因子接口完全在整数或有理多项式系数中工作，不再要求全部谱根为整数；一般系数盒仍可能很大。
 
-后续优先比较余下父谱的投影支撑维数、整体框架能量及取等结构；只有这些条件不能直接处理时，再投入根格分类或扩展搜索。保留构造方向，不默认全域硬算。
+一般58存在性尚未判定，非整数高次层未全部枚举。已经交付的“十个整数谱存留”只描述整数子域，不能作为总进度或结束标准。当前读取基线仍有此前附件阶段尚未完全归档的证据，详见STATUS；本轮新回放不依赖这些附件。
 
-## 暂停的 59 优化
+## 既有研究
 
-59 优化没有取得新的替代性完整证明，暂停不等于完成或撤回旧定理。最后入口为 [跨领域连接](output/59-cross-connections.md)，更早材料见 [混合研究](output/59-hybrid.md)、[固定计数](output/59-conditioning.md) 和 [路线重构](output/59-route-reset.md)。恢复前必须明确记录决定。
+[支撑容量](output/58-support-capacity.md)、[dyadic框架](output/58-dyadic-frame.md)、[ID20框架奇偶证明](work/frame-parity-2026-09-11/)、[Kron归约](output/58-k11-kron.md)均保留。已经关闭的整数谱不再投入其局部扩展。
 
-原 59 研究单元及已有数学文件保持不变。本次同步范围与原始载荷见 [来源记录](input/58-support-capacity-source.md)。
+59优化的最后研究入口仍为 [跨领域连接](output/59-cross-connections.md)。pending 不表示完成或取消；不得静默恢复为独立主任务。原59研究单元及既有数学文件不修改。
