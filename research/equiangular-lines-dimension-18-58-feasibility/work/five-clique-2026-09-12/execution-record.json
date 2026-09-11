@@ -1,0 +1,59 @@
+{
+  "date": "2026-09-12",
+  "baseline_commit": "b168bf6bd8726f7cf6f698aeab4d458540fd233e",
+  "location": "local execution environment; no GitHub Actions",
+  "discovery": {
+    "method": "Eigenvector separation followed by LP dual; exact new six-class probability implementation; integer vector rounding and rational weights",
+    "max_points": 6,
+    "anchors": 4,
+    "kernel_degrees": [
+      0,
+      1,
+      2
+    ],
+    "integer_vector_bounds_tried": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      100,
+      256
+    ],
+    "selected_bound": 64,
+    "selected_terms": 13,
+    "selected_weight_rounding_denominator": 100000,
+    "no_floating_solver_status_used_for_proof": true,
+    "no_certificate_at_tested_bounds_at_most": 16
+  },
+  "standalone_search_replay": {
+    "iterations": 45,
+    "numerical_margin_not_certificate": -3.307924024278023e-05,
+    "seconds": 1.1129166709999936
+  },
+  "backtests": [
+    "N57 no negative five: exact pseudodata for all nine matrices",
+    "N58 no negative six: exact pseudodata for all nine matrices"
+  ],
+  "not_executed": [
+    "General 58 construction",
+    "Complete joint ten-pillar residual completion",
+    "Recount of historic general spectral ledger",
+    "Lean formalization"
+  ],
+  "archive_note": "Large intermediate numerical cut logs are retained in the delivery archive; default proof replay depends only on current work files.",
+  "clean_replay": {
+    "verified": true,
+    "audit": true,
+    "seconds": 0.948385853000218,
+    "only_current_work_files": true
+  }
+}
