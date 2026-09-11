@@ -1,15 +1,13 @@
-# 十八维58条：路线复审与共同矩阵实现
+# 十八维58条等角线：跨维校准与共同完成
 
-**58存在性active；59证明优化pending。** 当前没有58条构造或一般不存在性证明。任务范围见[ENTRY.md](ENTRY.md)，实际覆盖与暂停决定见[STATUS.md](STATUS.md)。
+**58存在性 active；59证明优化 pending。** 最终目标是一个真实58条构型或一般不存在性证明。任务与来源边界见[ENTRY.md](ENTRY.md)、[STATUS.md](STATUS.md)。
 
-当前入口：[路线复审](output/58-route-review.md)。本轮暂停默认按下一个小余因子范数推进，比较普遍小核心、满秩核心完成和已有谱路线。
+当前入口：[跨维实测报告](output/58-dimension-transfer.md)。本轮以真实36/40/48/57构造校准核心完成法，证明一个明确48线核心的全部十八维完成至多57；同时完整检查三种普遍五线模板的核心空间容量增强，三者仍有整数类型计数通过。一般58和普遍三个模板均未解决。
 
-自足推导表明：任何58条假设都含三个五线模板之一，剩余精确归约为53点秩十三的共同Gram。这个完整入口尚未被整体排除。独立实测还证明一个明确24线核心的所有十八维角1/5扩展至多57条；没有证明任意58配置包含这个核心，两者之间缺少全局桥梁。
+[自足证明](work/dimension-transfer-2026-09-12/proof.md) · [代码和回放](work/dimension-transfer-2026-09-12/README.md) · [精确结果](work/dimension-transfer-2026-09-12/verification.json) · [来源](input/58-dimension-transfer-source.md)。
 
-[证明](work/route-review-2026-09-12/proof.md) · [完整回放](work/route-review-2026-09-12/README.md) · [精确结果](work/route-review-2026-09-12/verification.json) · [独立审计](work/route-review-2026-09-12/independent-audit.json) · [来源](input/58-route-review-source.md)。
+普遍两点界已加强为−22≤S_ij(S²)_ij≤36。36线紧核心给84种投影、共同三维残量的新接口，但完整求解和全局核心强迫尚未建立。不能只保留已知构造所用的单块投影，验证器保存真实混合块37线反向对照。
 
-默认标准库回放完整生成131072个签名、548点相容图、固定24核心后的99点图，并完成最大团33；没有调用旧谱列表或优化器。一般理论未Lean形式化。中止的其他核心搜索记录为未判定，不当作排除。
+既有四层89003个谱余项、八至十次23个生成缺口及双五次两项不变，本轮没有新净谱排除，也不把条件性48核心上界算作全局收束。前阶段[路线复审](output/58-route-review.md)、[跨维依据](output/58-cross-dimension.md)、[高重数范数三](output/58-high-rank-three.md)保留。
 
-此前[高重数范数三](output/58-high-rank-three.md)、[范数二](output/58-high-rank-two.md)及全部历史证明保留。本轮未重算或减少既有四层89003个余项；单八至十次生成缺口及双五次两项不变。
-
-原59研究单元、ENTRY、AGENTS及旧数学文件不改动。59优化恢复仍需明确决定；其入口为[59-cross-connections.md](output/59-cross-connections.md)。
+59优化仍未形成替代性全局证明，恢复入口[59-cross-connections.md](output/59-cross-connections.md)。原59研究单元、ENTRY、AGENTS和历史数学源文件未改。
