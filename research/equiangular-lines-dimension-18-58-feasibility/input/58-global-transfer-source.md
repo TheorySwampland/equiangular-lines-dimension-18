@@ -10,7 +10,7 @@ Owner 在询问“剩十项是否等于整个58只剩十项”后，批准停止
 
 参考原始研究：
 
-* Orloski–Sardari–Smith, New Lower Bounds for the Schur-Siegel-Smyth Trace Problem, arXiv:2401.03252v2，https://arxiv.org/html/2401.03252v2 。作为辅助函数和迹问题的背景；不把其除有限例外的渐近界未经检查地代入本题。
+* Orloski–Sardari, New Lower Bounds for the Schur-Siegel-Smyth Trace Problem, arXiv:2401.03252v2，https://arxiv.org/html/2401.03252v2 。本轮阅读的 v2 正文列两位作者；另核对的 v3 摘要与元数据列 Orloski–Sardari–Smith，https://arxiv.org/abs/2401.03252v3 。作为辅助函数和迹问题的背景；不把其除有限例外的渐近界未经检查地代入本题。
 * Dong–Wu, The absolute trace of totally positive reciprocal algebraic integers, J. Number Theory 170 (2017), 66–74，https://doi.org/10.1016/j.jnt.2016.06.016 。其显式辅助函数与结式的说明用于方法背景；本轮权重和全域证书自行计算。
 * Jouve–Rodriguez-Villegas, On the bilinear structure associated to Bezoutians, arXiv:1004.4208，https://arxiv.org/abs/1004.4208 。作为系数域双线性形式背景；本轮所需恒等式自足推导。
 
