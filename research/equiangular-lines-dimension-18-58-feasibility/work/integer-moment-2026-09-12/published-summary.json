@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "scope": "Exact feasible NECESSARY-data model; not 49 actual residual vectors or general 58 existence.",
+  "point_types": 104,
+  "allowed_pair_events": 5351,
+  "witness_sha256": "7282f85209f9e9c8bed4b80cd413961993954269216df954a7eb8a68c298cf06",
+  "general_58_decided": false,
+  "new_complete_spectra_excluded": 0,
+  "seconds": 18.46646588099975,
+  "zero_types_excluded": 24,
+  "remaining_types": 80,
+  "localized_count_checks": {
+    "localized_inequalities": 13312,
+    "by_kind": {
+      "nonnegative_count_times_H_lower": 416,
+      "nonnegative_count_times_H_upper": 416,
+      "cell_upper_localized": 1664,
+      "type_capacity_localized": 10816
+    },
+    "minimum_slack": "0",
+    "all_zero_residual_probabilities_zero": true
+  },
+  "count_products": {
+    "forms": 184,
+    "products_checked": 17020,
+    "zero_products": 288,
+    "minimum_positive_product": "547994188581/312500000000000",
+    "deficit_exclusivity_identities": 24,
+    "scope": "Pairwise products of type nonnegativity/capacity, H_i in [3,4], and 16 cell upper bounds. Not every valid inequality of the count polytope."
+  },
+  "coarse_integer_count_mixture": {
+    "atoms": 45,
+    "first_moments_checked": 10,
+    "second_moments_checked": 100,
+    "minimum_weight": "297991616530948719/10725874375000000000000",
+    "constant_moment_checked": true,
+    "consequence": "Every degree-at-most-two inequality in these coarse counts that is valid on this WEAK integer domain also holds for the witness.",
+    "not_implied": [
+      "A single deterministic orbit-count vector",
+      "A joint distribution of the 104 individual type counts",
+      "Any simultaneous rank-nine residual Gram realization",
+      "Validity of all stronger count bounds derived from geometry"
+    ]
+  },
+  "harmonic_degrees": {
+    "finite": [0, 39],
+    "all_degrees_at_least_40_verified": true,
+    "tail_gap": "1/100000"
+  },
+  "independent_audit": {
+    "verified": true,
+    "atoms": 45,
+    "moments": 111,
+    "matrix_entries_compared": 249600,
+    "seconds": 18.355999797000095,
+    "boundary": "Full-matrix positivity routine and the stated geometry; decoder, direct projection inversion, Gegenbauer polynomial evaluation and mixture moment contraction independently reconstructed."
+  }
+}
