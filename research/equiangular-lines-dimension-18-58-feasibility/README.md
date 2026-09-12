@@ -1,21 +1,21 @@
-# 十八维58条：核心交换与共同柱约束
+# 十八维58条：最小核心与共同残量相容性
 
-核心目标仍是决定58条是否存在。**58 active；59证明优化 pending。** 权限与研究边界见[ENTRY.md](ENTRY.md)、[STATUS.md](STATUS.md)。
+核心目标是决定58条是否存在。**58 active；59证明优化 pending。** 权限与范围见[ENTRY.md](ENTRY.md)、[STATUS.md](STATUS.md)。
 
-## 当前进展
+## 当前结果
 
-[核心交换下降](output/58-core-exchange.md)：任意有五个一负号例外的负五元核心，均可用其中一个例外替换一条核心线，得到至多四例外的核心。结合已有五元强迫，任意58候选都可选择至少49个主柱点的入口。证明使用固定小有理系数的平方范数恒等式，不要求完整谱或小余因子。
+[最小四例外双柱型排除](output/58-exception-pair.md)：任何58条假设中，若一个负五元核心达到最小例外数四，则例外不能按(2,1,1)分布。四例外的最小核心只能全部分散在四个柱。不是所有非最小的双柱型核心都被排除，也没有证明例外数必可降到三。
 
-[自足证明](work/core-exchange-2026-09-12/proof.md) · [回放](work/core-exchange-2026-09-12/README.md) · [验证摘要](work/core-exchange-2026-09-12/published-verification.json)。
+证明将九点锚的67种单点类型、2665个允许类型对、跨核心最小性与共同九维残量矩联立。77个有理平方项和线性必要条件得到严格负间隙；舍入后的系数残差由概率上界精确封口。默认回放不依赖数值求解器、旧可行见证或谱列表。
 
-旧会话[柱耦合证明](work/pillar-coupling-2026-09-12/proof.md)及核验源码已补入，与远端[共同柱容量](output/58-pillar-synthesis.md)同时保留。六元分支的无序柱大小必要域从2529并到2522；这是旧结果同步，不是2522个完整矩阵或全局剩余候选。
+[完整证明](work/exception-pair-2026-09-12/proof.md) · [回放](work/exception-pair-2026-09-12/README.md) · [验证](work/exception-pair-2026-09-12/verification.json) · [独立实现审计](work/exception-pair-2026-09-12/independent-audit.json)。
 
-## 仍待解决
+## 全局缺口与历史
 
-没有58条构造或一般不存在性证明。六元核心的共同实现未完成；可选最小五元核心在二至四例外时还留七种例外柱形状。单例外可替换成另一份六元58系统，尚未独立排除。
+结合旧五到四交换与补线归约，仍有负六元存在性分支，以及最小核心形状(2)、(1,1)、(3)、(2,1)、(1,1,1)、(1,1,1,1)。六种形状不是六个完整候选；四例外全分散、二三例外与六元柱共同实现均未关闭。
 
-四例外两个锚型仍有通过所列标量条件的精确整数计数，不代表完整PSD或Gram可行。新的锚定矩阵探索未给出精确证书。历史89003谱余项及高次生成缺口保持原范围；条件性36／48核心结果不替代普遍覆盖。
+[核心交换](output/58-core-exchange.md)、[负五元强迫](output/58-five-clique.md)、[柱综合](output/58-pillar-synthesis.md)、[紧核心](output/58-tight-core.md)及全部历史证明保留。旧双柱标量见证仍是较弱模型的合法见证，新证书关闭的是其未验证的共同相容性。历史89003谱余项、高次生成缺口和六元2522项无序大小域本轮不重计。
 
-[负五元核心强迫](output/58-five-clique.md)、[柱综合](output/58-pillar-synthesis.md)、[紧核心](output/58-tight-core.md)及全部历史证明保留。后续要比较跨核心交换、例外—主柱共同核关系和六元分支，不默认逐个清理局部计数。
+没有58线构造或一般不存在性证明。后续继续比较跨多个核心的相容性与六元柱核，不默认提高谐波次数或换一个方便核心。59优化恢复入口[59-cross-connections.md](output/59-cross-connections.md)；pending不代表完成或撤回旧定理。
 
-原59、ENTRY、AGENTS与已有数学文件不修改。59优化恢复入口[59-cross-connections.md](output/59-cross-connections.md)；pending不表示优化完成或旧定理撤回。
+原59、ENTRY、AGENTS和历史数学文件保持不变。全部计算本地执行；没有Actions、独立子智能体或Lean形式化。

@@ -1,0 +1,81 @@
+{
+  "date": "2026-09-12",
+  "read_commit": "0c42abda8b9ab4c9db7b05c14841cea956569f80",
+  "scope": "Minimum four-exception (2,1,1) branch; no general 58 result or spectrum count update",
+  "new_replay": {
+    "verified": true,
+    "audit_verified": true,
+    "seconds": 1.2260996499999237
+  },
+  "inherited_replay": {
+    "core_exchange_verified": true,
+    "audit_verified": true,
+    "seconds": 7.4207627729999786,
+    "dependencies": {
+      "five-clique-2026-09-12": {
+        "executed": true,
+        "verified": true
+      },
+      "pillar-coupling-2026-09-12": {
+        "executed": true,
+        "verified": true
+      }
+    },
+    "old_59_spectrum_exclusion_rerun": false
+  },
+  "discovery": {
+    "double_admm": {
+      "iterations": 15000,
+      "seconds": 20.26270785899999,
+      "accepted_as_proof": false,
+      "subsequent_exact_certificate": "verified"
+    },
+    "single_admm": {
+      "iterations": 10000,
+      "seconds": 18.781776772999933,
+      "exact_feasibility_or_exclusion": false
+    },
+    "single_second_admm": {
+      "iterations": 25000,
+      "seconds": 45.98132810100003,
+      "exact_feasibility_or_exclusion": false
+    },
+    "single_cutting_plane": {
+      "iterations_requested": 180,
+      "status": "bounded attempt finished without an exact certificate",
+      "exact_feasibility_or_exclusion": false
+    },
+    "one_two_point_double_shape_propagation": {
+      "new_forbidden_types": 0,
+      "new_forbidden_pairs": 0,
+      "does_not_cover_larger_extensions": true
+    },
+    "local_unit_search": {
+      "new_exact_unit_witnesses": 0,
+      "negative_search_is_not_a_complete_nonexistence_theorem": true
+    },
+    "pillar_component_positive_kernel": {
+      "sum_divisible_by_three": "rechecked",
+      "affine_cases_already_in_literature": true,
+      "new_complete_branch_exclusions": 0
+    }
+  },
+  "log_sha256": {
+    "component-energy.json": "550be7dd79313982ad4d485012af3e81224f23c6800dadd1c737ab24852acad5",
+    "component-probe.json": "6b6f1707760d20988c6b06e1bbc21fcc23dc59c432b994eebdaf87539104c96e",
+    "double-admm-log.json": "758a65e3b89d8be4841a78af24c24895b32076ee2527965ba2cac86f4a8576d9",
+    "double-pair-units.json": "cd50f99d525366d2ca9e799761cefe8d52cbdb6d5a65b0d7f8231e39d84934a8",
+    "double-singular-units.json": "525bd22fdbc3d73260c4ea7c07f43f7b558f73c89644e00505c94a810d31d25b",
+    "single-admm-log.json": "7dfecdd2b83b9026ff59f9890c58a018f7647fb0ed4b15dad79e93d71265e048",
+    "single-cut-log.json": "30bfa932be0560b523aca0a93158342cc094d430c3214c04300cbed26476f5ae",
+    "single-improved-admm-log.json": "2b493076ad599b57e32560903069516421bccbbcadfd005b4eb378f2daff6770",
+    "single-pair-units.json": "e0a21a333af8f4781f4aab66b37f4f0497461c7f63858cf1ca91a2d1b2bfc71e",
+    "single-singular-units.json": "7b9e2d7c73ef5f2df64bc96687f542c949ebb73256c3774b4cfb32efd1b7a9dd",
+    "unit-[0, 0, 1, 2].json": "57d64227973c99473bef6c0cfe56eb676553d5ef833e7e9bbab669ee2d5a1df1",
+    "unit-[0, 1, 2, 3].json": "0d5f2feeab3576537221ae4a895d344819464e8892469ed9ac079157f2d973df"
+  },
+  "computation": "local; no GitHub Actions",
+  "formalization": "Written proof plus exact code, not Lean",
+  "status_58": "active",
+  "status_59_optimization": "pending"
+}
