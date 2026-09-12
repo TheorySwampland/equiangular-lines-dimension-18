@@ -26,22 +26,22 @@ be used for the reported result.
 
 ## Checks
 
-For every parsed candidate (p(x)), represented exactly over
-(mathbb Z[x]), the checker verifies:
+For every parsed candidate \(p(x)\), represented exactly over
+\(\mathbb Z[x]\), the checker verifies:
 
 1. There are five candidates in `thm:candpols`, 39 numbered table entries, and
    44 distinct expanded polynomials in total.
-2. (p) is monic of degree 60.
+2. \(p\) is monic of degree 60.
 3. Newton's first two power sums agree with a Seidel matrix of order 60:
-   (operatorname{tr}S=0) and
-   (operatorname{tr}(S^2)=60cdot59=3540).
-4. ((x+5)^{42}(x-11)^6) divides (p(x)), leaving a degree-12 factor
-   (phi(x)).
-5. The leading three coefficients of (phi) are
-   ((1,-144,9486)), and those of (phi(x-1)) are
-   ((1,-156,11136)).
-6. If (phi(x-1)=sum_{i=0}^{12}a_i x^{12-i}), then (2^imid a_i) for
-   every (i) (the type-2 condition).
+   \(\operatorname{tr}S=0\) and
+   \(\operatorname{tr}(S^2)=60\cdot59=3540\).
+4. \((x+5)^{42}(x-11)^6\) divides \(p(x)\), leaving a degree-12 factor
+   \(\phi(x)\).
+5. The leading three coefficients of \(\phi\) are
+   \((1,-144,9486)\), and those of \(\phi(x-1)\) are
+   \((1,-156,11136)\).
+6. If \(\phi(x-1)=\sum_{i=0}^{12}a_i x^{12-i}\), then \(2^i\mid a_i\) for
+   every \(i\) (the type-2 condition).
 
 All arithmetic, polynomial expansion, division, and substitution are carried
 out by the script's small integer-polynomial implementation; no Sage,
