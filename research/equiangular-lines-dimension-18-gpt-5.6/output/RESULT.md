@@ -264,6 +264,8 @@ search_nodes 28367
 
 ## 4. 结果与缺口清单
 
+固定 57 构造的精确扩展搜索见 [`scripts/search_58_extension.py`](../scripts/search_58_extension.py) 及 [`work/search-58-extension.md`](../work/search-58-extension.md)。该脚本穷举 262144 个符号模式；36 个模式满足全部 +/-2 内积约束，但重建范数均为 8（要求为 10），所以此固定构造没有 58 条扩展。这一结果不排除其他 58 或 59 条构造。
+
 | 命题 | 当前证据 | 状态 |
 | --- | --- | --- |
 | 存在 57 条等角线于 \(\mathbb R^{18}\) | `verify_57.py` 的 Fraction 全检、rank 18、角度和无反向重复；八种 clique 选择复核 | **已精确核验** |
