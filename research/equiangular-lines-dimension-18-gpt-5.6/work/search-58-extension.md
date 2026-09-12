@@ -8,7 +8,7 @@ extended by one more line. It reads the vectors only through the local
 
 ## Reduction
 
-For each affine vector (u), put (q_u=2u-\rho). The existing checker proves
+For each affine vector \(u\), put \(q_u=2u-\rho\). The existing checker proves
 
 \[
  (q_u,q_u)=10,
@@ -16,17 +16,17 @@ For each affine vector (u), put (q_u=2u-\rho). The existing checker proves
  \qquad \operatorname{rank}\langle q_u\rangle=18.
 \]
 
-Any additional line in this fixed span has a representative (q') satisfying
-((q',q')=10) and ((q',q_u)=\pm2) for all 57 existing vectors. The script
-selects 18 independent existing vectors (b_0,\ldots,b_{17}), writes the first
-18 target products as (2s_i), (s_i\in\{-1,+1\}), and reconstructs
+Any additional line in this fixed span has a representative \(q'\) satisfying
+\((q',q')=10\) and \((q',q_u)=\pm2\) for all 57 existing vectors. The script
+selects 18 independent existing vectors \(b_0,\ldots,b_{17}\), writes the first
+18 target products as \(2s_i\), \(s_i\in\{-1,+1\}\), and reconstructs
 
 \[
  q'=\sum_{i,k} 2s_i(G^{-1})_{ik}b_k,
  \qquad G_{ik}=(b_i,b_k).
 \]
 
-It then exhaustively enumerates all (2^{18}=262144) sign patterns and checks
+It then exhaustively enumerates all \(2^{18}=262144\) sign patterns and checks
 the remaining 39 products and the norm. The transformed product matrix has
 entries in \(\frac13\mathbb Z\), so the enumeration is performed after an exact
 factor-3 integer scaling; no numerical tolerance is involved.
