@@ -1,0 +1,41 @@
+{
+  "verified_finite_count_audit": true,
+  "source_witness_sha256": "5e9f0800e1c34622b66c91e4a23285bf4b5084c0035cfd596f8660950b0533cf",
+  "scope": "Exact integer-count cuts on ONE archived all-harmonic pseudodata; not strengthened-model infeasibility.",
+  "types": 104,
+  "union_tests": 1022,
+  "violating_union_count": 26,
+  "complement_pairs": 13,
+  "simple_certificate": {
+    "mask": 516,
+    "orbit_indices": [2, 9],
+    "mean": "10256090789161/6250000000000",
+    "second": "44518785852499/15625000000000",
+    "integer_threshold": 1,
+    "gap": "-2303790132417/31250000000000"
+  },
+  "individual_orbit_tests": 10,
+  "individual_orbit_violations": 0,
+  "individual_type_tests": 104,
+  "individual_type_violations": 0,
+  "integer_polynomial_controls": 2450,
+  "fractional_mean_positive_control": {"mean": "3/2", "second_moment": "5/2", "gap": 0},
+  "loose_count_relaxation": {
+    "exact_count": 722268491,
+    "sum": 49,
+    "bounds": [24, 24, 6, 49, 30, 12, 8, 12, 49, 8],
+    "exchange_weight_range": [12, 16],
+    "meaning": "Exact size of a deliberately weak count domain; not a remaining-spectrum count or runtime estimate."
+  },
+  "not_executed": [
+    "Reoptimization after adding the new cuts",
+    "Old 40-degree PSD and infinite-tail revalidation",
+    "Integer orbit-count branch-and-bound",
+    "Six-pillar simultaneous-completion search"
+  ],
+  "new_complete_spectra_excluded": 0,
+  "general_58_decided": false,
+  "seconds": 0.23551831899999343,
+  "orbit_count": 10,
+  "details": "Run verify.py to regenerate all 26 violating unions and orbit data."
+}
