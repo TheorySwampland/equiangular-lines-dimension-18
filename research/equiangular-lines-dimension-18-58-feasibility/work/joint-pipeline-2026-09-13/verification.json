@@ -1,0 +1,133 @@
+{
+  "baseline": "2534dfeb63ce5bf2ee8af74e31a23e72c6268872",
+  "source_blobs": {
+    "route-review-2026-09-12/exact.py": "6c0bfd88aa517947972d5dec03f4c912be76cf91",
+    "route-review-2026-09-12/completion.py": "6ad86613990ca9269260b221ca4040c87fa53549",
+    "route-review-2026-09-12/construction.py": "b36e6a7cf4a620e6afe0b4d9558d8facb506da59",
+    "high-factor-frontier-2026-09-11/enumerate_factor.py": "cbad57ce83075c7453c062290a09597778696f18",
+    "pillar-kernel-2026-09-12/decision.cpp": "3158224e1488f8346646d314d0db8a34c5830cf8"
+  },
+  "spectrum": {
+    "complete_comparisons": [
+      {
+        "n": 3,
+        "T": 0,
+        "Q": 0,
+        "polynomials": 1,
+        "nodes_unforced": 2,
+        "nodes_forced": 1
+      },
+      {
+        "n": 4,
+        "T": 2,
+        "Q": 4,
+        "polynomials": 3,
+        "nodes_unforced": 7,
+        "nodes_forced": 5
+      },
+      {
+        "n": 5,
+        "T": 1,
+        "Q": 7,
+        "polynomials": 17,
+        "nodes_unforced": 44,
+        "nodes_forced": 42
+      },
+      {
+        "n": 5,
+        "T": 1,
+        "Q": 9,
+        "polynomials": 43,
+        "nodes_unforced": 98,
+        "nodes_forced": 96
+      },
+      {
+        "n": 6,
+        "T": 0,
+        "Q": 10,
+        "polynomials": 105,
+        "nodes_unforced": 380,
+        "nodes_forced": 364
+      },
+      {
+        "n": 7,
+        "T": 1,
+        "Q": 11,
+        "polynomials": 205,
+        "nodes_unforced": 1237,
+        "nodes_forced": 1164
+      }
+    ],
+    "actual_four_line_matrices": 64,
+    "noninteger_spectrum_controls": 48,
+    "irreducible_factor_count": 1,
+    "complete_rank_four_basis_prefixes": 8
+  },
+  "known": {
+    "actual_lines": 57,
+    "rank": 18,
+    "basis_positions": 548,
+    "fixed_core": 24,
+    "graph_vertices": 99,
+    "maximum_extension": 33,
+    "nodes": 264123,
+    "known_56_spectrum": [
+      1,
+      4,
+      -8,
+      -36,
+      28,
+      140,
+      -56,
+      -308,
+      70,
+      420,
+      -56,
+      -364,
+      28,
+      196,
+      -8,
+      -60,
+      1,
+      8,
+      0
+    ],
+    "independent_full_graph_equal": true
+  },
+  "C12": {
+    "rank": 16,
+    "positions": 1594,
+    "orbits": 12,
+    "all_transporters_checked": true,
+    "fresh_full_rank_checks": [
+      {
+        "pivot": 0,
+        "full_rank_core": 20,
+        "rank": 18,
+        "fresh_positions": 438
+      },
+      {
+        "pivot": 19,
+        "full_rank_core": 20,
+        "rank": 18,
+        "fresh_positions": 430
+      },
+      {
+        "pivot": 439,
+        "full_rank_core": 20,
+        "rank": 18,
+        "fresh_positions": 287
+      }
+    ],
+    "missing_spectral_prefix_never_dropped": true
+  },
+  "energy": {
+    "symbolic_specializations": 2,
+    "actual_matrix_projection_checks": 128
+  },
+  "solver": {
+    "brute_force_graphs": 60,
+    "exact_cpp_interval_tests": 2000
+  },
+  "seconds": 8.064496841000164
+}
