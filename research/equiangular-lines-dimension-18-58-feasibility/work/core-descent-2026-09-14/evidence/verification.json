@@ -1,0 +1,202 @@
+{
+  "verified": true,
+  "baseline_commit": "fba4c6506167267350084fad41c43088161a2f0e",
+  "theorem": "Each listed marked template forces a negative five-core with exactly two exceptions in every real cosine-1/5 extension, with no dimension or size bound.",
+  "theorem_audit": [
+    {
+      "id": 0,
+      "size": 12,
+      "rank": 10,
+      "physical_signatures": 352,
+      "candidate_third_exception_signatures": 100,
+      "third_exception_signatures_in_image": 0,
+      "minimum_image_projection_norm": null,
+      "compatible_external_signatures": 64,
+      "fixed_exception_indices": [
+        7,
+        11
+      ],
+      "short_vector_identity_verified": true
+    },
+    {
+      "id": 1,
+      "size": 13,
+      "rank": 12,
+      "physical_signatures": 704,
+      "candidate_third_exception_signatures": 200,
+      "third_exception_signatures_in_image": 200,
+      "minimum_image_projection_norm": "11/2",
+      "compatible_external_signatures": 65,
+      "fixed_exception_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": 2,
+      "size": 13,
+      "rank": 11,
+      "physical_signatures": 704,
+      "candidate_third_exception_signatures": 200,
+      "third_exception_signatures_in_image": 4,
+      "minimum_image_projection_norm": "8",
+      "compatible_external_signatures": 32,
+      "fixed_exception_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": 3,
+      "size": 14,
+      "rank": 12,
+      "physical_signatures": 1408,
+      "candidate_third_exception_signatures": 400,
+      "third_exception_signatures_in_image": 4,
+      "minimum_image_projection_norm": "8",
+      "compatible_external_signatures": 140,
+      "fixed_exception_indices": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": 4,
+      "size": 14,
+      "rank": 12,
+      "physical_signatures": 1408,
+      "candidate_third_exception_signatures": 400,
+      "third_exception_signatures_in_image": 4,
+      "minimum_image_projection_norm": "11",
+      "compatible_external_signatures": 122,
+      "fixed_exception_indices": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 5,
+      "size": 15,
+      "rank": 13,
+      "physical_signatures": 2816,
+      "candidate_third_exception_signatures": 800,
+      "third_exception_signatures_in_image": 67,
+      "minimum_image_projection_norm": "6",
+      "compatible_external_signatures": 95,
+      "fixed_exception_indices": [
+        7,
+        11
+      ]
+    }
+  ],
+  "controls": {
+    "positive_one_point_extensions": 12,
+    "bad_template_rejections": 5,
+    "physical_root_actions": 48,
+    "root_types": 22,
+    "known_configuration": {
+      "lines": 57,
+      "rank": 18,
+      "fixed_core": 24,
+      "position_graph": 99,
+      "maximum_extension": 33,
+      "nodes": 264123
+    },
+    "scope_warning": "positive controls are not assumed to have global minimum three"
+  },
+  "whole_cover_applied": true,
+  "upstream_cover_generator_rerun": false,
+  "application": {
+    "cover_sha256": "0017816811af7ccc5661f7ed098d75ca96eb001b62b2028584ed449ee08b821c",
+    "cover_count": 449216,
+    "input_rank_distribution": {
+      "16": 103633,
+      "15": 10496,
+      "14": 343,
+      "17": 334742,
+      "13": 2
+    },
+    "full_residual_matrices_rechecked": 449216,
+    "lookup_counts": {
+      "4": 72,
+      "5": 8640,
+      "6": 6480,
+      "7": 60480
+    },
+    "physical_root_actions": 48,
+    "damaged_occurrence_rejections": 5,
+    "matched": 7899,
+    "physical_rank_distribution": {
+      "15": 2281,
+      "14": 215,
+      "16": 5385,
+      "17": 16,
+      "13": 2
+    },
+    "by_template": {
+      "0": 6101,
+      "4": 178,
+      "2": 146,
+      "3": 1027,
+      "1": 401,
+      "5": 46
+    },
+    "direct_Gram_entries_checked": 1217517,
+    "remaining_old_ids": 441317,
+    "excluded_ids_sha256": "e973cfb6a2a454add5008ab58f8879337129370a122d1446c31f9f5c8dd71e4e",
+    "scan_stdout": "cores 449216 matches 7899",
+    "seconds": 66.49686879299998,
+    "general_problem_decided": false,
+    "scope": "minimum-three same-column branch; complete-spectrum and other geometric roots unchanged; upstream table coverage inherited"
+  },
+  "frontier": {
+    "baseline_commit": "fba4c6506167267350084fad41c43088161a2f0e",
+    "scope": "same-column minimum-three branch; unlisted representatives and other roots OPEN",
+    "cover_sha256": "0017816811af7ccc5661f7ed098d75ca96eb001b62b2028584ed449ee08b821c",
+    "transporter_sha256": "7a2860b11d1a895f8556dfdc6f2280f7795a79de0a42e4ed8aab079f81887e0e",
+    "previous_frontier_sha256": "f0f306438c35808c9080c0147314f2f771de9a64d09b32621034680bd545e81f",
+    "old_core_count": 449216,
+    "representatives": 252180,
+    "transporters_checked": 449216,
+    "block_entries_checked": 49413760,
+    "new_closed_old_ids": 7899,
+    "new_closed_representatives": 4810,
+    "new_closed_representatives_by_rank": {
+      "16": 3106,
+      "15": 1533,
+      "14": 161,
+      "13": 2,
+      "17": 8
+    },
+    "inherited_closed_old_ids": 190,
+    "inherited_closed_representatives": 98,
+    "previous_terminal_proofs_rerun": false,
+    "overlap_old_ids": 0,
+    "union_closed_old_ids": 8089,
+    "union_closed_representatives": 4908,
+    "union_open_old_ids": 441127,
+    "union_open_representatives": 247272,
+    "union_open_representatives_by_rank": {
+      "16": 59583,
+      "15": 5339,
+      "14": 94,
+      "17": 182256
+    },
+    "all_other_geometric_roots": "OPEN",
+    "new_global_parent_spectrum_exclusions": 0,
+    "general_58_decided": false,
+    "59_optimization": "pending",
+    "seconds": 16.76863473000003
+  },
+  "source_sha256": {
+    "audit.py": "2fdaa0341460d3f8cf604fbef52772b2bf88346283e381134176414b5241c74a",
+    "catalogue.py": "de66aa4eea35e9e44556625269c9a2375fc20900a03612abdb6be56f4686e551",
+    "controls.py": "771e53af24c45ddd105d8d61742b128134f0f3b4797aafff5be2b593f3d2115b",
+    "descent.py": "9ec04929a172a318b82207173e8dcee163333f99e9dfd7c4e356297fa9f3a3b6",
+    "frontier.py": "33f5eb839ea2adc3b736bdef89ad336e956b67c4246e10b24285d93b7371ad3d",
+    "replay.py": "8be6d44dc13a74d5f19a7631de180e9e061762a2044f41e3926eb00981feda22",
+    "scan.cpp": "2d699686846ff6c0201b93e9078846f3459bec655c64e26ceebe7744cf246686",
+    "templates.json": "0c0cc7075ac617bb09fde16290fa42ce0ba7f8e8743b3160c9f43324eb9cf52b"
+  },
+  "seconds": 87.34617118099982
+}
