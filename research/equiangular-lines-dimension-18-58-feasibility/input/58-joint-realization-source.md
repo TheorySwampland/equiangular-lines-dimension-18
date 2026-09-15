@@ -1,0 +1,7 @@
+# 本次来源与执行边界
+
+读取远端main `b6a6ac9876d9878b8aad7663f65010ca17e209c9`，先完整阅读ENTRY，再核对README、STATUS。前序route-reassessment附件定义442项低特征值数层及240项存留，method-probe附件给出三项初步局部域排除。本轮选择域固定，但从父多项式重新生成全部单删类型与范数支持；不读取这些附件的成功标签来排除父谱。
+
+新目录复制两份未修改旧数学生成模块并锁定哈希。实际构型控制只依赖仓库原有route-review目录的construction.py、exact.py、completion.py；它们的字节不变。新数学及默认完整试验不需要此前未提交的大补丁。全谱生成、旧59、ADE/SDP及其他几何分支没有重做。
+
+本轮只修改负责单元README、STATUS并新增本次目录和报告。没有修改ENTRY、AGENTS、原59单元或既有数学源码。全部计算本地完成，无Actions、独立子智能体或Lean形式化。
