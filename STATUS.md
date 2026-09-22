@@ -21,9 +21,9 @@
 ### equiangular-lines-dimension-18-gpt-5.6
 
 * `Program`: GPT-5.6 独立重跑 59 条问题，与首轮 GPT-6 结果对照。
-* `Status`: 已初始化；当前单元仅含入口与输入材料，尚无研究结果记录。见[研究入口](research/equiangular-lines-dimension-18-gpt-5.6/ENTRY.md)。
+* `Status`: 主会话受阻（2026-09-22 核验，goal 仍为 blocked）。已交付来源候选多项式审计及固定 57 条构造的不可扩展性搜索，最新研究提交为 6c7f9b4；本独立重跑的一般 59 条判定尚未闭合。历史子任务残留的 inProgress 标记不作为当前活跃证据。见[研究入口](research/equiangular-lines-dimension-18-gpt-5.6/ENTRY.md)。
 
 ### equiangular-lines-dimension-18-58-feasibility
 
 * `Program`: 承接 [equiangular-lines-dimension-18](#equiangular-lines-dimension-18)，尝试简化 59 条证明、分析方法迁移、评估 58 条候选空间与规模，并实际推进。
-* `Status`: 进行中，Owner 已确认启动。见[研究入口](research/equiangular-lines-dimension-18-58-feasibility/ENTRY.md)。
+* `Status`: 研究未完成，实时运行未核实（2026-09-22 核验）。最新研究提交 5534de6（09-15）在固定 240 项父谱中排除 89 项、存留 151 项；其中 95 项有连续模型精确 PSD 见证，并非实际 58 线构造。58 条一般问题仍开放，59 条证明优化 pending。见[单元状态](research/equiangular-lines-dimension-18-58-feasibility/STATUS.md)。见[研究入口](research/equiangular-lines-dimension-18-58-feasibility/ENTRY.md)。
