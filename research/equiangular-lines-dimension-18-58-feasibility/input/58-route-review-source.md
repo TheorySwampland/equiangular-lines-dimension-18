@@ -11,4 +11,6 @@
 
 仓库只读来源：本单元最新STATUS；原59单元work/pillar-route.md中的负团和柱机制；另一只读单元equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py，blob c07639c506e90c9673df336fb2b1b870eaa28862。没有修改这些文件。
 
+2026-09-28 归档补注：上段保留提交 `3b24f1236256812912dd79ef28d16c1db21e844a` 中的历史读取记录。被引用文件现位于[归档源码](../../../archive/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py)，blob 不变。本单元的路线复审回放使用自身的 [construction.py](../work/route-review-2026-09-12/construction.py)；本次将 `route-review-2026-09-12/` 单独复制到临时目录，执行 `uv run --no-project python replay.py` 通过，确认该回放不需要对照实验目录。此处的历史来源引用不表示运行时导入该文件。
+
 新结果不声称一般负团、Schur补、饱和性、最大团、Lorentz表述是新发明。贡献是面向当前58任务的自足入口重组、具体条件核心上界、独立验证及路线边界辨识；文献首次性未作穷尽检索。

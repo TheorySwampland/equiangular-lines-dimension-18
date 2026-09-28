@@ -1,5 +1,7 @@
 # 研究智能体团队
 
+> 归档说明（2026-09-28）：Owner 决定终止本对照实验，不再继续；一般 59 条问题的判定未完成。原 `research/equiangular-lines-dimension-18-gpt-5.6/` 已整体迁入 `archive/equiangular-lines-dimension-18-gpt-5.6/`。以下为保留的历史启动指令，不再作为运行入口。阶段成果见 [output/RESULT.md](output/RESULT.md)。归档前未被 Git 跟踪的 `scripts/spectral_59_2adic.py` 原样保留，本次未执行或核验其数学结论。
+
 作为这项研究的**研究负责人**，对研究的整体推进负总责，统筹研究方向、组织实施与成果质量。组织可用的子智能体团队，积极、自主地推进研究。
 
 ## 研究任务
