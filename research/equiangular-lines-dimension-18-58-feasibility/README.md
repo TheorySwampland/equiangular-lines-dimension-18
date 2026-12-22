@@ -16,4 +16,4 @@
 
 [整数矩可行边界](output/58-integer-moment-kernel.md)、[最小双柱排除](output/58-exception-pair.md)、[核心交换](output/58-core-exchange.md)、[负五元强迫](output/58-five-clique.md)、[十五线条件禁型](output/58-quota-basis.md)及旧谱／格证明的作用域保持。旧伪数据不是构造，局部模板成功不代理全局覆盖。
 
-本轮原有文件仅更新README和STATUS；原59、ENTRY、AGENTS、全部旧数学源码不修改。计算本地执行，无Actions、独立子智能体或Lean形式化。完整历史说明保留在 [b6a6ac9版README](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/b6a6ac9876d9878b8aad7663f65010ca17e209c9/research/equiangular-lines-dimension-18-58-feasibility/README.md) 与 [历史STATUS](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/b6a6ac9876d9878b8aad7663f65010ca17e209c9/research/equiangular-lines-dimension-18-58-feasibility/STATUS.md)。
+本轮原有文件仅更新README和STATUS；原59、ENTRY、AGENTS、全部旧数学源码不修改。计算本地执行，无Actions、独立子智能体或Lean形式化。完整历史说明保留在 [b6a6ac9版README](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/b6a6ac9876d9878b8aad7663f65010ca17e209c9/research/equiangular-lines-dimension-18-58-feasibility/README.md) 与 [历史STATUS](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/b6a6ac9876d9878b8aad7663f65010ca17e209c9/research/equiangular-lines-dimension-18-58-feasibility/STATUS.md)。

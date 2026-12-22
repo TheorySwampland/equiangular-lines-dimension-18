@@ -28,4 +28,4 @@ E3的661个支持中，342个排除、169个有精确有理PSD见证、140个数
 
 ## 发布及历史记录
 
-仅新增本轮负责单元的源码、固定输入、证明和精简证据，现有文件只更新README、STATUS；不改ENTRY、AGENTS、原59或旧数学源码。全部本地计算，不用Actions，无独立子智能体或Lean形式化。前序完整记录与链接保存在 [b6a6ac9版STATUS](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/b6a6ac9876d9878b8aad7663f65010ca17e209c9/research/equiangular-lines-dimension-18-58-feasibility/STATUS.md)，其历史成功标签不视为本轮复核。
+仅新增本轮负责单元的源码、固定输入、证明和精简证据，现有文件只更新README、STATUS；不改ENTRY、AGENTS、原59或旧数学源码。全部本地计算，不用Actions，无独立子智能体或Lean形式化。前序完整记录与链接保存在 [b6a6ac9版STATUS](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/b6a6ac9876d9878b8aad7663f65010ca17e209c9/research/equiangular-lines-dimension-18-58-feasibility/STATUS.md)，其历史成功标签不视为本轮复核。

@@ -6,10 +6,10 @@
 
 | 评论 | 范围与本次判断 |
 | --- | --- |
-| [P12 原文](forum-source38-p12-comment.md)，[论坛来源](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560672612) | 对源 38 的 \(f=2\) 给出一个条件锚图排除。新的[纯手独审](forum-source38-p12-audit.md)以奇偶性及模十三条件得到所需八项必要范数，接续平方类与框架矛盾，完整确认该子案；不依赖外部 4096 项分布或其频数。仓库另有整个 \(f=2\) 排除。 |
-| [六 E 原文](forum-source38-six-e-comment.md)，[论坛来源](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560917377) | 排除 \(f=0\) 中的六 E 分支，得到每个十点类恰为六 A、四 E。与仓库独立完成的[手工证明](spectral_integer_source38_f0_e_six_hand.md)一致；论坛所用有限 Gram 及容量枚举未重跑。 |
-| [C12 原文](forum-source38-c12-comment.md)，[论坛来源](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560931543) | 提出两个 B 类均不能为 C12 的附加条件。解析终局及静态搜索覆盖审查见[中间回复独审](forum-source38-intermediate-audit.md)。外部报告的 26651 次完整 B 补全与 731 个终局没有在本单元重放；不将这项计算当作本地已经执行的证书，也不引入最终定理依赖。 |
-| [完整根格原文](forum-source38-root-closure-comment.md)，[论坛来源](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560949905) | 给出整个 \(f=0\) 的另一条解析排除。Lacia 全文手算核对下述整数 Gram、短对偶权、全部十五种 A 型容量及终局；另有[完整独审](forum-source38-complete-audit.md)。其数学判断不依赖执行所附程序。 |
+| [P12 原文](forum-source38-p12-comment.md)，[论坛来源](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560672612) | 对源 38 的 \(f=2\) 给出一个条件锚图排除。新的[纯手独审](forum-source38-p12-audit.md)以奇偶性及模十三条件得到所需八项必要范数，接续平方类与框架矛盾，完整确认该子案；不依赖外部 4096 项分布或其频数。仓库另有整个 \(f=2\) 排除。 |
+| [六 E 原文](forum-source38-six-e-comment.md)，[论坛来源](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560917377) | 排除 \(f=0\) 中的六 E 分支，得到每个十点类恰为六 A、四 E。与仓库独立完成的[手工证明](spectral_integer_source38_f0_e_six_hand.md)一致；论坛所用有限 Gram 及容量枚举未重跑。 |
+| [C12 原文](forum-source38-c12-comment.md)，[论坛来源](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560931543) | 提出两个 B 类均不能为 C12 的附加条件。解析终局及静态搜索覆盖审查见[中间回复独审](forum-source38-intermediate-audit.md)。外部报告的 26651 次完整 B 补全与 731 个终局没有在本单元重放；不将这项计算当作本地已经执行的证书，也不引入最终定理依赖。 |
+| [完整根格原文](forum-source38-root-closure-comment.md)，[论坛来源](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560949905) | 给出整个 \(f=0\) 的另一条解析排除。Lacia 全文手算核对下述整数 Gram、短对偶权、全部十五种 A 型容量及终局；另有[完整独审](forum-source38-complete-audit.md)。其数学判断不依赖执行所附程序。 |
 
 ## 完整回复的手算核对
 

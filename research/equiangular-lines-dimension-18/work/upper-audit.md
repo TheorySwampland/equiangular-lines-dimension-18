@@ -11,7 +11,7 @@
 * 28 个候选的枚举只覆盖整数谱。其余 20 个候选的有理删除配置也只是必要条件，不能据此断言相应 Seidel 矩阵存在。
 * [sixty-deck.md](sixty-deck.md) 独立重建全部删除 Deck 并排除 39 个表格谱；[upper-exception.md](upper-exception.md) 排除四个单独例外；[regularization.md](regularization.md) 关闭最后 Seidel 谱到正则图谱的转换。
 
-来源为本地 [arXivJV.tex](../input/arxiv-2206.04267v2/source/arXivJV.tex)，未通过互联网搜索研究文献。59 阶整数谱及最终相容图计算只使用 Python 标准库；60 阶多项式穷尽使用本机 SageMath 10.9 的精确实代数域。
+来源为本地 [arXivJV.tex](../input/arxiv-2206.04267v2/README.md)，未通过互联网搜索研究文献。59 阶整数谱及最终相容图计算只使用 Python 标准库；60 阶多项式穷尽使用本机 SageMath 10.9 的精确实代数域。
 
 ## 公共角与秩
 

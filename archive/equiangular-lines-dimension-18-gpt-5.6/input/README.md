@@ -6,8 +6,8 @@
 
 | arXiv | 题名 | 本 Unit 中的用途 | 原始压缩包 | 解压后的主文件 | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| [2206.04267v2](https://arxiv.org/abs/2206.04267v2) | *Real equiangular lines in dimension 18 and the Jacobi identity for complementary subgraphs* | \(N(18)\leq59\) 的上界来源 | [`arxiv-2206.04267v2/source.tex.gz`](arxiv-2206.04267v2/source.tex.gz) | [`arxiv-2206.04267v2/source/arXivJV.tex`](arxiv-2206.04267v2/source/arXivJV.tex) | `13be0006e252e1635b287c291990b315b8ec3d436ceba9ece489285bfe7d03e7` |
-| [2606.10421v1](https://arxiv.org/abs/2606.10421v1) | *Sets of equiangular lines in dimension 18 constructed from A₅³ ⊕ A₁⁴* | \(57\) 条等角线构造与当前下界来源 | [`arxiv-2606.10421v1/source.tar.gz`](arxiv-2606.10421v1/source.tar.gz) | [`arxiv-2606.10421v1/source/arXiv20260609.tex`](arxiv-2606.10421v1/source/arXiv20260609.tex) | `9f8e343b4469c985bcd6d2bbbf5a62fabfb9446a74b5416f094025d56735a52e` |
+| [2206.04267v2](https://arxiv.org/abs/2206.04267v2) | *Real equiangular lines in dimension 18 and the Jacobi identity for complementary subgraphs* | \(N(18)\leq59\) 的上界来源 | [`arxiv-2206.04267v2/source.tex.gz`](arxiv-2206.04267v2/README.md) | [`arxiv-2206.04267v2/source/arXivJV.tex`](arxiv-2206.04267v2/README.md) | `13be0006e252e1635b287c291990b315b8ec3d436ceba9ece489285bfe7d03e7` |
+| [2606.10421v1](https://arxiv.org/abs/2606.10421v1) | *Sets of equiangular lines in dimension 18 constructed from A₅³ ⊕ A₁⁴* | \(57\) 条等角线构造与当前下界来源 | [`arxiv-2606.10421v1/source.tar.gz`](arxiv-2606.10421v1/README.md) | [`arxiv-2606.10421v1/source/arXiv20260609.tex`](arxiv-2606.10421v1/README.md) | `9f8e343b4469c985bcd6d2bbbf5a62fabfb9446a74b5416f094025d56735a52e` |
 
 * arXiv:2206.04267v2 来源端点：<https://arxiv.org/src/2206.04267v2>
 * arXiv:2606.10421v1 来源端点：<https://arxiv.org/src/2606.10421v1>

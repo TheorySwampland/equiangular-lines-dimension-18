@@ -6,7 +6,7 @@
 
 ## 范围与输入身份
 
-审查对象是[论坛完整回复原文](forum-source38-root-closure-comment.md)，[原评论链接](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560949905)。归档文件与本次取得的原始正文逐字一致，SHA-256 均为
+审查对象是[论坛完整回复原文](forum-source38-root-closure-comment.md)，[原评论链接](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560949905)。归档文件与本次取得的原始正文逐字一致，SHA-256 均为
 
 `7a778fe29c39148c8d6ecccff107ec47ff212e831299fe150adc6a1057cf21d2`。
 

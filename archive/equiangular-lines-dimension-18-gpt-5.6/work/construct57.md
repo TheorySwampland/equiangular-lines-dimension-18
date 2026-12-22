@@ -2,7 +2,7 @@
 
 This note records an exact-arithmetic reconstruction of the construction in
 arXiv:2606.10421v1, §§3--6 (source file
-[`input/arxiv-2606.10421v1/source/arXiv20260609.tex`](../input/arxiv-2606.10421v1/source/arXiv20260609.tex)).  The executable
+[`input/arxiv-2606.10421v1/source/arXiv20260609.tex`](../input/arxiv-2606.10421v1/README.md)).  The executable
 checks are [`scripts/verify_57.py`](../scripts/verify_57.py) and the broader
 eight-choice sweep [`verify_57_construction.py`](verify_57_construction.py);
 they use only the Python standard library and `fractions.Fraction`.

@@ -1,6 +1,6 @@
 # Source and coverage boundary
 
-Date: 2026-09-12. Mathematical base: `0c42abda8b9ab4c9db7b05c14841cea956569f80` of `ACACIA0047/equiangular-lines-dimension-18`. The research unit ENTRY was read in full; 58 is active and 59 optimization pending.
+Date: 2026-09-12. Mathematical base: `0c42abda8b9ab4c9db7b05c14841cea956569f80` of `TheorySwampland/equiangular-lines-dimension-18`. The research unit ENTRY was read in full; 58 is active and 59 optimization pending.
 
 * The previous `core-exchange-2026-09-12` report, proof, scalar controls and exploration models were recovered from the actual delivered materials archive. The new certificate does not read its old scalar witness or numerical outputs.
 * The new local proof rebuilds its anchor, probability system and kernels. The global corollary inherits the already established negative-five existence, minimum exception <=4, and exception shapes. New shape exclusion does not need the old 59 theorem. The zero/one-exception reduction to the negative-six existence branch retains its old 59 dependency.

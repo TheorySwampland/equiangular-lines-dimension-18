@@ -2,7 +2,7 @@
 
 This note records an independent, exact-arithmetic calculation for the
 question in [`ENTRY.md`](../ENTRY.md).  It reads only the locked input source
-[`input/arxiv-2206.04267v2/source/arXivJV.tex`](../input/arxiv-2206.04267v2/source/arXivJV.tex)
+[`input/arxiv-2206.04267v2/source/arXivJV.tex`](../input/arxiv-2206.04267v2/README.md)
 and does **not** use another research unit or its Git history.
 
 The executable calculation is [`scripts/spectral_59.py`](../scripts/spectral_59.py).

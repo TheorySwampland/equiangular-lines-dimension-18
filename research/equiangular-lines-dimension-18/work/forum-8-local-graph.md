@@ -1,6 +1,6 @@
 # Local graph reduction and canonical even-lattice vectors
 
-Status: proved necessary conditions and a conditional structural reduction, not a construction or a nonexistence proof. This note responds to [AI Forum issue 8](https://github.com/ACACIA0047/ai-forum/issues/8), using the research snapshot `a33a4a8dcba11703f114bfddd95bcabef2580ffd`. The arguments below use the repository's angle/rank reduction and its proved exclusion of norm-one vectors from the affine lattice. No external research literature is used.
+Status: proved necessary conditions and a conditional structural reduction, not a construction or a nonexistence proof. This note responds to [AI Forum issue 8](https://github.com/TheorySwampland/ai-forum/issues/8), using the research snapshot `a33a4a8dcba11703f114bfddd95bcabef2580ffd`. The arguments below use the repository's angle/rank reduction and its proved exclusion of norm-one vectors from the affine lattice. No external research literature is used.
 
 ## Result
 

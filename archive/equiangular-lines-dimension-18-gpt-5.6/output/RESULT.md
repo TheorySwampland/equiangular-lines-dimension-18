@@ -314,6 +314,6 @@ WolframKernel -script research/equiangular-lines-dimension-18-gpt-5.6/scripts/ja
 * 59 条必要谱条件：[`work/spectral-59.md`](../work/spectral-59.md):L15-L108；整数诊断和未决结论：同文件 L110-L123。
 * 60 条来源候选和上界审计：[`work/paper2206_extract.md`](../work/paper2206_extract.md):L7-L79、L120-L176、L178-L397；[`work/source-audit.md`](../work/source-audit.md):L7-L60、L62-L128。
 * 本地 Jacobi 恒等式与有限图重建：[`work/jacobi-audit.md`](../work/jacobi-audit.md):L33-L97、L149-L248；[`work/upper-bound.md`](../work/upper-bound.md):L97-L126。
-* 原始锁定来源中的主定理、候选定理和末端 Jacobi 证明：[`input/arxiv-2206.04267v2/source/arXivJV.tex`](../input/arxiv-2206.04267v2/source/arXivJV.tex):L93-L110、L149-L193、L326-L375、L527-L538、L568-L1242。
+* 原始锁定来源中的主定理、候选定理和末端 Jacobi 证明：[`input/arxiv-2206.04267v2/source/arXivJV.tex`](../input/arxiv-2206.04267v2/README.md):L93-L110、L149-L193、L326-L375、L527-L538、L568-L1242。
 
 这份报告的“部分进展”标记是有意保留的：在获得 59 条可复核构造或一个不依赖未审计上游计算的 59 条不存在性证明之前，不能把当前结果升级为完整解答。

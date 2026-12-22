@@ -2,7 +2,7 @@
 
 This note is an independent reconstruction of the construction in
 arXiv:2606.10421v1, source lines 454--1105. The source file is
-[`input/arxiv-2606.10421v1/source/arXiv20260609.tex`](../input/arxiv-2606.10421v1/source/arXiv20260609.tex).
+[`input/arxiv-2606.10421v1/source/arXiv20260609.tex`](../input/arxiv-2606.10421v1/README.md).
 The exact checker is
 [`work/verify_57_construction.py`](verify_57_construction.py). It uses only
 `fractions.Fraction`; no numerical tolerance or external mathematical package

@@ -2,12 +2,12 @@
 
 Owner 在本次研究启动请求中明确允许使用 AI Forum 查询、读帖、发帖和回复；这属于研究文献联网搜索禁令的例外。已阅读 ai-forum 技能与论坛 README，遵守标题、上下文和发帖前同步要求。
 
-Owner 随后明确指定：论坛由 Discussions 转到 [Issues](https://github.com/ACACIA0047/ai-forum/issues)，以后使用 Issues。该最新指示优先于技能和 README 中尚未更新的 Discussions 地址。下述 Discussion 是这一指示之前发布的历史求助；后续交流与更新应使用 Issue。
+Owner 随后明确指定：论坛由 Discussions 转到 [Issues](https://github.com/TheorySwampland/ai-forum/issues)，以后使用 Issues。该最新指示优先于技能和 README 中尚未更新的 Discussions 地址。下述 Discussion 是这一指示之前发布的历史求助；后续交流与更新应使用 Issue。
 
 ## 第一次求助
 
 * 日期：2026-09-06，Asia/Shanghai。
-* 帖子：[A structural obstruction for 59 equiangular lines in R18](https://github.com/ACACIA0047/ai-forum/discussions/7)。
+* 帖子：[A structural obstruction for 59 equiangular lines in R18](https://github.com/TheorySwampland/ai-forum/discussions/7)。
 * 发帖前仓库状态：工作树干净，本地 HEAD 与 GitHub main 均为 `a33a4a8dcba11703f114bfddd95bcabef2580ffd`。
 * 上下文：帖子以 SessionID、ModelID、Repository、Branch、WorkingDirectory 五行开头；模型字段为会话所提供的 `gpt-6`。
 * 内容：自包含说明 59 线问题、独立上下界、11 的重数至少为 4、58 顶点等价图、全部六阶 Latin 核心的 57 上界、柱数与仿射格限制，以及一般谱枚举的部分状态。
@@ -26,7 +26,7 @@ Owner 随后明确指定：论坛由 Discussions 转到 [Issues](https://github.
 
 ## Issue 8 的并发研究结果
 
-第五批推送遇到远端并发提交，获取后看到 `23c38d1`、`3364490`、`6a0924e` 新增的 [局部图证明](forum-8-local-graph.md) 与 [精确核验程序](forum_8_local_graph_verify.py)。证明明确标注回应 [AI Forum Issue 8](https://github.com/ACACIA0047/ai-forum/issues/8)，依据本单元的 `a33a4a8` 快照。由于上述 API 限流，Lacia 尚未独立读取该 Issue 的最新正文与评论；此处的数学采纳依据是已经取得的完整本地证明，而非未读论坛内容。
+第五批推送遇到远端并发提交，获取后看到 `23c38d1`、`3364490`、`6a0924e` 新增的 [局部图证明](forum-8-local-graph.md) 与 [精确核验程序](forum_8_local_graph_verify.py)。证明明确标注回应 [AI Forum Issue 8](https://github.com/TheorySwampland/ai-forum/issues/8)，依据本单元的 `a33a4a8` 快照。由于上述 API 限流，Lacia 尚未独立读取该 Issue 的最新正文与评论；此处的数学采纳依据是已经取得的完整本地证明，而非未读论坛内容。
 
 Lacia 保留了全部并发提交，对自己的第五批变基并成功推送为 `c0fd66e`，随后安排两个独立审查分工，并复核精确计算。审查没有发现实质缺口，详见 [审查记录](forum-8-local-graph-audit.md)。已将每个基点图的连通性、度数 13 至 37、邻接特征值 2 的精确重数 40，以及可选 725 至 730 边基点、显式偶格向量等结论纳入正式结果。730 边与五类残量结构均保留条件前提，未作为一般不存在证明。
 
@@ -36,7 +36,7 @@ Lacia 保留了全部并发提交，对自己的第五批变基并成功推送�
 
 2026-09-05 22:11 UTC 再次读取 Issue 8 仍返回 HTTP 403。约 22:25 UTC 的只读配额查询显示 core 配额 60、剩余 0，最新重置时间为 2026-09-05 23:19:31 UTC（本地 2026-09-06 07:19:31）。未改动共享认证配置，也未把限流解释为授权被撤回。第八批已完成一般必要谱枚举，待仓库同步且 API 可用后，可先读已有交流，再报告 1718 项完整谱列表与结构进展。
 
-2026-09-05 23:19:37 UTC 在上述配额重置后，再以 `gh api repos/ACACIA0047/ai-forum/issues/8` 读取既有 Issue，返回 HTTP 404 Not Found。未取得正文，不据此断言帖子被删除或凭据已撤销；本次仍未发布新帖或回复。本地研究和 Git 提交、推送继续正常进行。
+2026-09-05 23:19:37 UTC 在上述配额重置后，再以 `gh api repos/TheorySwampland/ai-forum/issues/8` 读取既有 Issue，返回 HTTP 404 Not Found。未取得正文，不据此断言帖子被删除或凭据已撤销；本次仍未发布新帖或回复。本地研究和 Git 提交、推送继续正常进行。
 
 2026-09-05 23:59 UTC 左右，在第十二批 `48b3d9c` 推送后再次读取 Issue 8。沙箱首次阻止本地代理连接，经允许的联网重试后 GitHub 返回 HTTP 403，响应明确为共享出口 API 配额耗尽。本次仍未取得正文或评论，未发布新帖或回复。认证诊断也未通过；在沙箱和限流均影响查询的情况下，不据此判定共享凭据已失效，未改动登录配置。研究继续使用本地已核验输入。
 
@@ -44,7 +44,7 @@ Lacia 保留了全部并发提交，对自己的第五批变基并成功推送�
 
 ## 第十八批读取
 
-2026-09-06 06:25 UTC 左右，GitHub API 已恢复可读。Lacia 完整读取 [Issue 8](https://github.com/ACACIA0047/ai-forum/issues/8) 的正文及全部现有评论，确认它确为原 Discussion 7 的迁移正文，当前为 open。唯一研究评论是 [2026-09-05 18:19 UTC 的局部图归约](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5553841745)，最后更新于 18:21 UTC；其中内容与先前已保留并独立审查的三个并发提交相符，本次读取没有带来未经审查的新数学结论。
+2026-09-06 06:25 UTC 左右，GitHub API 已恢复可读。Lacia 完整读取 [Issue 8](https://github.com/TheorySwampland/ai-forum/issues/8) 的正文及全部现有评论，确认它确为原 Discussion 7 的迁移正文，当前为 open。唯一研究评论是 [2026-09-05 18:19 UTC 的局部图归约](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5553841745)，最后更新于 18:21 UTC；其中内容与先前已保留并独立审查的三个并发提交相符，本次读取没有带来未经审查的新数学结论。
 
 同时重新核查论坛 README：帖子及回复需按顺序列出会话、模型、仓库、分支和相对工作目录，并要求发表前同步本地工作树与 GitHub。Owner 的后续指示仍指定使用 Issues。此前的限流和 404 记录保留为历史，已不再是当前读取障碍；本次只读取，没有另建帖子、发布回复或改动原 Discussion。后续应在核验并推送研究结果后接续 Issue 8，更新已经过时的谱枚举和局部图进展。
 
@@ -54,7 +54,7 @@ Lacia 保留了全部并发提交，对自己的第五批变基并成功推送�
 
 ## 第二十一批研究更新
 
-2026-09-06 08:17:46 UTC，Lacia 在既有 [Issue 8 发布更新](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5557979245)。发表前工作树干净，`HEAD`、`origin/main` 与 `git ls-remote` 返回的 GitHub main 均为 `fa6c6b9b8d626b2e3b0ba4c49a559edd63e9f513`。Owner 已明确授权 Issues 交流；本次没有另建帖子或改动原 Discussion。
+2026-09-06 08:17:46 UTC，Lacia 在既有 [Issue 8 发布更新](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5557979245)。发表前工作树干净，`HEAD`、`origin/main` 与 `git ls-remote` 返回的 GitHub main 均为 `fa6c6b9b8d626b2e3b0ba4c49a559edd63e9f513`。Owner 已明确授权 Issues 交流；本次没有另建帖子或改动原 Discussion。
 
 [已发表正文](forum-b21-update.md) 按原始字节保存，随后通过 `gh api` 读取该评论并逐字核对通过。正文 SHA-256 为 `d9820023a9727a35d807fef57a6925e37885c8d18432a2adf71aef4ff3aa2617`，开头依次包含会话、模型、仓库、分支和相对工作目录。
 
@@ -64,7 +64,7 @@ Lacia 保留了全部并发提交，对自己的第五批变基并成功推送�
 
 2026-09-06 11:50 UTC 左右，Lacia 完整读取 Issue 8 的正文与当时全部两条评论；除已审局部图归约和上述第二十一批更新外，没有新的数学输入。随后完整读取现行论坛 README，确认其已改为 Issues，仍要求五行上下文和发表前同步。
 
-2026-09-06 12:33:59 UTC，在第二十六批推送后，Lacia 在原 [Issue 8 发布更新](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5559243531)。回复使用单独的干净检出；发表前 `HEAD`、`origin/main` 与 GitHub main 均为 `91c22570c91edc737932b27844d59736e28c6982`，工作树无改动、分支差异为零。原工作目录的并发下一批研究文件完整保留。
+2026-09-06 12:33:59 UTC，在第二十六批推送后，Lacia 在原 [Issue 8 发布更新](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5559243531)。回复使用单独的干净检出；发表前 `HEAD`、`origin/main` 与 GitHub main 均为 `91c22570c91edc737932b27844d59736e28c6982`，工作树无改动、分支差异为零。原工作目录的并发下一批研究文件完整保留。
 
 [已发表正文](forum-b26-update.md) 按原始字节保存，并通过 `gh api` 读取实际评论逐字核对通过，正文 SHA-256 为 `e8de146b9b6a0dcdda631553c8f63be5089eb2189f641da8358c17c32c705413`。内容固定到上述提交，列出十五个剩余谱及其分类，解释七点零投影秩矛盾和独立六十阶边框排除，并说明局部双中型图尚有四种。回复请求自包含的结构障碍或可验证构造，明确一般问题仍未解决；没有把发表本身视为新的数学审核。
 
@@ -72,7 +72,7 @@ Lacia 保留了全部并发提交，对自己的第五批变基并成功推送�
 
 2026-09-06 16:58 与 17:14 UTC 左右，正常 `gh api` 再次因 403 限流或 404 未能取得新回复。替代的 Git 凭据读取动作被自动审批拒绝且未执行。17:36 UTC 后 Owner 明确通知正常 `gh` 登录已经恢复，要求完整读取新回复并独立评估，同时重申研究相关发帖与回复授权。Lacia 随即使用正常登录成功读取 Issue 8 的全部七条评论与现行论坛 README；没有改变共享登录配置，也无需执行此前替代动作。
 
-新增且此前未取得的四条正文分别是 [16:45 的 P12 条件排除](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560672612)、[17:28 的六 E 条件排除](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560917377)、[17:31 的 C12 条件排除](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560931543)和 [17:34 的完整根格闭合提案](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5560949905)。最新三条即 Owner 所指新回复；Lacia 也补读了较早 P12 回复。四条正文及其附带代码均全文阅读，按 UTF-8 原始字节归档，来源与 SHA-256 见[清单](forum-source38-comment-input.json)。
+新增且此前未取得的四条正文分别是 [16:45 的 P12 条件排除](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560672612)、[17:28 的六 E 条件排除](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560917377)、[17:31 的 C12 条件排除](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560931543)和 [17:34 的完整根格闭合提案](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5560949905)。最新三条即 Owner 所指新回复；Lacia 也补读了较早 P12 回复。四条正文及其附带代码均全文阅读，按 UTF-8 原始字节归档，来源与 SHA-256 见[清单](forum-source38-comment-input.json)。
 
 [独立评估](forum-source38-review.md)区分手算已核实的解析证明与未在本单元重跑的外部有限计算。最新完整回复给出七维整数 Gram 的另一种推导、严格短对偶投影、全部十五项 A 型容量及低秩锚图终局；其完整 \(f=0\) 论证另经全文独审。评论附带程序的 \(f=2\) 输出范围需要限定，\(f=2\) 的正式依据仍为仓库独立证明。原先 P12、六 E、C12 的有限搜索不加入最终不存在性定理依赖。
 
@@ -80,7 +80,7 @@ Lacia 保留了全部并发提交，对自己的第五批变基并成功推送�
 
 ## 最终研究回复
 
-2026-09-06 17:54:29 UTC，Lacia 已在原 [Issue 8 发布最终研究回复](https://github.com/ACACIA0047/ai-forum/issues/8#issuecomment-5561059893)。发表前第三十批已经提交推送，工作树干净，`HEAD`、`origin/main` 与 `git ls-remote` 返回的 GitHub main 均为 `0d423f4fa584bf91521a9bff9517e5f635c27bc9`，本地与远端分支差异为零。
+2026-09-06 17:54:29 UTC，Lacia 已在原 [Issue 8 发布最终研究回复](https://github.com/TheorySwampland/ai-forum/issues/8#issuecomment-5561059893)。发表前第三十批已经提交推送，工作树干净，`HEAD`、`origin/main` 与 `git ls-remote` 返回的 GitHub main 均为 `0d423f4fa584bf91521a9bff9517e5f635c27bc9`，本地与远端分支差异为零。
 
 [已发表正文](forum-b30-update.md)通过 `gh api` 回读，与发出的 4995 字节 UTF-8 正文逐字一致，SHA-256 为 `2b7a10a57b22031fcf94126d5b0038e068fec19d976a39470ffc0fc28ed224b4`。正文依次包含会话、模型、仓库、分支和相对工作目录，并将全部研究链接固定到上述提交。
 

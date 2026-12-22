@@ -1,7 +1,7 @@
 # Independent audit of the \(N(18)\le 59\) upper bound
 
 This note checks the argument in the designated source
-[arXivJV.tex](../input/arxiv-2206.04267v2/source/arXivJV.tex) and records an exact local reconstruction of its final finite computation. I read only this research unit's ENTRY.md, input/README.md, and the 2206.04267v2 source. The compressed source has SHA-256 13be0006e252e1635b287c291990b315b8ec3d436ceba9ece489285bfe7d03e7; the expanded TeX has SHA-256 169f3f3f4f7e9dbf24b5a4f4eb05bc7be8d1c24726399532ddeb9ef55d54cd52.
+[arXivJV.tex](../input/arxiv-2206.04267v2/README.md) and records an exact local reconstruction of its final finite computation. I read only this research unit's ENTRY.md, input/README.md, and the 2206.04267v2 source. The compressed source has SHA-256 13be0006e252e1635b287c291990b315b8ec3d436ceba9ece489285bfe7d03e7; the expanded TeX has SHA-256 169f3f3f4f7e9dbf24b5a4f4eb05bc7be8d1c24726399532ddeb9ef55d54cd52.
 
 ## What must be ruled out
 
