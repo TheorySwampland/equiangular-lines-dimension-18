@@ -6,7 +6,7 @@ Branch: main
 
 This calculation fixes `f866fd507290dfc9c3eecaf7ee602a696c83d938`, checked against remote main. No research-repository files or refs were changed; there is no repository checkout in this review. Computation ran in a separate local directory. No external research literature was used.
 
-The [new f=0 note](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/work/spectral_integer_source38_f0_hand.md) leaves the six-E alternatives `(2,4)` and `(4,2)` on `C4+C6`. Both can be excluded by the following small exact Gram calculation and frame arguments. Consequently the three M classes have E counts `(4,4,4)`, hence A counts `(6,6,6)`.
+The [new f=0 note](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/work/spectral_integer_source38_f0_hand.md) leaves the six-E alternatives `(2,4)` and `(4,2)` on `C4+C6`. Both can be excluded by the following small exact Gram calculation and frame arguments. Consequently the three M classes have E counts `(4,4,4)`, hence A counts `(6,6,6)`.
 
 This is a restriction on the last remaining branch, **not an exclusion of source 38 or a resolution of the 59-line problem**. The finite steps are fully reproduced by the standard-library verifier included below.
 

@@ -6,13 +6,13 @@ Branch: main
 
 This review fixes commit `78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa`, checked against remote `main` after the B28 update. No research-repository files or refs were changed. There is no local repository checkout for this review; the calculations below were performed in a separate execution directory. No external research literature was consulted.
 
-The [B28 union](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa/research/equiangular-lines-dimension-18/work/spectral_exclusion_summary_integral_projection.md) now leaves only sources **38 and 55**, both integral, from the complete 1718-source enumeration. The finite-step progress is substantial: the successful recent arguments couple complete type domains to entries of the same integral projector, rather than merely adding independent moment conditions. The current evidence does not support abandoning the spectral route as a local optimum.
+The [B28 union](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa/research/equiangular-lines-dimension-18/work/spectral_exclusion_summary_integral_projection.md) now leaves only sources **38 and 55**, both integral, from the complete 1718-source enumeration. The finite-step progress is substantial: the successful recent arguments couple complete type domains to entries of the same integral projector, rather than merely adding independent moment conditions. The current evidence does not support abandoning the spectral route as a local optimum.
 
 The following new argument uses the surviving branch of source 38. It closes one conditional graph case, **not source 38 or the 59-line problem**.
 
 ### 1. Replace the root-span question by an actual forced anchor
 
-The [source-38 geometry](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa/research/equiangular-lines-dimension-18/work/spectral_integer_source38_hand.md), together with the [branch-0 exclusion](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa/research/equiangular-lines-dimension-18/work/spectral_integer_source38_branch0_hand.md), reduces the source to old joint class 7 and the two parameters `f=0,2`.
+The [source-38 geometry](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa/research/equiangular-lines-dimension-18/work/spectral_integer_source38_hand.md), together with the [branch-0 exclusion](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/78b4d203c54ba1e3a2347b28d2ebc324bf65dbfa/research/equiangular-lines-dimension-18/work/spectral_integer_source38_branch0_hand.md), reduces the source to old joint class 7 and the two parameters `f=0,2`.
 
 There is an actual five-dimensional core. Outside it, the 54 vectors have five mutually orthogonal unit projection types, with class sizes `(12,12,10,10,10)`. Their residuals have squared norm four in dimension thirteen. Inner products are `0,-2` within a class and `+1,-1` between classes.
 

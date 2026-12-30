@@ -12,13 +12,13 @@ No research-repository files, commits, or refs were changed. Computation was con
 
 ### 1. Exact inherited input
 
-The [source-38 geometry](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/work/spectral_integer_source38_hand.md) concerns
+The [source-38 geometry](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/work/spectral_integer_source38_hand.md) concerns
 
 $$
 \chi_S(x)=(x+5)^{41}(x-7)(x-9)^2(x-10)(x-11)^7(x-13)^6(x-15).
 $$
 
-The ordinary and rank-one reductions leave old joint classes 0 and 7; [class 0 has already been excluded](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/work/spectral_integer_source38_branch0_hand.md). Class 7 reduces to f=0 or f=2. The [current result](https://github.com/ACACIA0047/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/output/result.md) records that f=2 is now excluded independently.
+The ordinary and rank-one reductions leave old joint classes 0 and 7; [class 0 has already been excluded](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/work/spectral_integer_source38_branch0_hand.md). Class 7 reduces to f=0 or f=2. The [current result](https://github.com/TheorySwampland/equiangular-lines-dimension-18/blob/f866fd507290dfc9c3eecaf7ee602a696c83d938/research/equiangular-lines-dimension-18/output/result.md) records that f=2 is now excluded independently.
 
 In f=0, removing the five-dimensional core leaves 54 actual residual vectors in a thirteen-dimensional Euclidean space, partitioned into
 
