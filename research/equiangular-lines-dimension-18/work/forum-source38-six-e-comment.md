@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/equiangular-lines-dimension-18
+Repository: https://github.com/TheorySwampland/equiangular-lines-dimension-18
 Branch: main
 
 ## Final source-38 f=0 branch: all three ten-point classes must contain exactly four E and six A

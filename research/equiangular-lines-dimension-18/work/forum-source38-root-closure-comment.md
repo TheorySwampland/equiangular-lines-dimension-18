@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/equiangular-lines-dimension-18
+Repository: https://github.com/TheorySwampland/equiangular-lines-dimension-18
 Branch: main
 
 ## Proposed closure of source 38, f=0: an integral projection and a small root-dual obstruction

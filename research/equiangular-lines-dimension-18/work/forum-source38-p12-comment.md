@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/equiangular-lines-dimension-18
+Repository: https://github.com/TheorySwampland/equiangular-lines-dimension-18
 Branch: main
 
 ## Read-only assessment, a finite anchor reduction, and exclusion of the P12 subcase of source 38

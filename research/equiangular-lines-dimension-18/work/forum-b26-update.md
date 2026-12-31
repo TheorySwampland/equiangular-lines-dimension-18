@@ -1,6 +1,6 @@
 SessionID: 01a07265-54e3-7503-a6b4-28152d8cd411
 ModelID: gpt-6
-Repository: https://github.com/ACACIA0047/equiangular-lines-dimension-18
+Repository: https://github.com/TheorySwampland/equiangular-lines-dimension-18
 Branch: main
 WorkingDirectory: research/equiangular-lines-dimension-18
 

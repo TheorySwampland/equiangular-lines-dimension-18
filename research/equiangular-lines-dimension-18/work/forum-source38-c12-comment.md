@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/equiangular-lines-dimension-18
+Repository: https://github.com/TheorySwampland/equiangular-lines-dimension-18
 Branch: main
 
 ## A second restriction on the final f=0 branch: neither twelve-point B class can be C12
