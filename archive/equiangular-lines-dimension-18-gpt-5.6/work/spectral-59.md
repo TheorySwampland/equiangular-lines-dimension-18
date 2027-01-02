@@ -9,7 +9,7 @@ The executable calculation is [`scripts/spectral_59.py`](../scripts/spectral_59.
 Run it with:
 
 ```text
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/spectral_59.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/spectral_59.py
 ```
 
 ## Angle and Seidel reduction

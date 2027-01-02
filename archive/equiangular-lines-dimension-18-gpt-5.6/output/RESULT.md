@@ -112,7 +112,7 @@ C_2={}&\{(135,-),(146,-),(236,-),(245,-),\\
 从仓库根目录运行：
 
 ```text
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/verify_57.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/verify_57.py
 ```
 
 关键输出为：
@@ -128,7 +128,7 @@ PASS: all 57 induced lines lie in R^18 and have angle arccos(1/5)
 八种 \((C_1,C_2,C_3)\) 选择的更宽检查可运行：
 
 ```text
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py
 ```
 
 该命令对八种选择均报告 `57 vectors`、affine Gram 非对角元为 `{0,1}`、line-Gram rank 为 18；逐行输出见 [`construction_formula.md`](../work/construction_formula.md):L153-L173。该结果只建立 57 条下界，原记录明确说明不决定 59（同文件:L175-L176）。
@@ -166,7 +166,7 @@ uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimen
 运行命令：
 
 ```text
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/spectral_59.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/spectral_59.py
 ```
 
 本次运行的关键行是：
@@ -225,7 +225,7 @@ Jacobi 恒等式和 Schur 补链迫使三个等价类各有 20 个点、每个�
 首先，Wolfram Language 脚本逐项检查 resolvent、Schur 标量、Lemma 21/22 的模 \((x+6)^2\) 方程和 \(\omega(-6)\) 极限：
 
 ```text
-WolframKernel -script research/equiangular-lines-dimension-18-gpt-5.6/scripts/jacobi_symbolic_check.wl
+WolframKernel -script archive/equiangular-lines-dimension-18-gpt-5.6/scripts/jacobi_symbolic_check.wl
 ```
 
 本次输出包括：四个谱块 residual 均为 `0`、`Schur scalar residual: 0`、
@@ -242,7 +242,7 @@ omega first-term limit at -6: 5
 其次，纯 Python 标准库脚本 [`reconstruct_Gu.py`](../scripts/reconstruct_Gu.py):L1-L147 直接按 5 个四圈、三个二次矩约束和三种兼容对枚举 \(G_u\)，再用整数 bitset 分支限界求最大团：
 
 ```text
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/reconstruct_Gu.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/reconstruct_Gu.py
 ```
 
 本次输出为：
@@ -290,19 +290,19 @@ search_nodes 28367
 
 ```text
 # 57 条单一构造：Fraction 精确算术、谱和秩
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/verify_57.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/verify_57.py
 
 # 57 条构造的八种 C1/C2 组合
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py
 
 # 59 条假设的必要谱矩和（含条件性的整数谱诊断）
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/spectral_59.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/spectral_59.py
 
 # Jacobi 末端有限图：454 顶点、18,540 边、最大团 7
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/scripts/reconstruct_Gu.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/scripts/reconstruct_Gu.py
 
 # Jacobi/resolvent 与局部多项式恒等式
-WolframKernel -script research/equiangular-lines-dimension-18-gpt-5.6/scripts/jacobi_symbolic_check.wl
+WolframKernel -script archive/equiangular-lines-dimension-18-gpt-5.6/scripts/jacobi_symbolic_check.wl
 ```
 
 脚本只在本研究单元目录内读取输入；没有使用其他研究单元或其 Git 历史。输入版本、哈希和来源边界见 [`input/README.md`](../input/README.md):L3-L25。

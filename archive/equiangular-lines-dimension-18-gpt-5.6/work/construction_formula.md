@@ -155,7 +155,7 @@ subspace. The checker also confirms that no two `q_u` differ by a sign.
 From the repository root, run:
 
 ```text
-uv run --cache-dir /private/tmp/uv-cache python research/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py
+uv run --cache-dir /private/tmp/uv-cache python archive/equiangular-lines-dimension-18-gpt-5.6/work/verify_57_construction.py
 ```
 
 The current run checks all eight independent choices

@@ -52,7 +52,7 @@ SymPy, internet access, or external package is required.
 From the repository root:
 
 ```text
-python3 research/equiangular-lines-dimension-18-gpt-5.6/scripts/audit_candidate_polynomials.py
+python3 archive/equiangular-lines-dimension-18-gpt-5.6/scripts/audit_candidate_polynomials.py
 ```
 
 Observed result on 2026-09-12:

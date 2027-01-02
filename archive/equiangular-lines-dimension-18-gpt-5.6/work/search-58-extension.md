@@ -41,7 +41,7 @@ From the repository root:
 
 ```text
 uv run --cache-dir /private/tmp/uv-cache python \
-  research/equiangular-lines-dimension-18-gpt-5.6/scripts/search_58_extension.py
+  archive/equiangular-lines-dimension-18-gpt-5.6/scripts/search_58_extension.py
 ```
 
 Observed exact output (2026-09-12):

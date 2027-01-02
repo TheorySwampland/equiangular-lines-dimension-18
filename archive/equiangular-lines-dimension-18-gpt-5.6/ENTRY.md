@@ -34,7 +34,7 @@ arXiv:2206.04267v2 给出上界 \(N(18)\leq59\)；arXiv:2606.10421v1 给出新�
 
 ### 资源和权限
 
-* 资源：工作目录为 `research/equiangular-lines-dimension-18-gpt-5.6/`；输入及来源说明见 [`input/README.md`](input/README.md)。
+* 资源：工作目录为 `archive/equiangular-lines-dimension-18-gpt-5.6/`；输入及来源说明见 [`input/README.md`](input/README.md)。
 * 权限：禁止通过互联网搜索研究文献，以保持独立思考；允许联网查找工具文档及下载工具和依赖。
 * 独立性：不得读取或利用其他研究单元及其 Git 历史中的研究内容，也不得通过仓库状态文件或其他任务获取其进展；研究产物的写入与提交限于本单元目录。
 * 预算：本机为 Mac mini，Apple M2（arm64，8 核 CPU：4 性能核、4 能效核），24 GB 统一内存、10 核 Apple GPU，macOS 26.5.2。内存与 CPU 由本机各任务共享。

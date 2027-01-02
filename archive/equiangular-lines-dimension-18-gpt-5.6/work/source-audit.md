@@ -1,7 +1,7 @@
 # Source audit: the N(18) ≤ 59 argument
 
 This note audits only the designated input source at
-research/equiangular-lines-dimension-18-gpt-5.6/input/arxiv-2206.04267v2/source/arXivJV.tex.
+archive/equiangular-lines-dimension-18-gpt-5.6/input/arxiv-2206.04267v2/source/arXivJV.tex.
 Line numbers below refer to nl -ba output for that file. No other research unit or Git history was used.
 
 ## Claim and reduction
